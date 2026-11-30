@@ -1,22 +1,22 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "budget": {
-    "used": 12467,
-    "inProgress": 3573,
+    "used": 12572,
+    "inProgress": 3468,
     "available": -259,
-    "remaining": 3313,
+    "remaining": 3208,
     "total": 15780,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 3313
+      "amount": 3208
     }
   },
   "counts": {
     "inProgress": 4,
-    "waitingApproval": 2,
+    "waitingApproval": 3,
     "drafts": 11
   },
   "actions": [
@@ -24,6 +24,11 @@
       "label": "Check the print files and tell us if your printers need a different output",
       "due": null,
       "project": "457094"
+    },
+    {
+      "label": "Approve where the Brazil line goes in chapter 4 and let us know when you need the final video",
+      "due": null,
+      "project": "385082"
     },
     {
       "label": "Share your brief so we can resume",
@@ -82,24 +87,24 @@
     {
       "id": "385082",
       "title": "ELT Connects Motion Design",
-      "stage": "revisions",
-      "statusLabel": "In revisions",
+      "stage": "feedback",
+      "statusLabel": "Waiting on your approval",
       "estimateLow": 17800.0,
       "estimateHigh": 19400.0,
-      "logged": 18610.01,
-      "pct": 95.9,
+      "logged": 18715.01,
+      "pct": 96.5,
       "hours": {
         "estimateHigh": 215.9,
-        "logged": 205.6
+        "logged": 207.1
       },
       "deadline": "2026-11-02",
-      "doing": "Adding the Payments in Brazil highlight and switching the closing logo to the standard Booking.com logo",
-      "action": null,
+      "doing": "Ready to add the Payments in Brazil line and the standard Booking.com closing logo once you approve the placement",
+      "action": "Approve where the Brazil line goes in chapter 4 and let us know when you need the final video",
       "next": {
-        "asset": "Updated video with the new highlight and closing logo",
+        "asset": "Updated video with the Brazil line and closing logo",
         "date": null
       },
-      "latest": "Latest draft sent 10 Nov. Highlight and logo change requested 25 Nov",
+      "latest": "Brazil line wording and placement shared for your approval 27 Nov. Changes requested 25 Nov",
       "assets": "Full video drafts sent. Final updates in progress"
     },
     {

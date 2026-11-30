@@ -1,17 +1,17 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "budget": {
-    "used": 32794,
-    "inProgress": 10463,
-    "available": 4064,
-    "remaining": 14526,
+    "used": 33722,
+    "inProgress": 10198,
+    "available": 3401,
+    "remaining": 13599,
     "total": 47321,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 14526
+      "amount": 13599
     }
   },
   "counts": {
@@ -111,11 +111,11 @@
       "statusLabel": "Interview questions ready for your approval",
       "estimateLow": 12250.0,
       "estimateHigh": 13200.0,
-      "logged": 10028.78,
-      "pct": 76.0,
+      "logged": 10073.93,
+      "pct": 76.3,
       "hours": {
         "estimateHigh": 155.09,
-        "logged": 150.25
+        "logged": 152.75
       },
       "deadline": "2027-06-30",
       "doing": "Preparing for the Shanghai shoot: video on 2 Dec, photos on 3 Dec",
@@ -124,7 +124,7 @@
         "asset": "Video shoot in Shanghai",
         "date": "2026-12-02"
       },
-      "latest": "V2 interview questions, run of day and wardrobe guide sent 26 Nov. Home clips received 27 Nov",
+      "latest": "V2 interview questions, run of day and wardrobe guide sent 26 Nov. Home clips and your script keyword request received 27 Nov",
       "assets": "Concept V2, approved photography shot list, interview questions V2 and shooting schedules shared. Home clips supplied"
     },
     {
@@ -203,11 +203,11 @@
       "statusLabel": "Project started",
       "estimateLow": 9850.0,
       "estimateHigh": 10600.0,
-      "logged": 875.0,
-      "pct": 8.3,
+      "logged": 1117.31,
+      "pct": 10.5,
       "hours": {
         "estimateHigh": 117.94,
-        "logged": 12.5
+        "logged": 15.0
       },
       "deadline": "2027-01-04",
       "doing": "Starting the edit, trimming where possible to reflect your stakeholder feedback",
@@ -249,11 +249,11 @@
       "statusLabel": "Building out your chosen route",
       "estimateLow": 2850.0,
       "estimateHigh": 3050.0,
-      "logged": 1485.0,
-      "pct": 48.7,
+      "logged": 1720.0,
+      "pct": 56.4,
       "hours": {
         "estimateHigh": 33.19,
-        "logged": 15.75
+        "logged": 18.25
       },
       "deadline": "2026-12-09",
       "doing": "Developing Option 1 (Windows) into the full advent calendar deck",
@@ -272,11 +272,11 @@
       "statusLabel": "Project started",
       "estimateLow": 11150.0,
       "estimateHigh": 12050.0,
-      "logged": 245.0,
-      "pct": 2.0,
+      "logged": 650.0,
+      "pct": 5.4,
       "hours": {
         "estimateHigh": 130.69,
-        "logged": 3.5
+        "logged": 8.0
       },
       "deadline": "2026-12-14",
       "doing": "Starting work now that the project summary is approved",
@@ -299,7 +299,7 @@
       "pct": null,
       "hours": {
         "estimateHigh": 0,
-        "logged": 2.25
+        "logged": 2.5
       },
       "deadline": "2027-01-11",
       "doing": "Ready to prepare the project plan once you confirm the copy. Work starts in December, as you asked",

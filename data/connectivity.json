@@ -1,22 +1,22 @@
 {
   "account": "Connectivity",
   "client": "Booking.com",
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "budget": {
-    "used": 4996,
-    "inProgress": 3871,
+    "used": 5176,
+    "inProgress": 3690,
     "available": -256,
-    "remaining": 3615,
+    "remaining": 3434,
     "total": 8610,
     "currency": "$",
     "expires": {
       "date": "2026-12-31",
-      "amount": 3490
+      "amount": 3309
     }
   },
   "counts": {
     "inProgress": 2,
-    "waitingApproval": 1,
+    "waitingApproval": 2,
     "drafts": 0
   },
   "actions": [
@@ -24,6 +24,11 @@
       "label": "Share the final English copy for the CPP guide (expected around 18 Jan)",
       "due": "18 Jan",
       "project": "336666"
+    },
+    {
+      "label": "Review the updates shared 27 Nov and let us know any final comments",
+      "due": null,
+      "project": "345827"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -48,31 +53,31 @@
         "asset": "English CPP Guide loaded into the design and saved as PDF (target around 25 Jan)",
         "date": null
       },
-      "latest": "Timings confirmed 26 Nov. Badge exports (.svg and .png) sent 23 Nov",
-      "assets": "Tier, combination and Seamless Experience badges approved 20 Nov. Exports sent 23 Nov. English guide V1 shared 6 Nov"
+      "latest": "Additional line graphics shared and approved 27 Nov. Timings confirmed 26 Nov",
+      "assets": "Badges approved 20 Nov, exports sent 23 Nov. Line graphics approved 27 Nov. English guide V1 shared 6 Nov"
     },
     {
       "id": "345827",
       "title": "Journey-Based Theme Enablement Assets",
-      "stage": "revisions",
-      "statusLabel": "In revisions",
+      "stage": "feedback",
+      "statusLabel": "Waiting on your review",
       "estimateLow": 11950.0,
       "estimateHigh": 12900.0,
-      "logged": 9422.32,
-      "pct": 73.0,
+      "logged": 9603.18,
+      "pct": 74.4,
       "hours": {
         "estimateHigh": 143.3,
-        "logged": 105.15
+        "logged": 107.15
       },
       "deadline": "2026-11-30",
-      "doing": "Reviewing your 24 Nov feedback on the prompt document and onboarding guidance",
-      "action": null,
+      "doing": "Updates based on your 24 Nov feedback shared 27 Nov, ready for your review",
+      "action": "Review the updates shared 27 Nov and let us know any final comments",
       "next": {
-        "asset": "Updated prompt document and onboarding guidance",
+        "asset": "Any final changes after your review",
         "date": null
       },
-      "latest": "Your feedback on the prompt received 24 Nov. Header design options sent 23 Nov",
-      "assets": "Onboarding pack reviewed 12 Nov. Updated deck and prompt document sent 17 Nov. 2 header design options shared 23 Nov"
+      "latest": "Updates based on your feedback shared 27 Nov. Your feedback on the prompt received 24 Nov",
+      "assets": "Onboarding pack reviewed 12 Nov. Updated deck and prompt document sent 17 Nov. 2 header options shared 23 Nov. Updates shared 27 Nov"
     }
   ]
 }

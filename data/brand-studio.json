@@ -1,7 +1,7 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "budget": {
     "used": 5380,
     "inProgress": 3848,
@@ -141,7 +141,7 @@
       "pct": null,
       "hours": {
         "estimateHigh": 0.0,
-        "logged": 0.75
+        "logged": 1.25
       },
       "deadline": "2026-11-13",
       "doing": "Preparing the project plan",

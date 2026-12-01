@@ -1,17 +1,17 @@
 {
   "account": "Connectivity",
   "client": "Booking.com",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "budget": {
-    "used": 5176,
-    "inProgress": 3690,
-    "available": -256,
-    "remaining": 3434,
-    "total": 8610,
+    "used": 0,
+    "inProgress": 5055,
+    "available": -1656,
+    "remaining": 3399,
+    "total": 3399,
     "currency": "$",
     "expires": {
       "date": "2026-12-31",
-      "amount": 3309
+      "amount": 3274
     }
   },
   "counts": {
@@ -40,11 +40,11 @@
       "statusLabel": "Waiting on final English copy",
       "estimateLow": 4950.0,
       "estimateHigh": 5250.0,
-      "logged": 2157.0,
-      "pct": 41.1,
+      "logged": 2192.0,
+      "pct": 41.8,
       "hours": {
         "estimateHigh": 83.83,
-        "logged": 44.7
+        "logged": 45.2
       },
       "deadline": "2026-12-22",
       "doing": "Ready to load your final English copy into the approved template when it arrives",
@@ -70,13 +70,13 @@
         "logged": 107.15
       },
       "deadline": "2026-11-30",
-      "doing": "Updates based on your 24 Nov feedback shared 27 Nov, ready for your review",
+      "doing": "Replying to your 30 Nov question about sharing both tabs. Ready for any final comments",
       "action": "Review the updates shared 27 Nov and let us know any final comments",
       "next": {
         "asset": "Any final changes after your review",
         "date": null
       },
-      "latest": "Updates based on your feedback shared 27 Nov. Your feedback on the prompt received 24 Nov",
+      "latest": "Your question about sharing both tabs received 30 Nov. Updates based on your feedback shared 27 Nov",
       "assets": "Onboarding pack reviewed 12 Nov. Updated deck and prompt document sent 17 Nov. 2 header options shared 23 Nov. Updates shared 27 Nov"
     }
   ]

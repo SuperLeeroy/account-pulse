@@ -1,32 +1,27 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "budget": {
-    "used": 12572,
-    "inProgress": 3468,
-    "available": -259,
-    "remaining": 3208,
-    "total": 15780,
+    "used": 0,
+    "inProgress": 3413,
+    "available": 14536,
+    "remaining": 17949,
+    "total": 17949,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 3208
+      "amount": 2949
     }
   },
   "counts": {
     "inProgress": 4,
-    "waitingApproval": 3,
+    "waitingApproval": 2,
     "drafts": 11
   },
   "actions": [
     {
-      "label": "Check the print files and tell us if your printers need a different output",
-      "due": null,
-      "project": "457094"
-    },
-    {
-      "label": "Approve where the Brazil line goes in chapter 4 and let us know when you need the final video",
+      "label": "Review the full video and confirm it is ready to use",
       "due": null,
       "project": "385082"
     },
@@ -45,11 +40,11 @@
       "statusLabel": "Delivered and approved",
       "estimateLow": 700.0,
       "estimateHigh": 700.0,
-      "logged": 210.0,
-      "pct": 30.0,
+      "logged": 245.0,
+      "pct": 35.0,
       "hours": {
         "estimateHigh": 10.92,
-        "logged": 3.0
+        "logged": 3.5
       },
       "deadline": "2026-12-04",
       "doing": "Wrapping up and closing the project",
@@ -64,48 +59,48 @@
     {
       "id": "457094",
       "title": "Events Team Appreciation Booklet 2026",
-      "stage": "feedback",
-      "statusLabel": "Waiting on your feedback",
+      "stage": "delivered",
+      "statusLabel": "Delivered and approved",
       "estimateLow": 4300.0,
       "estimateHigh": 4650.0,
-      "logged": 2620.0,
-      "pct": 56.3,
+      "logged": 2655.0,
+      "pct": 57.1,
       "hours": {
         "estimateHigh": 50.45,
-        "logged": 28.0
+        "logged": 28.5
       },
       "deadline": "2026-11-26",
-      "doing": "Print-ready files sent. Waiting to hear if your printers need a different output",
-      "action": "Check the print files and tell us if your printers need a different output",
+      "doing": "Wrapping up and closing the project",
+      "action": null,
       "next": {
-        "asset": "Your confirmation of the print files",
+        "asset": "Project closure",
         "date": null
       },
-      "latest": "Print-ready PDF/X files sent 26 Nov. V1 design shared 25 Nov and well received",
-      "assets": "Booklet design (V1) confirmed. Print-ready files sent 26 Nov"
+      "latest": "You confirmed the print-ready files 30 Nov. Print-ready PDF/X files sent 26 Nov",
+      "assets": "Booklet design and print-ready files approved. Nothing outstanding"
     },
     {
       "id": "385082",
       "title": "ELT Connects Motion Design",
       "stage": "feedback",
-      "statusLabel": "Waiting on your approval",
+      "statusLabel": "Full video sent for your review",
       "estimateLow": 17800.0,
       "estimateHigh": 19400.0,
-      "logged": 18715.01,
-      "pct": 96.5,
+      "logged": 18820.01,
+      "pct": 97.0,
       "hours": {
         "estimateHigh": 215.9,
-        "logged": 207.1
+        "logged": 208.6
       },
       "deadline": "2026-11-02",
-      "doing": "Ready to add the Payments in Brazil line and the standard Booking.com closing logo once you approve the placement",
-      "action": "Approve where the Brazil line goes in chapter 4 and let us know when you need the final video",
+      "doing": "Full video with the Brazil line sent 30 Nov. Waiting for your final sign-off",
+      "action": "Review the full video and confirm it is ready to use",
       "next": {
-        "asset": "Updated video with the Brazil line and closing logo",
+        "asset": "Your sign-off on the full video",
         "date": null
       },
-      "latest": "Brazil line wording and placement shared for your approval 27 Nov. Changes requested 25 Nov",
-      "assets": "Full video drafts sent. Final updates in progress"
+      "latest": "You approved the Brazil line draft 30 Nov. Full video shared the same day",
+      "assets": "Full video with the Brazil line sent 30 Nov for your review"
     },
     {
       "id": "334090",

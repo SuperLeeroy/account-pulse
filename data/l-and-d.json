@@ -1,17 +1,17 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "budget": {
-    "used": 2865,
+    "used": 0,
     "inProgress": 117,
-    "available": 10814,
-    "remaining": 10931,
-    "total": 13796,
+    "available": 16305,
+    "remaining": 16422,
+    "total": 16422,
     "currency": "$",
     "expires": {
       "date": "2027-01-31",
-      "amount": 5181
+      "amount": 4922
     }
   },
   "counts": {

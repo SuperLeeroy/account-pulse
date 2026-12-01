@@ -1,18 +1,14 @@
 {
   "account": "Click",
   "client": "Booking.com",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "budget": {
-    "used": 7677,
-    "inProgress": 2940,
-    "available": -2006,
-    "remaining": 933,
-    "total": 8610,
-    "currency": "$",
-    "expires": {
-      "date": "2026-11-30",
-      "amount": 933
-    }
+    "used": 0,
+    "inProgress": 7945,
+    "available": -7945,
+    "remaining": 0,
+    "total": 0,
+    "currency": "$"
   },
   "counts": {
     "inProgress": 2,
@@ -26,32 +22,32 @@
       "id": "478118",
       "title": "Click 2027 Marketing and Comms Assets",
       "stage": "revisions",
-      "statusLabel": "In production, phase 1 underway",
-      "estimateLow": 11700.00,
-      "estimateHigh": 12500.00,
-      "logged": 813.94,
-      "pct": 6.5,
+      "statusLabel": "In production, first draft reviewed",
+      "estimateLow": 11700.0,
+      "estimateHigh": 12500.0,
+      "logged": 1294.65,
+      "pct": 10.4,
       "hours": {
         "estimateHigh": 185.49,
-        "logged": 12.0
+        "logged": 19.2
       },
       "deadline": "2027-01-11",
-      "doing": "Designing phase 1: banners, Click. Toolkit, toolkit templates and the elevator pitch deck",
+      "doing": "Working on your comments on the look and feel and designing the phase 1 deck and banners",
       "action": null,
       "next": {
-        "asset": "Look and feel, first draft",
-        "date": "2026-11-30"
+        "asset": "Deck and banners, first draft",
+        "date": "2026-12-04"
       },
-      "latest": "You confirmed the start on 23 Nov and work began 24 Nov. Cost split by phase shared 24 Nov",
-      "assets": "No assets delivered yet. Phase 1 due by 10 Dec 2026, phase 2 due by 11 Jan 2027"
+      "latest": "Look and feel V1 shared 30 Nov. You sent comments the same day and asked for the first assets by 4 Dec",
+      "assets": "Look and feel V1 shared 30 Nov. You asked to bring phase 1 forward to 4 Dec. Phase 2 due by 11 Jan 2027"
     },
     {
       "id": "244891",
       "title": "Click 2026 AMS Weekend Work",
       "stage": "delivered",
       "statusLabel": "Weekend work completed, hours reconciled",
-      "estimateLow": 7900.00,
-      "estimateHigh": 8250.00,
+      "estimateLow": 7900.0,
+      "estimateHigh": 8250.0,
       "logged": 6509.59,
       "pct": 78.9,
       "hours": {

@@ -1,17 +1,17 @@
 {
   "account": "Regional Events",
   "client": "Booking.com",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "budget": {
-    "used": 0,
-    "inProgress": 5057,
-    "available": 943,
-    "remaining": 6000,
-    "total": 6000,
+    "used": 535,
+    "inProgress": 5528,
+    "available": -1602,
+    "remaining": 3926,
+    "total": 4461,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 6000
+      "amount": 3926
     }
   },
   "counts": {
@@ -27,7 +27,7 @@
       "statusLabel": "In progress, event by event",
       "estimateLow": 11650.00,
       "estimateHigh": 12200.00,
-      "logged": 10836.74,
+      "logged": 10836.75,
       "pct": 88.8,
       "latest": "Live captions supported at the Türkiye, Greece, CEE and DACH events. Updated glossary and set-up advice shared 3 Nov",
       "deadline": "2026-12-14",
@@ -48,10 +48,10 @@
       "title": "Elevate 2026 Presentation Design",
       "stage": "revisions",
       "statusLabel": "In progress, event by event",
-      "estimateLow": 11150.00,
-      "estimateHigh": 13900.00,
-      "logged": 11657.01,
-      "pct": 83.9,
+      "estimateLow": 12050.00,
+      "estimateHigh": 15050.00,
+      "logged": 12042.02,
+      "pct": 80.0,
       "latest": "Updated budget shared 24 Nov, now including the Italy deck",
       "deadline": "2026-12-30",
       "doing": "Updating the Elevate decks market by market. Turkey, UK, Greece, CEE, Ireland and Italy are covered in the current budget",
@@ -62,8 +62,8 @@
         "date": null
       },
       "hours": {
-        "estimateHigh": 181.60,
-        "logged": 153.10
+        "estimateHigh": 197.20,
+        "logged": 158.10
       }
     },
     {
@@ -73,8 +73,8 @@
       "statusLabel": "In progress",
       "estimateLow": 3150.00,
       "estimateHigh": 3800.00,
-      "logged": 2652.50,
-      "pct": 69.8,
+      "logged": 2802.50,
+      "pct": 73.8,
       "latest": "Project started 23 Nov. Slides are being redesigned in the Booking.com template",
       "deadline": "2026-11-27",
       "doing": "Finishing the leadership deck in the Booking.com template",
@@ -86,7 +86,7 @@
       },
       "hours": {
         "estimateHigh": 48.45,
-        "logged": 35.00
+        "logged": 37.00
       }
     },
     {

@@ -1,7 +1,7 @@
 {
   "account": "Connectivity",
   "client": "Booking.com",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "budget": {
     "used": 0,
     "inProgress": 5055,
@@ -11,24 +11,19 @@
     "currency": "$",
     "expires": {
       "date": "2026-12-31",
-      "amount": 3274
+      "amount": 3399
     }
   },
   "counts": {
     "inProgress": 2,
-    "waitingApproval": 2,
+    "waitingApproval": 1,
     "drafts": 0
   },
   "actions": [
     {
-      "label": "Share the final English copy for the CPP guide (expected around 18 Jan)",
+      "label": "Confirm the next steps shared 1 Dec, then share the final English copy (expected around 18 Jan)",
       "due": "18 Jan",
       "project": "336666"
-    },
-    {
-      "label": "Review the updates shared 27 Nov and let us know any final comments",
-      "due": null,
-      "project": "345827"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -48,19 +43,19 @@
       },
       "deadline": "2026-12-22",
       "doing": "Ready to load your final English copy into the approved template when it arrives",
-      "action": "Share the final English copy (expected around 18 Jan)",
+      "action": "Confirm the next steps shared 1 Dec, then share the final English copy (expected around 18 Jan)",
       "next": {
         "asset": "English CPP Guide loaded into the design and saved as PDF (target around 25 Jan)",
         "date": null
       },
-      "latest": "Additional line graphics shared and approved 27 Nov. Timings confirmed 26 Nov",
+      "latest": "Next steps and timings outlined 1 Dec, with questions on the additional ask. Line graphics approved 27 Nov",
       "assets": "Badges approved 20 Nov, exports sent 23 Nov. Line graphics approved 27 Nov. English guide V1 shared 6 Nov"
     },
     {
       "id": "345827",
       "title": "Journey-Based Theme Enablement Assets",
-      "stage": "feedback",
-      "statusLabel": "Waiting on your review",
+      "stage": "revisions",
+      "statusLabel": "Answering your questions",
       "estimateLow": 11950.0,
       "estimateHigh": 12900.0,
       "logged": 9603.18,
@@ -69,14 +64,14 @@
         "estimateHigh": 143.3,
         "logged": 107.15
       },
-      "deadline": "2026-11-30",
-      "doing": "Replying to your 30 Nov question about sharing both tabs. Ready for any final comments",
-      "action": "Review the updates shared 27 Nov and let us know any final comments",
+      "deadline": "2026-12-18",
+      "doing": "Following up on your 1 Dec questions about the two tabs and the request for a quick sync",
+      "action": null,
       "next": {
-        "asset": "Any final changes after your review",
+        "asset": "Answers on the two tabs and any final changes",
         "date": null
       },
-      "latest": "Your question about sharing both tabs received 30 Nov. Updates based on your feedback shared 27 Nov",
+      "latest": "Both tabs confirmed as shareable 1 Dec. Your follow-up questions and sync request received 1 Dec",
       "assets": "Onboarding pack reviewed 12 Nov. Updated deck and prompt document sent 17 Nov. 2 header options shared 23 Nov. Updates shared 27 Nov"
     }
   ]

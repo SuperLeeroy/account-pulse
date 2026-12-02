@@ -1,14 +1,18 @@
 {
   "account": "Click",
   "client": "Booking.com",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "budget": {
-    "used": 0,
-    "inProgress": 7945,
-    "available": -7945,
-    "remaining": 0,
-    "total": 0,
-    "currency": "$"
+    "used": 832,
+    "inProgress": 7419,
+    "available": 2202,
+    "remaining": 9621,
+    "total": 10453,
+    "currency": "$",
+    "expires": {
+      "date": "2027-02-28",
+      "amount": 2570
+    }
   },
   "counts": {
     "inProgress": 2,
@@ -25,11 +29,11 @@
       "statusLabel": "In production, first draft reviewed",
       "estimateLow": 11700.0,
       "estimateHigh": 12500.0,
-      "logged": 1294.65,
-      "pct": 10.4,
+      "logged": 2126.21,
+      "pct": 17.0,
       "hours": {
         "estimateHigh": 185.49,
-        "logged": 19.2
+        "logged": 31.7
       },
       "deadline": "2027-01-11",
       "doing": "Working on your comments on the look and feel and designing the phase 1 deck and banners",

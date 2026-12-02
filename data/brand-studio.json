@@ -1,17 +1,17 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "budget": {
-    "used": 0,
+    "used": 480,
     "inProgress": 3848,
-    "available": 13242,
-    "remaining": 17090,
-    "total": 17090,
+    "available": 78762,
+    "remaining": 82610,
+    "total": 83090,
     "currency": "$",
     "expires": {
-      "date": "2027-02-28",
-      "amount": 7090
+      "date": "2026-12-31",
+      "amount": 59721
     }
   },
   "counts": {
@@ -132,7 +132,7 @@
     },
     {
       "id": "442519",
-      "title": "Flash Sale Campaign Concepts",
+      "title": "Super Sale Campaign",
       "stage": "prep",
       "statusLabel": "In preparation",
       "estimateLow": 0,
@@ -141,7 +141,7 @@
       "pct": null,
       "hours": {
         "estimateHigh": 0.0,
-        "logged": 1.25
+        "logged": 2.25
       },
       "deadline": "2026-11-13",
       "doing": "Preparing the project plan",

@@ -1,17 +1,17 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "budget": {
     "used": 0,
-    "inProgress": 3413,
-    "available": 14536,
-    "remaining": 17949,
-    "total": 17949,
+    "inProgress": 3034,
+    "available": 4915,
+    "remaining": 7949,
+    "total": 7949,
     "currency": "$",
     "expires": {
-      "date": "2027-02-28",
-      "amount": 2949
+      "date": "2027-03-31",
+      "amount": 7949
     }
   },
   "counts": {
@@ -92,7 +92,7 @@
         "estimateHigh": 215.9,
         "logged": 208.6
       },
-      "deadline": "2026-11-02",
+      "deadline": "2027-01-28",
       "doing": "Full video with the Brazil line sent 30 Nov. Waiting for your final sign-off",
       "action": "Review the full video and confirm it is ready to use",
       "next": {

@@ -1,17 +1,17 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "budget": {
-    "used": 0,
-    "inProgress": 24844,
-    "available": 6832,
-    "remaining": 31676,
+    "used": 2314,
+    "inProgress": 23270,
+    "available": 6093,
+    "remaining": 29362,
     "total": 31676,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 11926
+      "amount": 9612
     }
   },
   "counts": {
@@ -24,11 +24,6 @@
       "label": "Confirm any final feedback on the From Code to Check-in carousel",
       "due": null,
       "project": "328037"
-    },
-    {
-      "label": "Approve the V2 interview questions, run of day and wardrobe guide for the Shanghai Grad Scheme",
-      "due": null,
-      "project": "417129"
     },
     {
       "label": "Review the updated Culture Values icons and confirm colours and animations",
@@ -44,6 +39,11 @@
       "label": "Share the monthly highlights and confirm copy length and visuals for the Festive Deck",
       "due": null,
       "project": "479875"
+    },
+    {
+      "label": "Choose an illustration style for the People Behind the People intro",
+      "due": null,
+      "project": "481650"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -61,7 +61,7 @@
         "estimateHigh": 47.08,
         "logged": 49.3
       },
-      "deadline": "2026-11-20",
+      "deadline": "2026-12-11",
       "doing": "Ready to apply any final edits as soon as your feedback arrives",
       "action": "Confirm any final feedback on the updated carousel designs",
       "next": {
@@ -97,25 +97,25 @@
     {
       "id": "417129",
       "title": "Shanghai 2028 Grad Scheme",
-      "stage": "feedback",
-      "statusLabel": "Interview questions ready for your approval",
+      "stage": "revisions",
+      "statusLabel": "Shooting in Shanghai this week",
       "estimateLow": 12250.0,
       "estimateHigh": 13200.0,
-      "logged": 10525.43,
-      "pct": 79.7,
+      "logged": 11338.14,
+      "pct": 85.9,
       "hours": {
         "estimateHigh": 155.09,
-        "logged": 160.25
+        "logged": 169.75
       },
       "deadline": "2027-06-30",
-      "doing": "Preparing for the Shanghai shoot: video on 2 Dec, photos on 3 Dec",
-      "action": "Approve the V2 interview questions, run of day and wardrobe guide",
+      "doing": "Filming in Shanghai: video on 2 Dec, photos on 3 Dec",
+      "action": null,
       "next": {
         "asset": "Video shoot in Shanghai",
         "date": "2026-12-02"
       },
-      "latest": "V2 interview questions, run of day and wardrobe guide sent 26 Nov. Home clips and your script keyword request received 27 Nov",
-      "assets": "Concept V2, approved photography shot list, interview questions V2 and shooting schedules shared. Home clips supplied"
+      "latest": "Interview questions updated with your feedback, including the value words, and shared 1 Dec. No action needed from you",
+      "assets": "Concept V2, approved photography shot list, updated interview questions and shooting schedules shared. Home clips supplied"
     },
     {
       "id": "420498",
@@ -193,11 +193,11 @@
       "statusLabel": "Project started",
       "estimateLow": 9850.0,
       "estimateHigh": 10600.0,
-      "logged": 1408.08,
-      "pct": 13.3,
+      "logged": 1529.24,
+      "pct": 14.4,
       "hours": {
         "estimateHigh": 117.94,
-        "logged": 18.0
+        "logged": 19.25
       },
       "deadline": "2027-01-04",
       "doing": "Starting the edit, trimming where possible to reflect your stakeholder feedback",
@@ -239,11 +239,11 @@
       "statusLabel": "Building out your chosen route",
       "estimateLow": 2850.0,
       "estimateHigh": 3050.0,
-      "logged": 1755.0,
-      "pct": 57.5,
+      "logged": 1805.0,
+      "pct": 59.2,
       "hours": {
         "estimateHigh": 33.19,
-        "logged": 18.75
+        "logged": 19.25
       },
       "deadline": "2026-12-09",
       "doing": "Developing Option 1 (Windows) into the full advent calendar deck",
@@ -252,31 +252,31 @@
         "asset": "Full deck in Option 1",
         "date": null
       },
-      "latest": "V1 with two routes sent 27 Nov and you chose Option 1 (Windows). You are checking copy and visuals with your team",
+      "latest": "V1 with two routes sent 27 Nov and you chose Option 1 (Windows). Your team can confirm copy and visuals from 3 Dec",
       "assets": "Deck V1 (2 routes) sent. Monthly highlights still to come from you"
     },
     {
       "id": "481650",
       "title": "People Behind the People",
-      "stage": "revisions",
-      "statusLabel": "In production",
+      "stage": "feedback",
+      "statusLabel": "Intro style ready for your review",
       "estimateLow": 11150.0,
       "estimateHigh": 12050.0,
-      "logged": 1090.01,
-      "pct": 9.0,
+      "logged": 2420.01,
+      "pct": 20.1,
       "hours": {
         "estimateHigh": 130.69,
-        "logged": 13.0
+        "logged": 26.75
       },
       "deadline": "2026-12-14",
-      "doing": "Editing in portrait with a blue background and lower thirds for names and titles",
-      "action": null,
+      "doing": "Ready to build the full storyboard once you choose an intro style",
+      "action": "Choose an illustration style for the series intro",
       "next": {
-        "asset": "Full timeline for this video",
+        "asset": "Full storyboard in your chosen style",
         "date": null
       },
-      "latest": "Format, background, lower thirds and guest names confirmed 30 Nov. Project summary approved 27 Nov",
-      "assets": "Videos for all featured colleagues and host photos supplied"
+      "latest": "Two illustration styles for the series intro sent 1 Dec. You plan to share feedback on 2 Dec",
+      "assets": "Videos for all featured colleagues and host photos supplied. Intro style moodboard sent"
     },
     {
       "id": "483416",
@@ -306,13 +306,13 @@
       "title": "Career Site Video Banner",
       "stage": "prep",
       "statusLabel": "In preparation",
-      "estimateLow": 0.0,
-      "estimateHigh": 0.0,
+      "estimateLow": 2500.0,
+      "estimateHigh": 2700.0,
       "logged": 0.0,
-      "pct": null,
+      "pct": 0.0,
       "hours": {
-        "estimateHigh": 0,
-        "logged": 0
+        "estimateHigh": 29.5,
+        "logged": 1.0
       },
       "deadline": "2026-12-08",
       "doing": "Reviewing your brief and planning how to reuse footage from this year's shoots",

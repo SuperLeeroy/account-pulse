@@ -1,22 +1,22 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "budget": {
-    "used": 2314,
-    "inProgress": 23270,
-    "available": 6093,
-    "remaining": 29362,
+    "used": 5204,
+    "inProgress": 45909,
+    "available": -19436,
+    "remaining": 26472,
     "total": 31676,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 9612
+      "amount": 6722
     }
   },
   "counts": {
-    "inProgress": 9,
-    "waitingApproval": 5,
+    "inProgress": 10,
+    "waitingApproval": 3,
     "drafts": 2
   },
   "actions": [
@@ -34,16 +34,6 @@
       "label": "Review the updated Software Engineering Graduate Campaign designs",
       "due": null,
       "project": "453571"
-    },
-    {
-      "label": "Share the monthly highlights and confirm copy length and visuals for the Festive Deck",
-      "due": null,
-      "project": "479875"
-    },
-    {
-      "label": "Choose an illustration style for the People Behind the People intro",
-      "due": null,
-      "project": "481650"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -53,12 +43,12 @@
       "title": "From Code to Check-in Podcast",
       "stage": "feedback",
       "statusLabel": "Waiting on your feedback",
-      "estimateLow": 3350.0,
-      "estimateHigh": 3600.0,
+      "estimateLow": 4400.0,
+      "estimateHigh": 4700.0,
       "logged": 3722.12,
-      "pct": 103.4,
+      "pct": 79.2,
       "hours": {
-        "estimateHigh": 47.08,
+        "estimateHigh": 61.75,
         "logged": 49.3
       },
       "deadline": "2026-12-11",
@@ -99,20 +89,20 @@
       "title": "Shanghai 2028 Grad Scheme",
       "stage": "revisions",
       "statusLabel": "Shooting in Shanghai this week",
-      "estimateLow": 12250.0,
-      "estimateHigh": 13200.0,
-      "logged": 11338.14,
-      "pct": 85.9,
+      "estimateLow": 34650.0,
+      "estimateHigh": 35700.0,
+      "logged": 13253.57,
+      "pct": 37.1,
       "hours": {
-        "estimateHigh": 155.09,
-        "logged": 169.75
+        "estimateHigh": 197.09,
+        "logged": 197.25
       },
       "deadline": "2027-06-30",
       "doing": "Filming in Shanghai: video on 2 Dec, photos on 3 Dec",
       "action": null,
       "next": {
-        "asset": "Video shoot in Shanghai",
-        "date": "2026-12-02"
+        "asset": "Photo shoot in Shanghai",
+        "date": "2026-12-03"
       },
       "latest": "Interview questions updated with your feedback, including the value words, and shared 1 Dec. No action needed from you",
       "assets": "Concept V2, approved photography shot list, updated interview questions and shooting schedules shared. Home clips supplied"
@@ -193,11 +183,11 @@
       "statusLabel": "Project started",
       "estimateLow": 9850.0,
       "estimateHigh": 10600.0,
-      "logged": 1529.24,
-      "pct": 14.4,
+      "logged": 2013.86,
+      "pct": 19.0,
       "hours": {
         "estimateHigh": 117.94,
-        "logged": 19.25
+        "logged": 24.25
       },
       "deadline": "2027-01-04",
       "doing": "Starting the edit, trimming where possible to reflect your stakeholder feedback",
@@ -236,7 +226,7 @@
       "id": "479875",
       "title": "Talent All Hands Festive Deck 2026",
       "stage": "revisions",
-      "statusLabel": "Building out your chosen route",
+      "statusLabel": "Adding your copy to the deck",
       "estimateLow": 2850.0,
       "estimateHigh": 3050.0,
       "logged": 1805.0,
@@ -246,41 +236,87 @@
         "logged": 19.25
       },
       "deadline": "2026-12-09",
-      "doing": "Developing Option 1 (Windows) into the full advent calendar deck",
-      "action": "Share the monthly highlights and confirm copy length and visuals",
+      "doing": "Adding your copy to the Option 1 (Windows) deck, set up so your team can edit the text",
+      "action": null,
       "next": {
-        "asset": "Full deck in Option 1",
+        "asset": "Updated deck with your copy",
         "date": null
       },
-      "latest": "V1 with two routes sent 27 Nov and you chose Option 1 (Windows). Your team can confirm copy and visuals from 3 Dec",
-      "assets": "Deck V1 (2 routes) sent. Monthly highlights still to come from you"
+      "latest": "You shared the copy on 2 Dec and confirmed the illustrations. We will confirm when to expect the updated deck",
+      "assets": "Deck V1 (2 routes) sent. Your copy supplied 2 Dec"
     },
     {
       "id": "481650",
       "title": "People Behind the People",
-      "stage": "feedback",
-      "statusLabel": "Intro style ready for your review",
+      "stage": "revisions",
+      "statusLabel": "Building your storyboard",
       "estimateLow": 11150.0,
       "estimateHigh": 12050.0,
-      "logged": 2420.01,
-      "pct": 20.1,
+      "logged": 2770.01,
+      "pct": 23.0,
       "hours": {
         "estimateHigh": 130.69,
-        "logged": 26.75
+        "logged": 30.25
       },
       "deadline": "2026-12-14",
-      "doing": "Ready to build the full storyboard once you choose an intro style",
-      "action": "Choose an illustration style for the series intro",
+      "doing": "Building the full storyboard in Option 2, with the host in long wavy hair",
+      "action": null,
       "next": {
-        "asset": "Full storyboard in your chosen style",
+        "asset": "Full storyboard in Option 2",
         "date": null
       },
-      "latest": "Two illustration styles for the series intro sent 1 Dec. You plan to share feedback on 2 Dec",
+      "latest": "You chose Option 2 for the series intro on 2 Dec, with positive feedback overall",
       "assets": "Videos for all featured colleagues and host photos supplied. Intro style moodboard sent"
     },
     {
       "id": "483416",
       "title": "Talent Creator Lab 2027 Recruitment",
+      "stage": "prep",
+      "statusLabel": "Plan approved",
+      "estimateLow": 6000.0,
+      "estimateHigh": 6600.0,
+      "logged": 0.0,
+      "pct": 0.0,
+      "hours": {
+        "estimateHigh": 74.45,
+        "logged": 4.75
+      },
+      "deadline": "2027-01-11",
+      "doing": "Getting started on your video now the plan is approved",
+      "action": null,
+      "next": {
+        "asset": "First draft",
+        "date": null
+      },
+      "latest": "Plan approved 2 Dec. You confirmed the copy only needs to mention it is for employer brand",
+      "assets": "Brief submitted"
+    },
+    {
+      "id": "500848",
+      "title": "Career Site Video Banner",
+      "stage": "revisions",
+      "statusLabel": "In production",
+      "estimateLow": 2500.0,
+      "estimateHigh": 2700.0,
+      "logged": 105.0,
+      "pct": 3.9,
+      "hours": {
+        "estimateHigh": 29.5,
+        "logged": 1.5
+      },
+      "deadline": "2026-12-08",
+      "doing": "Creating the 16:9 banner video using footage from this year's shoots",
+      "action": null,
+      "next": {
+        "asset": "Career site video banner",
+        "date": "2026-12-08"
+      },
+      "latest": "Plan approved 2 Dec and work has started. You confirmed the 16:9 format the same day",
+      "assets": "Brief submitted. No new footage, we will reuse this year's shoot footage"
+    },
+    {
+      "id": "504453",
+      "title": "Blog Story IG Template",
       "stage": "prep",
       "statusLabel": "In preparation",
       "estimateLow": 0.0,
@@ -289,40 +325,17 @@
       "pct": null,
       "hours": {
         "estimateHigh": 0,
-        "logged": 3.75
+        "logged": 0.0
       },
-      "deadline": "2027-01-11",
-      "doing": "Preparing the project plan, including the copy, for your approval",
+      "deadline": "2026-12-17",
+      "doing": "Reviewing your brief before sharing a project summary for your approval",
       "action": null,
       "next": {
         "asset": "Project summary for your approval",
         "date": null
       },
-      "latest": "Brief received 20 Nov. You confirmed on 30 Nov that we write the copy",
+      "latest": "Brief received 2 Dec",
       "assets": "Brief submitted"
-    },
-    {
-      "id": "500848",
-      "title": "Career Site Video Banner",
-      "stage": "prep",
-      "statusLabel": "In preparation",
-      "estimateLow": 2500.0,
-      "estimateHigh": 2700.0,
-      "logged": 0.0,
-      "pct": 0.0,
-      "hours": {
-        "estimateHigh": 29.5,
-        "logged": 1.0
-      },
-      "deadline": "2026-12-08",
-      "doing": "Reviewing your brief and planning how to reuse footage from this year's shoots",
-      "action": null,
-      "next": {
-        "asset": "Project summary for your approval",
-        "date": null
-      },
-      "latest": "Brief received 30 Nov. You let us know the same day that we should reuse footage from this year's shoots",
-      "assets": "Brief submitted. No new footage, we will reuse this year's shoot footage"
     }
   ]
 }

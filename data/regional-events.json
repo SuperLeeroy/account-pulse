@@ -1,17 +1,17 @@
 {
   "account": "Regional Events",
   "client": "Booking.com",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "budget": {
-    "used": 535,
-    "inProgress": 5528,
-    "available": -1602,
-    "remaining": 3926,
+    "used": 573,
+    "inProgress": 5494,
+    "available": -1605,
+    "remaining": 3889,
     "total": 4461,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 3926
+      "amount": 3889
     }
   },
   "counts": {
@@ -50,8 +50,8 @@
       "statusLabel": "In progress, event by event",
       "estimateLow": 12050.00,
       "estimateHigh": 15050.00,
-      "logged": 12042.02,
-      "pct": 80.0,
+      "logged": 12079.52,
+      "pct": 80.3,
       "latest": "Updated budget shared 24 Nov, now including the Italy deck",
       "deadline": "2026-12-30",
       "doing": "Updating the Elevate decks market by market. Turkey, UK, Greece, CEE, Ireland and Italy are covered in the current budget",
@@ -63,7 +63,7 @@
       },
       "hours": {
         "estimateHigh": 197.20,
-        "logged": 158.10
+        "logged": 158.60
       }
     },
     {

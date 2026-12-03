@@ -1,17 +1,17 @@
 {
   "account": "Click",
   "client": "Booking.com",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "budget": {
-    "used": 832,
-    "inProgress": 7419,
-    "available": 2202,
-    "remaining": 9621,
+    "used": 1590,
+    "inProgress": 6939,
+    "available": 1923,
+    "remaining": 8863,
     "total": 10453,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 2570
+      "amount": 1812
     }
   },
   "counts": {
@@ -29,20 +29,20 @@
       "statusLabel": "In production, first draft reviewed",
       "estimateLow": 11700.0,
       "estimateHigh": 12500.0,
-      "logged": 2126.21,
-      "pct": 17.0,
+      "logged": 2884.59,
+      "pct": 23.1,
       "hours": {
         "estimateHigh": 185.49,
-        "logged": 31.7
+        "logged": 43.1
       },
       "deadline": "2027-01-11",
-      "doing": "Working on your comments on the look and feel and designing the phase 1 deck and banners",
+      "doing": "Designing the phase 1 deck and banners, with GIFs based on your banner comments",
       "action": null,
       "next": {
         "asset": "Deck and banners, first draft",
         "date": "2026-12-04"
       },
-      "latest": "Look and feel V1 shared 30 Nov. You sent comments the same day and asked for the first assets by 4 Dec",
+      "latest": "Look and feel V1 shared 30 Nov. On 2 Dec we confirmed the deck and banners for 4 Dec and you approved going ahead with the GIFs",
       "assets": "Look and feel V1 shared 30 Nov. You asked to bring phase 1 forward to 4 Dec. Phase 2 due by 11 Jan 2027"
     },
     {

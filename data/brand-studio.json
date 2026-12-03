@@ -1,22 +1,22 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "budget": {
     "used": 480,
     "inProgress": 3848,
-    "available": 78762,
-    "remaining": 82610,
-    "total": 83090,
+    "available": 12762,
+    "remaining": 16610,
+    "total": 17090,
     "currency": "$",
     "expires": {
-      "date": "2026-12-31",
-      "amount": 59721
+      "date": "2027-02-28",
+      "amount": 6610
     }
   },
   "counts": {
     "inProgress": 3,
-    "waitingApproval": 3,
+    "waitingApproval": 4,
     "drafts": 3
   },
   "actions": [
@@ -34,6 +34,11 @@
       "label": "Confirm you are happy with the video so we can close",
       "due": null,
       "project": "246634"
+    },
+    {
+      "label": "Share the exact screen dimensions and frame rate once you have them",
+      "due": null,
+      "project": "504439"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -45,7 +50,7 @@
       "statusLabel": "Waiting on your feedback",
       "estimateLow": 3100.0,
       "estimateHigh": 3800.0,
-      "logged": 1771.43,
+      "logged": 1771.42,
       "pct": 46.6,
       "hours": {
         "estimateHigh": 48.8,
@@ -91,7 +96,7 @@
       "statusLabel": "Waiting on your feedback",
       "estimateLow": 14950.0,
       "estimateHigh": 16150.0,
-      "logged": 13727.25,
+      "logged": 13727.24,
       "pct": 85.0,
       "hours": {
         "estimateHigh": 189.28,
@@ -151,6 +156,29 @@
         "date": null
       },
       "latest": "Not yet started",
+      "assets": "Awaiting kick-off"
+    },
+    {
+      "id": "504439",
+      "title": "Motion Designs",
+      "stage": "prep",
+      "statusLabel": "In preparation",
+      "estimateLow": 0,
+      "estimateHigh": 0,
+      "logged": 0,
+      "pct": null,
+      "hours": {
+        "estimateHigh": 0.0,
+        "logged": 0.0
+      },
+      "deadline": "2026-12-11",
+      "doing": "Reviewing your brief and creative direction deck",
+      "action": "Share the exact screen dimensions and frame rate once you have them",
+      "next": {
+        "asset": "Project plan",
+        "date": null
+      },
+      "latest": "Brief and creative direction deck received 2 Dec",
       "assets": "Awaiting kick-off"
     },
     {

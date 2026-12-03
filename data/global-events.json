@@ -1,21 +1,21 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "budget": {
-    "used": 0,
-    "inProgress": 3034,
-    "available": 4915,
-    "remaining": 7949,
+    "used": 663,
+    "inProgress": 4651,
+    "available": 2636,
+    "remaining": 7287,
     "total": 7949,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 7949
+      "amount": 7287
     }
   },
   "counts": {
-    "inProgress": 4,
+    "inProgress": 5,
     "waitingApproval": 2,
     "drafts": 11
   },
@@ -33,6 +33,29 @@
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
   "projects": [
+    {
+      "id": "504438",
+      "title": "Fitur Event Assets - Resizing",
+      "stage": "revisions",
+      "statusLabel": "In production",
+      "estimateLow": 2300.0,
+      "estimateHigh": 2450.0,
+      "logged": 662.5,
+      "pct": 27.0,
+      "hours": {
+        "estimateHigh": 21.68,
+        "logged": 5.3
+      },
+      "deadline": "2026-12-03",
+      "doing": "Creating the FITUR booth designs and image options for Madrid",
+      "action": null,
+      "next": {
+        "asset": "Booth designs and image options",
+        "date": "2026-12-03"
+      },
+      "latest": "You approved the project plan 2 Dec. We aim to share the designs 3 Dec before 11:00 CET",
+      "assets": "Front wall pattern, two sets of five Spain and Madrid image options, and the logo and mission statement sticker"
+    },
     {
       "id": "469318",
       "title": "Photography Overview for Events",

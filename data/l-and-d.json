@@ -1,7 +1,7 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "budget": {
     "used": 0,
     "inProgress": 117,
@@ -67,6 +67,26 @@
       },
       "latest": "Updated slide designs (several options) sent 23 Nov. All work approved 23 Nov",
       "assets": "Template slides delivered and approved. Nothing outstanding"
+    },
+    {
+      "id": "504440",
+      "title": "Executive Development Program Directory - Cohort 3",
+      "stage": "prep",
+      "statusLabel": "Getting started",
+      "estimateLow": 0.00,
+      "estimateHigh": 0.00,
+      "logged": 0.00,
+      "pct": null,
+      "hours": {"estimateHigh": 0.00, "logged": 0.00},
+      "deadline": "2027-01-04",
+      "doing": "Reviewing your brief and preparing the project plan",
+      "action": null,
+      "next": {
+        "asset": "Project plan and estimate",
+        "date": null
+      },
+      "latest": "Brief submitted 2 Dec",
+      "assets": "Executive Development Program directory for Cohort 3"
     }
   ]
 }

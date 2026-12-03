@@ -1,7 +1,7 @@
 {
   "account": "Connectivity",
   "client": "Booking.com",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "budget": {
     "used": 0,
     "inProgress": 5055,
@@ -11,7 +11,7 @@
     "currency": "$",
     "expires": {
       "date": "2026-12-31",
-      "amount": 3399
+      "amount": 3274
     }
   },
   "counts": {
@@ -21,7 +21,7 @@
   },
   "actions": [
     {
-      "label": "Confirm the next steps shared 1 Dec, then share the final English copy (expected around 18 Jan)",
+      "label": "Share the final English copy by 18 Jan",
       "due": "18 Jan",
       "project": "336666"
     }
@@ -43,12 +43,12 @@
       },
       "deadline": "2026-12-22",
       "doing": "Ready to load your final English copy into the approved template when it arrives",
-      "action": "Confirm the next steps shared 1 Dec, then share the final English copy (expected around 18 Jan)",
+      "action": "Share the final English copy by 18 Jan",
       "next": {
-        "asset": "English CPP Guide loaded into the design and saved as PDF (target around 25 Jan)",
-        "date": null
+        "asset": "Final English CPP Guide as a PDF",
+        "date": "2027-01-25"
       },
-      "latest": "Next steps and timings outlined 1 Dec, with questions on the additional ask. Line graphics approved 27 Nov",
+      "latest": "Plan confirmed 2 Dec, with your final English copy due by 18 Jan. Line graphics approved 27 Nov",
       "assets": "Badges approved 20 Nov, exports sent 23 Nov. Line graphics approved 27 Nov. English guide V1 shared 6 Nov"
     },
     {

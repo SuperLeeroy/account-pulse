@@ -1,7 +1,7 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "budget": {
     "used": 480,
     "inProgress": 3848,
@@ -16,7 +16,7 @@
   },
   "counts": {
     "inProgress": 3,
-    "waitingApproval": 4,
+    "waitingApproval": 5,
     "drafts": 3
   },
   "actions": [
@@ -34,6 +34,11 @@
       "label": "Confirm you are happy with the video so we can close",
       "due": null,
       "project": "246634"
+    },
+    {
+      "label": "Review and approve the project plan sent 3 Dec",
+      "due": null,
+      "project": "442519"
     },
     {
       "label": "Share the exact screen dimensions and frame rate once you have them",
@@ -138,25 +143,25 @@
     {
       "id": "442519",
       "title": "Super Sale Campaign",
-      "stage": "prep",
-      "statusLabel": "In preparation",
-      "estimateLow": 0,
-      "estimateHigh": 0,
-      "logged": 0,
-      "pct": null,
+      "stage": "feedback",
+      "statusLabel": "Plan ready for your review",
+      "estimateLow": 10650.0,
+      "estimateHigh": 12250.0,
+      "logged": 0.0,
+      "pct": 0.0,
       "hours": {
-        "estimateHigh": 0.0,
-        "logged": 2.25
+        "estimateHigh": 135.13,
+        "logged": 3.75
       },
-      "deadline": "2026-11-13",
-      "doing": "Preparing the project plan",
-      "action": null,
+      "deadline": "2027-01-29",
+      "doing": "Plan shared for the concept creation phase; rollout to be scoped once channels and sizes are known",
+      "action": "Review and approve the project plan sent 3 Dec",
       "next": {
-        "asset": "Project plan",
+        "asset": "Plan approval",
         "date": null
       },
-      "latest": "Not yet started",
-      "assets": "Awaiting kick-off"
+      "latest": "Project plan sent 3 Dec",
+      "assets": "Project plan shared. Rollout assets to be scoped later"
     },
     {
       "id": "504439",
@@ -172,7 +177,7 @@
         "logged": 0.0
       },
       "deadline": "2026-12-11",
-      "doing": "Reviewing your brief and creative direction deck",
+      "doing": "We will scope the project once we have the screen details",
       "action": "Share the exact screen dimensions and frame rate once you have them",
       "next": {
         "asset": "Project plan",

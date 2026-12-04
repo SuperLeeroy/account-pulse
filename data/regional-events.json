@@ -1,17 +1,17 @@
 {
   "account": "Regional Events",
   "client": "Booking.com",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "budget": {
-    "used": 573,
-    "inProgress": 5494,
+    "used": 743,
+    "inProgress": 5324,
     "available": -1605,
-    "remaining": 3889,
+    "remaining": 3719,
     "total": 4461,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 3889
+      "amount": 3719
     }
   },
   "counts": {
@@ -27,8 +27,8 @@
       "statusLabel": "In progress, event by event",
       "estimateLow": 11650.00,
       "estimateHigh": 12200.00,
-      "logged": 10836.75,
-      "pct": 88.8,
+      "logged": 10879.25,
+      "pct": 89.2,
       "latest": "Live captions supported at the Türkiye, Greece, CEE and DACH events. Updated glossary and set-up advice shared 3 Nov",
       "deadline": "2026-12-14",
       "doing": "Supporting live captions and translation event by event, and refining the glossary as we go",
@@ -40,7 +40,7 @@
       },
       "hours": {
         "estimateHigh": 77.43,
-        "logged": 64.75
+        "logged": 65.25
       }
     },
     {
@@ -73,8 +73,8 @@
       "statusLabel": "In progress",
       "estimateLow": 3150.00,
       "estimateHigh": 3800.00,
-      "logged": 2802.50,
-      "pct": 73.8,
+      "logged": 2930.00,
+      "pct": 77.1,
       "latest": "Project started 23 Nov. Slides are being redesigned in the Booking.com template",
       "deadline": "2026-11-27",
       "doing": "Finishing the leadership deck in the Booking.com template",
@@ -86,7 +86,7 @@
       },
       "hours": {
         "estimateHigh": 48.45,
-        "logged": 37.00
+        "logged": 38.50
       }
     },
     {

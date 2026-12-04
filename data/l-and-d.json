@@ -1,7 +1,7 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "budget": {
     "used": 0,
     "inProgress": 117,
@@ -16,7 +16,7 @@
   },
   "counts": {
     "inProgress": 2,
-    "waitingApproval": 1,
+    "waitingApproval": 2,
     "drafts": 10
   },
   "actions": [
@@ -24,6 +24,11 @@
       "label": "Let us know if the links were kept in the Graduate Learning Journey deck so we can close",
       "due": null,
       "project": "299635"
+    },
+    {
+      "label": "Share the Cohort 3 participant details when ready so we can get started",
+      "due": null,
+      "project": "504440"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -72,20 +77,20 @@
       "id": "504440",
       "title": "Executive Development Program Directory - Cohort 3",
       "stage": "prep",
-      "statusLabel": "Getting started",
+      "statusLabel": "Waiting on your content",
       "estimateLow": 0.00,
       "estimateHigh": 0.00,
       "logged": 0.00,
       "pct": null,
       "hours": {"estimateHigh": 0.00, "logged": 0.00},
       "deadline": "2027-01-04",
-      "doing": "Reviewing your brief and preparing the project plan",
-      "action": null,
+      "doing": "Brief reviewed. We will start as soon as the Cohort 3 participant details arrive",
+      "action": "Share the Cohort 3 participant details when ready so we can get started",
       "next": {
-        "asset": "Project plan and estimate",
+        "asset": "Your Cohort 3 participant details",
         "date": null
       },
-      "latest": "Brief submitted 2 Dec",
+      "latest": "Brief submitted 2 Dec. We confirmed 3 Dec we will start once all Cohort 3 content is in",
       "assets": "Executive Development Program directory for Cohort 3"
     }
   ]

@@ -1,22 +1,22 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "budget": {
-    "used": 5204,
-    "inProgress": 45909,
-    "available": -19436,
-    "remaining": 26472,
+    "used": 7331,
+    "inProgress": 44788,
+    "available": -20442,
+    "remaining": 24346,
     "total": 31676,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 6722
+      "amount": 4596
     }
   },
   "counts": {
     "inProgress": 10,
-    "waitingApproval": 3,
+    "waitingApproval": 5,
     "drafts": 2
   },
   "actions": [
@@ -31,9 +31,19 @@
       "project": "420498"
     },
     {
-      "label": "Review the updated Software Engineering Graduate Campaign designs",
+      "label": "Confirm the Podcast Series EC Episode timeline shared on 3 Dec",
       "due": null,
-      "project": "453571"
+      "project": "455322"
+    },
+    {
+      "label": "Share feedback on the People Behind the People first video draft and jingle options",
+      "due": null,
+      "project": "481650"
+    },
+    {
+      "label": "Review and approve the Blog Story IG Template project plan",
+      "due": null,
+      "project": "504453"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -45,11 +55,11 @@
       "statusLabel": "Waiting on your feedback",
       "estimateLow": 4400.0,
       "estimateHigh": 4700.0,
-      "logged": 3722.12,
-      "pct": 79.2,
+      "logged": 3792.12,
+      "pct": 80.7,
       "hours": {
         "estimateHigh": 61.75,
-        "logged": 49.3
+        "logged": 50.3
       },
       "deadline": "2026-12-11",
       "doing": "Ready to apply any final edits as soon as your feedback arrives",
@@ -68,11 +78,11 @@
       "statusLabel": "Delivered and approved",
       "estimateLow": 8400.0,
       "estimateHigh": 9050.0,
-      "logged": 4957.0,
-      "pct": 54.8,
+      "logged": 5477.0,
+      "pct": 60.5,
       "hours": {
         "estimateHigh": 98.4,
-        "logged": 54.1
+        "logged": 59.3
       },
       "deadline": "2026-11-30",
       "doing": "Preparing your working files, then closing the project",
@@ -91,18 +101,18 @@
       "statusLabel": "Shooting in Shanghai this week",
       "estimateLow": 34650.0,
       "estimateHigh": 35700.0,
-      "logged": 13253.57,
-      "pct": 37.1,
+      "logged": 13671.29,
+      "pct": 38.3,
       "hours": {
         "estimateHigh": 197.09,
-        "logged": 197.25
+        "logged": 202.75
       },
       "deadline": "2027-06-30",
       "doing": "Filming in Shanghai: video on 2 Dec, photos on 3 Dec",
       "action": null,
       "next": {
-        "asset": "Photo shoot in Shanghai",
-        "date": "2026-12-03"
+        "asset": "Next steps after the Shanghai shoots",
+        "date": null
       },
       "latest": "Interview questions updated with your feedback, including the value words, and shared 1 Dec. No action needed from you",
       "assets": "Concept V2, approved photography shot list, updated interview questions and shooting schedules shared. Home clips supplied"
@@ -114,11 +124,11 @@
       "statusLabel": "Waiting on your feedback",
       "estimateLow": 14750.0,
       "estimateHigh": 15900.0,
-      "logged": 11679.03,
-      "pct": 73.5,
+      "logged": 11749.03,
+      "pct": 73.9,
       "hours": {
         "estimateHigh": 189.74,
-        "logged": 134.65
+        "logged": 135.65
       },
       "deadline": "2026-12-31",
       "doing": "Refining colours and animations; the brand guide follows once these are approved",
@@ -156,47 +166,47 @@
     {
       "id": "453571",
       "title": "Software Engineering Graduate Campaign 2027",
-      "stage": "feedback",
-      "statusLabel": "Waiting on your feedback",
-      "estimateLow": 3800.0,
-      "estimateHigh": 4050.0,
-      "logged": 3268.59,
-      "pct": 80.7,
+      "stage": "revisions",
+      "statusLabel": "Making your final changes",
+      "estimateLow": 4150.0,
+      "estimateHigh": 4500.0,
+      "logged": 3338.59,
+      "pct": 74.2,
       "hours": {
-        "estimateHigh": 49.94,
-        "logged": 40.05
+        "estimateHigh": 54.32,
+        "logged": 41.05
       },
-      "deadline": "2026-11-30",
-      "doing": "Ready to make final changes after your feedback",
-      "action": "Review the updated campaign designs",
+      "deadline": "2026-12-10",
+      "doing": "Updating Teaser B and the IG post with your 3 Dec feedback and preparing the approved finals",
+      "action": null,
       "next": {
-        "asset": "Final campaign designs after your feedback",
+        "asset": "Updated Teaser B, IG post and final assets",
         "date": null
       },
-      "latest": "Updated designs with your 23 Nov changes sent 26 Nov. Bootcamp photo question answered 27 Nov",
-      "assets": "Teasers, hiring carousel, IG story, feed post and digital screen sent. Bootcamp photos supplied 24 Nov"
+      "latest": "You approved the hiring carousel, IG story, Teaser A and campus screen on 3 Dec, with changes to Teaser B and the IG post",
+      "assets": "Teasers, hiring carousel, IG story, feed post and digital screen sent. Most approved 3 Dec. Bootcamp photos supplied 24 Nov"
     },
     {
       "id": "455322",
       "title": "Podcast Series EC Episode",
-      "stage": "prep",
-      "statusLabel": "Project started",
-      "estimateLow": 9850.0,
-      "estimateHigh": 10600.0,
-      "logged": 2013.86,
-      "pct": 19.0,
+      "stage": "revisions",
+      "statusLabel": "Editing in progress",
+      "estimateLow": 9900.0,
+      "estimateHigh": 10650.0,
+      "logged": 2772.85,
+      "pct": 26.0,
       "hours": {
-        "estimateHigh": 117.94,
-        "logged": 24.25
+        "estimateHigh": 119.04,
+        "logged": 33.25
       },
       "deadline": "2027-01-04",
-      "doing": "Starting the edit, trimming where possible to reflect your stakeholder feedback",
-      "action": null,
+      "doing": "Editing the hero podcast video and creating the key visual, trimming to reflect your stakeholder feedback",
+      "action": "Confirm the timeline we shared on 3 Dec works for you",
       "next": {
-        "asset": "Key visual",
-        "date": "2026-12-15"
+        "asset": "Hero podcast video, version 1",
+        "date": "2026-12-07"
       },
-      "latest": "Plan approved 24 Nov. You agreed on 27 Nov that we trim the edit to reflect your stakeholder feedback",
+      "latest": "Timeline shared 3 Dec: hero video version 1 on 7 Dec, key visual version 1 on 8 Dec, version 2 of both on 11 Dec",
       "assets": "EC and ML recordings and 2 scripts supplied. Nothing sent yet"
     },
     {
@@ -229,11 +239,11 @@
       "statusLabel": "Adding your copy to the deck",
       "estimateLow": 2850.0,
       "estimateHigh": 3050.0,
-      "logged": 1805.0,
-      "pct": 59.2,
+      "logged": 1875.0,
+      "pct": 61.5,
       "hours": {
         "estimateHigh": 33.19,
-        "logged": 19.25
+        "logged": 20.25
       },
       "deadline": "2026-12-09",
       "doing": "Adding your copy to the Option 1 (Windows) deck, set up so your team can edit the text",
@@ -248,25 +258,25 @@
     {
       "id": "481650",
       "title": "People Behind the People",
-      "stage": "revisions",
-      "statusLabel": "Building your storyboard",
+      "stage": "feedback",
+      "statusLabel": "Waiting on your feedback",
       "estimateLow": 11150.0,
       "estimateHigh": 12050.0,
-      "logged": 2770.01,
-      "pct": 23.0,
+      "logged": 2820.02,
+      "pct": 23.4,
       "hours": {
         "estimateHigh": 130.69,
-        "logged": 30.25
+        "logged": 30.75
       },
       "deadline": "2026-12-14",
-      "doing": "Building the full storyboard in Option 2, with the host in long wavy hair",
-      "action": null,
+      "doing": "Ready to refine the video once your team has reviewed it, using the Option 2 intro animation",
+      "action": "Share your feedback on the first video draft and jingle options",
       "next": {
-        "asset": "Full storyboard in Option 2",
+        "asset": "Updated video after your feedback",
         "date": null
       },
-      "latest": "You chose Option 2 for the series intro on 2 Dec, with positive feedback overall",
-      "assets": "Videos for all featured colleagues and host photos supplied. Intro style moodboard sent"
+      "latest": "First video draft and jingle options sent 3 Dec. We confirmed the final will use the Option 2 intro animation",
+      "assets": "Videos for all featured colleagues and host photos supplied. Intro moodboard, first video draft and jingle options sent"
     },
     {
       "id": "483416",
@@ -298,11 +308,11 @@
       "statusLabel": "In production",
       "estimateLow": 2500.0,
       "estimateHigh": 2700.0,
-      "logged": 105.0,
-      "pct": 3.9,
+      "logged": 205.01,
+      "pct": 7.6,
       "hours": {
         "estimateHigh": 29.5,
-        "logged": 1.5
+        "logged": 2.5
       },
       "deadline": "2026-12-08",
       "doing": "Creating the 16:9 banner video using footage from this year's shoots",
@@ -318,23 +328,23 @@
       "id": "504453",
       "title": "Blog Story IG Template",
       "stage": "prep",
-      "statusLabel": "In preparation",
-      "estimateLow": 0.0,
-      "estimateHigh": 0.0,
+      "statusLabel": "Plan ready for your approval",
+      "estimateLow": 1250.0,
+      "estimateHigh": 1350.0,
       "logged": 0.0,
-      "pct": null,
+      "pct": 0.0,
       "hours": {
-        "estimateHigh": 0,
+        "estimateHigh": 14.79,
         "logged": 0.0
       },
       "deadline": "2026-12-17",
-      "doing": "Reviewing your brief before sharing a project summary for your approval",
-      "action": null,
+      "doing": "Ready to start as soon as you approve the project plan",
+      "action": "Review and approve the project plan",
       "next": {
-        "asset": "Project summary for your approval",
-        "date": null
+        "asset": "First draft",
+        "date": "2026-12-09"
       },
-      "latest": "Brief received 2 Dec",
+      "latest": "Project plan shared 3 Dec. First draft planned for 9 Dec once the plan is approved",
       "assets": "Brief submitted"
     }
   ]

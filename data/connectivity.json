@@ -1,17 +1,17 @@
 {
   "account": "Connectivity",
   "client": "Booking.com",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "budget": {
-    "used": 0,
-    "inProgress": 5055,
-    "available": -1656,
-    "remaining": 3399,
+    "used": 259,
+    "inProgress": 4937,
+    "available": -1796,
+    "remaining": 3140,
     "total": 3399,
     "currency": "$",
     "expires": {
       "date": "2026-12-31",
-      "amount": 3274
+      "amount": 3015
     }
   },
   "counts": {
@@ -33,13 +33,13 @@
       "title": "CPP 27 Go-to-Market Campaign",
       "stage": "hold",
       "statusLabel": "Waiting on final English copy",
-      "estimateLow": 4950.0,
-      "estimateHigh": 5250.0,
-      "logged": 2192.0,
-      "pct": 41.8,
+      "estimateLow": 5100.0,
+      "estimateHigh": 5400.0,
+      "logged": 2297.0,
+      "pct": 42.5,
       "hours": {
-        "estimateHigh": 83.83,
-        "logged": 45.2
+        "estimateHigh": 85.83,
+        "logged": 46.7
       },
       "deadline": "2026-12-22",
       "doing": "Ready to load your final English copy into the approved template when it arrives",
@@ -48,31 +48,31 @@
         "asset": "Final English CPP Guide as a PDF",
         "date": "2027-01-25"
       },
-      "latest": "Plan confirmed 2 Dec, with your final English copy due by 18 Jan. Line graphics approved 27 Nov",
+      "latest": "Plan confirmed 2 Dec, with your copy due by 18 Jan. We are keeping the project open until the copy is ready",
       "assets": "Badges approved 20 Nov, exports sent 23 Nov. Line graphics approved 27 Nov. English guide V1 shared 6 Nov"
     },
     {
       "id": "345827",
       "title": "Journey-Based Theme Enablement Assets",
       "stage": "revisions",
-      "statusLabel": "Answering your questions",
+      "statusLabel": "Update shared 3 Dec",
       "estimateLow": 11950.0,
       "estimateHigh": 12900.0,
-      "logged": 9603.18,
-      "pct": 74.4,
+      "logged": 9756.81,
+      "pct": 75.6,
       "hours": {
         "estimateHigh": 143.3,
-        "logged": 107.15
+        "logged": 109.15
       },
       "deadline": "2026-12-18",
-      "doing": "Following up on your 1 Dec questions about the two tabs and the request for a quick sync",
+      "doing": "Ready to make any final changes following the 3 Dec update",
       "action": null,
       "next": {
-        "asset": "Answers on the two tabs and any final changes",
+        "asset": "Any final changes",
         "date": null
       },
-      "latest": "Both tabs confirmed as shareable 1 Dec. Your follow-up questions and sync request received 1 Dec",
-      "assets": "Onboarding pack reviewed 12 Nov. Updated deck and prompt document sent 17 Nov. 2 header options shared 23 Nov. Updates shared 27 Nov"
+      "latest": "Your questions covered on our 2 Dec call. Updated prompt document sent 3 Dec, now pointing to the CPP Identity Toolkit",
+      "assets": "Onboarding pack reviewed 12 Nov. Updated deck and prompt document sent 17 Nov. Header options 23 Nov. Updates shared 27 Nov and 3 Dec"
     }
   ]
 }

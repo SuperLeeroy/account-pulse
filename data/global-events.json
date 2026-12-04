@@ -1,25 +1,30 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "budget": {
-    "used": 663,
-    "inProgress": 4651,
-    "available": 2636,
-    "remaining": 7287,
+    "used": 1050,
+    "inProgress": 3623,
+    "available": 3277,
+    "remaining": 6899,
     "total": 7949,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 7287
+      "amount": 6899
     }
   },
   "counts": {
     "inProgress": 5,
-    "waitingApproval": 2,
+    "waitingApproval": 3,
     "drafts": 11
   },
   "actions": [
+    {
+      "label": "Choose the images for the back wall and wood structure",
+      "due": null,
+      "project": "504438"
+    },
     {
       "label": "Review the full video and confirm it is ready to use",
       "due": null,
@@ -36,25 +41,25 @@
     {
       "id": "504438",
       "title": "Fitur Event Assets - Resizing",
-      "stage": "revisions",
-      "statusLabel": "In production",
+      "stage": "feedback",
+      "statusLabel": "Designs sent, waiting for your image choices",
       "estimateLow": 2300.0,
       "estimateHigh": 2450.0,
-      "logged": 662.5,
-      "pct": 27.0,
+      "logged": 1050.0,
+      "pct": 42.9,
       "hours": {
         "estimateHigh": 21.68,
-        "logged": 5.3
+        "logged": 9.3
       },
       "deadline": "2026-12-03",
-      "doing": "Creating the FITUR booth designs and image options for Madrid",
-      "action": null,
+      "doing": "Print-ready files for the front wall and meeting room sent 3 Dec. Waiting for your back wall and wood structure picks",
+      "action": "Choose the images for the back wall and wood structure",
       "next": {
-        "asset": "Booth designs and image options",
-        "date": "2026-12-03"
+        "asset": "Your image choices for the back wall and wood structure",
+        "date": null
       },
-      "latest": "You approved the project plan 2 Dec. We aim to share the designs 3 Dec before 11:00 CET",
-      "assets": "Front wall pattern, two sets of five Spain and Madrid image options, and the logo and mission statement sticker"
+      "latest": "Designs shared 3 Dec. You chose Option 1 for the front wall, and print-ready files followed the same day",
+      "assets": "Front wall pattern (Option 1), meeting room logo and mission statement, and image options for the back wall and wood structure"
     },
     {
       "id": "469318",
@@ -138,7 +143,7 @@
         "estimateHigh": 53.04,
         "logged": 41.44
       },
-      "deadline": "2026-11-30",
+      "deadline": "2027-01-30",
       "doing": "Paused until we receive your brief for the next stage",
       "action": "Share your brief so we can resume",
       "next": {

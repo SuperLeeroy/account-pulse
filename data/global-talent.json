@@ -3,15 +3,15 @@
   "client": "Booking.com",
   "asOf": "2026-12-15",
   "budget": {
-    "used": 21841,
-    "inProgress": 39712,
-    "available": -18197,
-    "remaining": 21515,
+    "used": 21996,
+    "inProgress": 38235,
+    "available": -16876,
+    "remaining": 21360,
     "total": 43356,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 1765
+      "amount": 1610
     }
   },
   "counts": {
@@ -209,13 +209,13 @@
       "title": "Data Graduate Campaign 2027",
       "stage": "prep",
       "statusLabel": "Updating the scope",
-      "estimateLow": 16100.0,
-      "estimateHigh": 17800.0,
-      "logged": 460.01,
-      "pct": 2.6,
+      "estimateLow": 12650.0,
+      "estimateHigh": 14000.0,
+      "logged": 615.01,
+      "pct": 4.4,
       "hours": {
-        "estimateHigh": 192.8,
-        "logged": 14.0
+        "estimateHigh": 153.48,
+        "logged": 16.0
       },
       "deadline": "2027-02-01",
       "doing": "Updating the scope and estimate for 2 Q&A videos and 2 carousels, starting with the hiring carousel and Q&A videos",
@@ -291,9 +291,9 @@
       "action": null,
       "next": {
         "asset": "Video, version 2",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "latest": "Video and TV designs sent 10 Dec. Your feedback arrived 11 and 14 Dec. Video version 2 is coming 15 Dec",
+      "latest": "Video and TV designs sent 10 Dec. Your feedback arrived 11 and 14 Dec. Video version 2 is now coming 16 Dec",
       "assets": "Video version 1 and TV design options sent"
     },
     {

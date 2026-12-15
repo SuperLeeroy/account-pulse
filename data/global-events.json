@@ -1,32 +1,32 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-15",
   "budget": {
-    "used": 1050,
-    "inProgress": 3623,
-    "available": 3277,
-    "remaining": 6899,
+    "used": 4484,
+    "inProgress": 668,
+    "available": 2797,
+    "remaining": 3465,
     "total": 7949,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 6899
+      "amount": 3465
     }
   },
   "counts": {
-    "inProgress": 5,
+    "inProgress": 3,
     "waitingApproval": 3,
     "drafts": 11
   },
   "actions": [
     {
-      "label": "Choose the images for the back wall and wood structure",
+      "label": "Approve the print-ready files once the agency has reviewed them",
       "due": null,
       "project": "504438"
     },
     {
-      "label": "Review the full video and confirm it is ready to use",
+      "label": "Confirm the video is final so we can close the project",
       "due": null,
       "project": "385082"
     },
@@ -42,93 +42,93 @@
       "id": "504438",
       "title": "Fitur Event Assets - Resizing",
       "stage": "feedback",
-      "statusLabel": "Designs sent, waiting for your image choices",
+      "statusLabel": "Print-ready files sent for approval",
       "estimateLow": 2300.0,
       "estimateHigh": 2450.0,
-      "logged": 1050.0,
-      "pct": 42.9,
+      "logged": 1937.5,
+      "pct": 79.1,
       "hours": {
         "estimateHigh": 21.68,
-        "logged": 9.3
+        "logged": 17.3
       },
-      "deadline": "2026-12-03",
-      "doing": "Print-ready files for the front wall and meeting room sent 3 Dec. Waiting for your back wall and wood structure picks",
-      "action": "Choose the images for the back wall and wood structure",
+      "deadline": "2026-12-11",
+      "doing": "All print-ready files sent 11 Dec. Waiting for the agency review and your approval",
+      "action": "Approve the print-ready files once the agency has reviewed them",
       "next": {
-        "asset": "Your image choices for the back wall and wood structure",
+        "asset": "Your approval of the print-ready files",
         "date": null
       },
-      "latest": "Designs shared 3 Dec. You chose Option 1 for the front wall, and print-ready files followed the same day",
-      "assets": "Front wall pattern (Option 1), meeting room logo and mission statement, and image options for the back wall and wood structure"
+      "latest": "You approved the two back wall and wood structure images 9 Dec. The remaining print-ready files followed 11 Dec",
+      "assets": "Front wall pattern, meeting room logo and mission statement, back wall and wood structure images. Details of your extra request to follow"
     },
     {
       "id": "469318",
       "title": "Photography Overview for Events",
       "stage": "delivered",
-      "statusLabel": "Delivered and approved",
+      "statusLabel": "Delivered and closed",
       "estimateLow": 700.0,
       "estimateHigh": 700.0,
-      "logged": 245.0,
-      "pct": 35.0,
+      "logged": 662.4,
+      "pct": 94.6,
       "hours": {
         "estimateHigh": 10.92,
-        "logged": 3.5
+        "logged": 7.6
       },
       "deadline": "2026-12-04",
-      "doing": "Wrapping up and closing the project",
+      "doing": "Project closed 11 Dec",
       "action": null,
       "next": {
-        "asset": "Project closure",
+        "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "Comments resolved and images renamed 24 Nov. You confirmed it is ready to close 25 Nov",
+      "latest": "You confirmed it was ready to close 25 Nov. Project closed 11 Dec",
       "assets": "Photography overview deck updated with the new images. Nothing outstanding"
     },
     {
       "id": "457094",
       "title": "Events Team Appreciation Booklet 2026",
       "stage": "delivered",
-      "statusLabel": "Delivered and approved",
+      "statusLabel": "Delivered and closed",
       "estimateLow": 4300.0,
       "estimateHigh": 4650.0,
-      "logged": 2655.0,
-      "pct": 57.1,
+      "logged": 4295.9,
+      "pct": 92.4,
       "hours": {
         "estimateHigh": 50.45,
-        "logged": 28.5
+        "logged": 30.0
       },
       "deadline": "2026-11-26",
-      "doing": "Wrapping up and closing the project",
+      "doing": "Project closed 4 Dec",
       "action": null,
       "next": {
-        "asset": "Project closure",
+        "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "You confirmed the print-ready files 30 Nov. Print-ready PDF/X files sent 26 Nov",
+      "latest": "You confirmed the print-ready files 30 Nov. Project closed 4 Dec",
       "assets": "Booklet design and print-ready files approved. Nothing outstanding"
     },
     {
       "id": "385082",
       "title": "ELT Connects Motion Design",
       "stage": "feedback",
-      "statusLabel": "Full video sent for your review",
+      "statusLabel": "Files sent, waiting for your sign-off",
       "estimateLow": 17800.0,
       "estimateHigh": 19400.0,
-      "logged": 18820.01,
-      "pct": 97.0,
+      "logged": 18855.01,
+      "pct": 97.2,
       "hours": {
         "estimateHigh": 215.9,
-        "logged": 208.6
+        "logged": 209.1
       },
       "deadline": "2027-01-28",
-      "doing": "Full video with the Brazil line sent 30 Nov. Waiting for your final sign-off",
-      "action": "Review the full video and confirm it is ready to use",
+      "doing": "Files you asked for sent 10 Dec. Waiting for your confirmation that the video is final",
+      "action": "Confirm the video is final so we can close the project",
       "next": {
         "asset": "Your sign-off on the full video",
         "date": null
       },
-      "latest": "You approved the Brazil line draft 30 Nov. Full video shared the same day",
-      "assets": "Full video with the Brazil line sent 30 Nov for your review"
+      "latest": "Full video with the Brazil line sent 30 Nov. Further files shared 10 Dec",
+      "assets": "Full video with the Brazil line, plus the further files shared 10 Dec"
     },
     {
       "id": "334090",

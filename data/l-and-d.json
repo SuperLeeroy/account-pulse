@@ -1,34 +1,34 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-15",
   "budget": {
-    "used": 0,
-    "inProgress": 117,
-    "available": 16305,
-    "remaining": 16422,
+    "used": 2115,
+    "inProgress": 1456,
+    "available": 12851,
+    "remaining": 14307,
     "total": 16422,
     "currency": "$",
     "expires": {
       "date": "2027-01-31",
-      "amount": 4922
+      "amount": 2807
     }
   },
   "counts": {
-    "inProgress": 2,
+    "inProgress": 1,
     "waitingApproval": 2,
-    "drafts": 10
+    "drafts": 12
   },
   "actions": [
     {
-      "label": "Let us know if the links were kept in the Graduate Learning Journey deck so we can close",
-      "due": null,
-      "project": "299635"
-    },
-    {
-      "label": "Share the Cohort 3 participant details when ready so we can get started",
+      "label": "Share the previous directory files and the last participant's details",
       "due": null,
       "project": "504440"
+    },
+    {
+      "label": "Share your feedback on the updated logo options",
+      "due": null,
+      "project": "508068"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -36,62 +36,82 @@
     {
       "id": "299635",
       "title": "Graduate Learning Journey - Presentation Design",
-      "stage": "feedback",
-      "statusLabel": "Waiting on your confirmation",
-      "estimateLow": 5250.00,
-      "estimateHigh": 5650.00,
-      "logged": 5336.20,
-      "pct": 94.4,
-      "hours": {"estimateHigh": 61.55, "logged": 72.25},
+      "stage": "delivered",
+      "statusLabel": "Delivered and closed",
+      "estimateLow": 6250.00,
+      "estimateHigh": 6650.00,
+      "logged": 6287.50,
+      "pct": 94.5,
+      "hours": {"estimateHigh": 75.89, "logged": 72.25},
       "deadline": "2026-11-20",
-      "doing": "Ready to close once you confirm the links",
-      "action": "Let us know if the links were kept in the deck shared with the graduates so we can close the project",
+      "doing": "Project closed. Let us know if you need help with the templates in future",
+      "action": null,
       "next": {
-        "asset": "Your reply on the deck links",
+        "asset": "Project closed",
         "date": null
       },
-      "latest": "Updated deck shared 21 Oct. Your team confirmed 29 Oct the deck is ready and shared with the graduates",
+      "latest": "Your team confirmed 29 Oct the deck was shared with the graduates. Project closed 4 Dec",
       "assets": "Graduate learning journey deck delivered and shared with the graduates"
     },
     {
       "id": "467473",
       "title": "Connected Learning All Hands Template",
       "stage": "delivered",
-      "statusLabel": "Delivered and approved",
+      "statusLabel": "Delivered and closed",
       "estimateLow": 1450.00,
       "estimateHigh": 1550.00,
-      "logged": 1325.00,
-      "pct": 85.5,
+      "logged": 1442.00,
+      "pct": 93.0,
       "hours": {"estimateHigh": 24.15, "logged": 20.75},
       "deadline": "2026-11-18",
-      "doing": "Closing the project",
+      "doing": "Project closed",
       "action": null,
       "next": {
-        "asset": "Project closure",
+        "asset": "Project closed",
         "date": null
       },
-      "latest": "Updated slide designs (several options) sent 23 Nov. All work approved 23 Nov",
+      "latest": "Updated slide designs (several options) sent 23 Nov. All work approved 23 Nov. Project closed 4 Dec",
       "assets": "Template slides delivered and approved. Nothing outstanding"
     },
     {
       "id": "504440",
       "title": "Executive Development Program Directory - Cohort 3",
       "stage": "prep",
-      "statusLabel": "Waiting on your content",
+      "statusLabel": "Waiting on your files",
       "estimateLow": 0.00,
       "estimateHigh": 0.00,
       "logged": 0.00,
       "pct": null,
-      "hours": {"estimateHigh": 0.00, "logged": 0.00},
+      "hours": {"estimateHigh": 0.00, "logged": 1.50},
       "deadline": "2027-01-04",
-      "doing": "Brief reviewed. We will start as soon as the Cohort 3 participant details arrive",
-      "action": "Share the Cohort 3 participant details when ready so we can get started",
+      "doing": "Preparing the project plan. We need access to the previous directory files linked in the brief",
+      "action": "Share the previous directory files and the last participant's details",
       "next": {
-        "asset": "Your Cohort 3 participant details",
+        "asset": "Your previous directory files",
         "date": null
       },
-      "latest": "Brief submitted 2 Dec. We confirmed 3 Dec we will start once all Cohort 3 content is in",
-      "assets": "Executive Development Program directory for Cohort 3"
+      "latest": "Participant data, headshots and Cohort 2 alumni updates received 10 Dec. We asked 11 Dec for the previous project files",
+      "assets": "Cohort 3 directory plus a new Cohort 2 alumni page and Cohort 1 title updates"
+    },
+    {
+      "id": "508068",
+      "title": "AI Mentoring for Executives Design",
+      "stage": "feedback",
+      "statusLabel": "Waiting on your feedback",
+      "estimateLow": 2350.00,
+      "estimateHigh": 2850.00,
+      "logged": 871.70,
+      "pct": 30.6,
+      "hours": {"estimateHigh": 32.88, "logged": 10.45},
+      "deadline": "2026-12-11",
+      "doing": "Updated logo options shared. We will make any further changes once we hear from you",
+      "action": "Share your feedback on the updated logo options",
+      "next": {
+        "asset": "Your feedback on the updated logo options",
+        "date": null
+      },
+      "latest": "First versions sent 11 Dec. Your team preferred options 3 and 4 and asked for edits. Updated versions shared 14 Dec",
+      "assets": "Logo lockup options, Chronus and email banners, and Chronus website images"
     }
   ]
 }

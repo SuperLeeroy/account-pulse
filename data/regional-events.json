@@ -1,22 +1,22 @@
 {
   "account": "Regional Events",
   "client": "Booking.com",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-15",
   "budget": {
-    "used": 743,
-    "inProgress": 5324,
-    "available": -1605,
-    "remaining": 3719,
-    "total": 4461,
+    "used": 2326,
+    "inProgress": 3258,
+    "available": 8877,
+    "remaining": 12135,
+    "total": 14461,
     "currency": "$",
     "expires": {
-      "date": "2027-03-31",
-      "amount": 3719
+      "date": "2026-12-31",
+      "amount": 6135
     }
   },
   "counts": {
-    "inProgress": 4,
-    "waitingApproval": 1,
+    "inProgress": 2,
+    "waitingApproval": 0,
     "drafts": 0
   },
   "projects": [
@@ -50,8 +50,8 @@
       "statusLabel": "In progress, event by event",
       "estimateLow": 12050.00,
       "estimateHigh": 15050.00,
-      "logged": 12079.52,
-      "pct": 80.3,
+      "logged": 13158.27,
+      "pct": 87.4,
       "latest": "Updated budget shared 24 Nov, now including the Italy deck",
       "deadline": "2026-12-30",
       "doing": "Updating the Elevate decks market by market. Turkey, UK, Greece, CEE, Ireland and Italy are covered in the current budget",
@@ -63,62 +63,56 @@
       },
       "hours": {
         "estimateHigh": 197.20,
-        "logged": 158.60
+        "logged": 172.85
       }
     },
     {
       "id": "481684",
       "title": "LPS Leadership Deck",
-      "stage": "revisions",
-      "statusLabel": "In progress",
-      "estimateLow": 3150.00,
-      "estimateHigh": 3800.00,
-      "logged": 2930.00,
-      "pct": 77.1,
-      "latest": "Project started 23 Nov. Slides are being redesigned in the Booking.com template",
+      "stage": "delivered",
+      "statusLabel": "Completed and closed",
+      "estimateLow": 3050.00,
+      "estimateHigh": 3700.00,
+      "logged": 3057.50,
+      "pct": 82.6,
+      "latest": "Leadership deck completed. Project closed 14 Dec",
       "deadline": "2026-11-27",
-      "doing": "Finishing the leadership deck in the Booking.com template",
+      "doing": "Nothing further needed, the project is closed",
       "action": null,
-      "assets": "Leadership deck in progress",
+      "assets": "Leadership deck in the Booking.com template. Nothing outstanding",
       "next": {
-        "asset": "Leadership deck",
+        "asset": "Nothing outstanding",
         "date": null
       },
       "hours": {
-        "estimateHigh": 48.45,
-        "logged": 38.50
+        "estimateHigh": 47.40,
+        "logged": 40.00
       }
     },
     {
       "id": "492136",
       "title": "Self Service Asset Resize",
-      "stage": "feedback",
-      "statusLabel": "Waiting for your feedback",
-      "estimateLow": 1200.00,
-      "estimateHigh": 1400.00,
-      "logged": 712.50,
-      "pct": 50.9,
-      "latest": "V1 of the resized collateral shared 27 Nov",
+      "stage": "delivered",
+      "statusLabel": "Final files shared, now closed",
+      "estimateLow": 900.00,
+      "estimateHigh": 950.00,
+      "logged": 877.50,
+      "pct": 92.4,
+      "latest": "Final France files shared 14 Dec and the project closed",
       "deadline": "2026-12-18",
-      "doing": "Waiting for your feedback on V1 before finalising the resized collateral for 18 Dec",
-      "action": "Share your feedback on V1 of the resized collateral",
-      "assets": "V1 resized files shared in the project",
+      "doing": "Nothing further needed, the project is closed",
+      "action": null,
+      "assets": "V1 shared 27 Nov and final France files shared 14 Dec. Nothing outstanding",
       "next": {
-        "asset": "Resized event collateral",
-        "date": "2026-12-18"
+        "asset": "Nothing outstanding",
+        "date": null
       },
       "hours": {
-        "estimateHigh": 17.90,
-        "logged": 9.20
+        "estimateHigh": 12.28,
+        "logged": 11.20
       }
     }
   ],
-  "actions": [
-    {
-      "label": "Share your feedback on V1 of the resized collateral",
-      "due": null,
-      "project": "492136"
-    }
-  ],
+  "actions": [],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat"
 }

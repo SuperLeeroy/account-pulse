@@ -1,55 +1,49 @@
 {
   "account": "Click",
   "client": "Booking.com",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-15",
   "budget": {
-    "used": 1658,
-    "inProgress": 6896,
-    "available": 1898,
-    "remaining": 8794,
+    "used": 3783,
+    "inProgress": 5364,
+    "available": 1306,
+    "remaining": 6670,
     "total": 10453,
     "currency": "$",
     "expires": {
-      "date": "2027-02-28",
-      "amount": 1744
+      "date": "2027-03-31",
+      "amount": 6670
     }
   },
   "counts": {
     "inProgress": 2,
-    "waitingApproval": 1,
+    "waitingApproval": 0,
     "drafts": 3
   },
-  "actions": [
-    {
-      "label": "Share your feedback on the banners, GIFs and toolkit templates sent 3 Dec",
-      "due": null,
-      "project": "478118"
-    }
-  ],
+  "actions": [],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
   "projects": [
     {
       "id": "478118",
       "title": "Click 2027 Marketing and Comms Assets",
-      "stage": "feedback",
-      "statusLabel": "Drafts shared, waiting on your feedback",
+      "stage": "revisions",
+      "statusLabel": "December assets delivered",
       "estimateLow": 11700.0,
       "estimateHigh": 12500.0,
-      "logged": 2952.86,
-      "pct": 23.6,
+      "logged": 4565.09,
+      "pct": 36.5,
       "hours": {
         "estimateHigh": 185.49,
-        "logged": 44.1
+        "logged": 68.1
       },
       "deadline": "2027-01-11",
-      "doing": "Finishing the phase 1 deck and banners for 4 Dec, ready for your comments",
-      "action": "Share your feedback on the banners, GIFs and toolkit templates sent 3 Dec",
+      "doing": "Planning the remaining email banners for January. We will confirm the first draft date against your 6 Jan request",
+      "action": null,
       "next": {
-        "asset": "Deck and banners, first draft",
-        "date": "2026-12-04"
+        "asset": "Remaining email banners, first draft",
+        "date": null
       },
-      "latest": "On 3 Dec we shared the updated banners, the GIFs and the toolkit templates, and asked for your thoughts",
-      "assets": "Look and feel V1 shared 30 Nov. Banners, GIFs and toolkit templates shared 3 Dec. Phase 2 due by 11 Jan 2027"
+      "latest": "On 14 Dec we sent the Americas save the date banner, which completes everything you need for December",
+      "assets": "Banners, GIFs, toolkit, landing page images and email banners shared 3 to 14 Dec. Remaining email banners due by 11 Jan 2027"
     },
     {
       "id": "244891",
@@ -58,11 +52,11 @@
       "statusLabel": "Weekend work completed, hours reconciled",
       "estimateLow": 7900.0,
       "estimateHigh": 8250.0,
-      "logged": 6509.59,
-      "pct": 78.9,
+      "logged": 7021.83,
+      "pct": 85.1,
       "hours": {
         "estimateHigh": 58.75,
-        "logged": 43.0
+        "logged": 50.0
       },
       "deadline": "2026-10-30",
       "doing": "Recording the hours worked over the 16 and 17 May weekend ahead of Click EMEA",

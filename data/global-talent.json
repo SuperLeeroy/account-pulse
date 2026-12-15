@@ -1,49 +1,44 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-15",
   "budget": {
-    "used": 7331,
-    "inProgress": 44788,
-    "available": -20442,
-    "remaining": 24346,
-    "total": 31676,
+    "used": 21841,
+    "inProgress": 39712,
+    "available": -18197,
+    "remaining": 21515,
+    "total": 43356,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 4596
+      "amount": 1765
     }
   },
   "counts": {
     "inProgress": 10,
-    "waitingApproval": 5,
+    "waitingApproval": 4,
     "drafts": 2
   },
   "actions": [
     {
-      "label": "Confirm any final feedback on the From Code to Check-in carousel",
+      "label": "Confirm any final feedback on the updated carousel designs",
       "due": null,
       "project": "328037"
     },
     {
-      "label": "Review the updated Culture Values icons and confirm colours and animations",
+      "label": "Review the updated icons and confirm colours and animations",
       "due": null,
       "project": "420498"
     },
     {
-      "label": "Confirm the Podcast Series EC Episode timeline shared on 3 Dec",
+      "label": "Answer our two questions on the hero video, sent 14 Dec",
       "due": null,
       "project": "455322"
     },
     {
-      "label": "Share feedback on the People Behind the People first video draft and jingle options",
+      "label": "Share any feedback from your team on the full deck",
       "due": null,
-      "project": "481650"
-    },
-    {
-      "label": "Review and approve the Blog Story IG Template project plan",
-      "due": null,
-      "project": "504453"
+      "project": "479875"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -68,47 +63,47 @@
         "asset": "Final carousel once your feedback is in",
         "date": null
       },
-      "latest": "Updated carousel designs sent 11 Nov",
+      "latest": "Updated carousel designs sent 11 Nov. On 1 Dec you let us know you are still waiting on feedback",
       "assets": "2 photos supplied. Updated carousel designs sent"
     },
     {
       "id": "354103",
       "title": "Enabling Functions Content Campaign",
       "stage": "delivered",
-      "statusLabel": "Delivered and approved",
-      "estimateLow": 8400.0,
-      "estimateHigh": 9050.0,
-      "logged": 5477.0,
-      "pct": 60.5,
+      "statusLabel": "Completed",
+      "estimateLow": 5650.0,
+      "estimateHigh": 6100.0,
+      "logged": 5652.01,
+      "pct": 92.7,
       "hours": {
-        "estimateHigh": 98.4,
-        "logged": 59.3
+        "estimateHigh": 65.26,
+        "logged": 61.8
       },
       "deadline": "2026-11-30",
-      "doing": "Preparing your working files, then closing the project",
+      "doing": "Nothing outstanding. Project closed 7 Dec",
       "action": null,
       "next": {
-        "asset": "Working files",
+        "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "Treasury video approved 30 Nov and scheduled for 1 Dec. You asked us to close the project",
-      "assets": "Carousel exports and approved Treasury video sent. Working files being prepared"
+      "latest": "Working files shared 7 Dec and the project is now closed",
+      "assets": "Carousel exports, approved Treasury video and working files sent"
     },
     {
       "id": "417129",
       "title": "Shanghai 2028 Grad Scheme",
       "stage": "revisions",
-      "statusLabel": "Shooting in Shanghai this week",
+      "statusLabel": "In production",
       "estimateLow": 34650.0,
       "estimateHigh": 35700.0,
-      "logged": 13671.29,
-      "pct": 38.3,
+      "logged": 13889.92,
+      "pct": 38.9,
       "hours": {
         "estimateHigh": 197.09,
-        "logged": 202.75
+        "logged": 204.75
       },
       "deadline": "2027-06-30",
-      "doing": "Filming in Shanghai: video on 2 Dec, photos on 3 Dec",
+      "doing": "Working on the next stage after the Shanghai shoot days",
       "action": null,
       "next": {
         "asset": "Next steps after the Shanghai shoots",
@@ -122,230 +117,230 @@
       "title": "Culture Values",
       "stage": "feedback",
       "statusLabel": "Waiting on your feedback",
-      "estimateLow": 14750.0,
-      "estimateHigh": 15900.0,
-      "logged": 11749.03,
-      "pct": 73.9,
+      "estimateLow": 13250.0,
+      "estimateHigh": 14100.0,
+      "logged": 12400.76,
+      "pct": 87.9,
       "hours": {
-        "estimateHigh": 189.74,
-        "logged": 135.65
+        "estimateHigh": 160.34,
+        "logged": 143.4
       },
       "deadline": "2026-12-31",
-      "doing": "Refining colours and animations; the brand guide follows once these are approved",
+      "doing": "The brand guide follows once colours and animations are approved",
       "action": "Review the updated icons and confirm colours and animations",
       "next": {
         "asset": "Brand guide document, after colours and animations are approved",
         "date": null
       },
-      "latest": "Updated icons sent 13 Nov. Values deck sent 9 Nov",
-      "assets": "Moodboards, icons, stickers and values deck sent"
+      "latest": "All exported icons shared 11 Dec, also saved in a shared folder. Updated icons sent 13 Nov",
+      "assets": "Moodboards, icons, stickers, values deck and exported icons sent"
     },
     {
       "id": "451838",
       "title": "EC Assessment Center",
       "stage": "delivered",
-      "statusLabel": "Delivered and approved",
-      "estimateLow": 1200.0,
-      "estimateHigh": 1300.0,
-      "logged": 1230.0,
-      "pct": 94.6,
+      "statusLabel": "Completed",
+      "estimateLow": 1350.0,
+      "estimateHigh": 1450.0,
+      "logged": 1318.8,
+      "pct": 91.0,
       "hours": {
-        "estimateHigh": 14.34,
-        "logged": 14.0
+        "estimateHigh": 15.78,
+        "logged": 14.5
       },
       "deadline": "2026-11-10",
-      "doing": "Completing project closure",
+      "doing": "Nothing outstanding. Project closed 4 Dec",
       "action": null,
       "next": {
         "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "V1 (2 options) sent 6 Nov. Option 2 approved 11 Nov. Closing",
+      "latest": "Option 2 approved 11 Nov. Project closed 4 Dec",
       "assets": "1 of 1 sent (slide deck). Nothing outstanding"
     },
     {
       "id": "453571",
       "title": "Software Engineering Graduate Campaign 2027",
-      "stage": "revisions",
-      "statusLabel": "Making your final changes",
+      "stage": "delivered",
+      "statusLabel": "Approved, closing the project",
       "estimateLow": 4150.0,
       "estimateHigh": 4500.0,
-      "logged": 3338.59,
-      "pct": 74.2,
+      "logged": 3696.52,
+      "pct": 82.1,
       "hours": {
         "estimateHigh": 54.32,
-        "logged": 41.05
+        "logged": 45.4
       },
       "deadline": "2026-12-10",
-      "doing": "Updating Teaser B and the IG post with your 3 Dec feedback and preparing the approved finals",
+      "doing": "Closing the project, as you confirmed on 15 Dec",
       "action": null,
       "next": {
-        "asset": "Updated Teaser B, IG post and final assets",
+        "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "You approved the hiring carousel, IG story, Teaser A and campus screen on 3 Dec, with changes to Teaser B and the IG post",
-      "assets": "Teasers, hiring carousel, IG story, feed post and digital screen sent. Most approved 3 Dec. Bootcamp photos supplied 24 Nov"
+      "latest": "Final files sent 4 and 7 Dec, with the new QR code, TV screen export and carousel PDFs. All approved",
+      "assets": "All assets approved and final exports sent. Bootcamp photos supplied 24 Nov"
     },
     {
       "id": "455322",
       "title": "Podcast Series EC Episode",
       "stage": "revisions",
-      "statusLabel": "Editing in progress",
+      "statusLabel": "Updating with your feedback",
       "estimateLow": 9900.0,
       "estimateHigh": 10650.0,
-      "logged": 2772.85,
-      "pct": 26.0,
+      "logged": 4930.81,
+      "pct": 46.3,
       "hours": {
         "estimateHigh": 119.04,
-        "logged": 33.25
+        "logged": 57.0
       },
       "deadline": "2027-01-04",
-      "doing": "Editing the hero podcast video and creating the key visual, trimming to reflect your stakeholder feedback",
-      "action": "Confirm the timeline we shared on 3 Dec works for you",
+      "doing": "Applying your 10 Dec feedback to the hero video and visuals, keeping the key visual style from last season",
+      "action": "Answer our two questions on the hero video, sent 14 Dec",
       "next": {
-        "asset": "Hero podcast video, version 1",
-        "date": "2026-12-07"
+        "asset": "Hero video, version 2",
+        "date": null
       },
-      "latest": "Timeline shared 3 Dec: hero video version 1 on 7 Dec, key visual version 1 on 8 Dec, version 2 of both on 11 Dec",
-      "assets": "EC and ML recordings and 2 scripts supplied. Nothing sent yet"
+      "latest": "Hero video version 1 sent 7 Dec and designs 8 Dec. Your first feedback arrived 10 Dec and we sent two questions 14 Dec",
+      "assets": "Recordings and scripts supplied. Hero video version 1, designs, key visual options and transcript sent"
     },
     {
       "id": "455348",
       "title": "Data Graduate Campaign 2027",
-      "stage": "hold",
-      "statusLabel": "Starts when footage arrives",
-      "estimateLow": 12150.0,
-      "estimateHigh": 13750.0,
-      "logged": 0.0,
-      "pct": 0.0,
+      "stage": "prep",
+      "statusLabel": "Updating the scope",
+      "estimateLow": 16100.0,
+      "estimateHigh": 17800.0,
+      "logged": 460.01,
+      "pct": 2.6,
       "hours": {
-        "estimateHigh": 148.12,
-        "logged": 8.5
+        "estimateHigh": 192.8,
+        "logged": 14.0
       },
       "deadline": "2027-02-01",
-      "doing": "On hold until your footage arrives",
+      "doing": "Updating the scope and estimate for 2 Q&A videos and 2 carousels, starting with the hiring carousel and Q&A videos",
       "action": null,
       "next": {
-        "asset": "Your footage to us",
-        "date": "2026-12-14"
+        "asset": "Updated estimate for the new scope",
+        "date": null
       },
-      "latest": "Plan approved 6 Nov. Nothing sent yet",
-      "assets": "0 of 1 sent. Your footage is due 14 Dec"
+      "latest": "Clips uploaded 14 Dec. On 15 Dec you chose 2 Q&A videos and 2 carousels, without the merch video",
+      "assets": "UGC clips supplied 14 Dec. Nothing sent yet"
     },
     {
       "id": "479875",
       "title": "Talent All Hands Festive Deck 2026",
-      "stage": "revisions",
-      "statusLabel": "Adding your copy to the deck",
+      "stage": "feedback",
+      "statusLabel": "Full deck with you for review",
       "estimateLow": 2850.0,
       "estimateHigh": 3050.0,
-      "logged": 1875.0,
-      "pct": 61.5,
+      "logged": 2901.0,
+      "pct": 95.1,
       "hours": {
         "estimateHigh": 33.19,
-        "logged": 20.25
+        "logged": 33.75
       },
-      "deadline": "2026-12-09",
-      "doing": "Adding your copy to the Option 1 (Windows) deck, set up so your team can edit the text",
-      "action": null,
+      "deadline": "2026-12-18",
+      "doing": "Ready to make final changes if your team has any feedback",
+      "action": "Share any feedback from your team on the full deck",
       "next": {
-        "asset": "Updated deck with your copy",
+        "asset": "Final deck after your feedback",
         "date": null
       },
-      "latest": "You shared the copy on 2 Dec and confirmed the illustrations. We will confirm when to expect the updated deck",
-      "assets": "Deck V1 (2 routes) sent. Your copy supplied 2 Dec"
+      "latest": "Full advent calendar deck sent 8 Dec with your copy, editable text and animations",
+      "assets": "Deck V1 (2 routes) and full deck sent. Your copy supplied 2 Dec"
     },
     {
       "id": "481650",
       "title": "People Behind the People",
-      "stage": "feedback",
-      "statusLabel": "Waiting on your feedback",
+      "stage": "delivered",
+      "statusLabel": "Updated video delivered",
       "estimateLow": 11150.0,
       "estimateHigh": 12050.0,
-      "logged": 2820.02,
-      "pct": 23.4,
+      "logged": 5790.01,
+      "pct": 48.0,
       "hours": {
         "estimateHigh": 130.69,
-        "logged": 30.75
+        "logged": 61.2
       },
       "deadline": "2026-12-14",
-      "doing": "Ready to refine the video once your team has reviewed it, using the Option 2 intro animation",
-      "action": "Share your feedback on the first video draft and jingle options",
+      "doing": "Nothing outstanding unless you need further changes",
+      "action": null,
       "next": {
-        "asset": "Updated video after your feedback",
+        "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "First video draft and jingle options sent 3 Dec. We confirmed the final will use the Option 2 intro animation",
-      "assets": "Videos for all featured colleagues and host photos supplied. Intro moodboard, first video draft and jingle options sent"
+      "latest": "Updated video sent 11 Dec with your colour and music changes. You told us on 14 Dec it is perfect",
+      "assets": "Videos and host photos supplied. Intro moodboard, jingle options, drafts and updated video sent"
     },
     {
       "id": "483416",
       "title": "Talent Creator Lab 2027 Recruitment",
-      "stage": "prep",
-      "statusLabel": "Plan approved",
+      "stage": "revisions",
+      "statusLabel": "Making your changes",
       "estimateLow": 6000.0,
       "estimateHigh": 6600.0,
-      "logged": 0.0,
-      "pct": 0.0,
+      "logged": 2303.87,
+      "pct": 34.9,
       "hours": {
         "estimateHigh": 74.45,
-        "logged": 4.75
+        "logged": 30.5
       },
       "deadline": "2027-01-11",
-      "doing": "Getting started on your video now the plan is approved",
+      "doing": "Updating the video and TV designs (options 1, 3, 6 and 7) with your copy and design feedback",
       "action": null,
       "next": {
-        "asset": "First draft",
-        "date": null
+        "asset": "Video, version 2",
+        "date": "2026-12-15"
       },
-      "latest": "Plan approved 2 Dec. You confirmed the copy only needs to mention it is for employer brand",
-      "assets": "Brief submitted"
+      "latest": "Video and TV designs sent 10 Dec. Your feedback arrived 11 and 14 Dec. Video version 2 is coming 15 Dec",
+      "assets": "Video version 1 and TV design options sent"
     },
     {
       "id": "500848",
       "title": "Career Site Video Banner",
-      "stage": "revisions",
-      "statusLabel": "In production",
-      "estimateLow": 2500.0,
-      "estimateHigh": 2700.0,
-      "logged": 205.01,
-      "pct": 7.6,
+      "stage": "delivered",
+      "statusLabel": "Completed",
+      "estimateLow": 1900.0,
+      "estimateHigh": 2050.0,
+      "logged": 1890.0,
+      "pct": 92.2,
       "hours": {
-        "estimateHigh": 29.5,
-        "logged": 2.5
+        "estimateHigh": 20.5,
+        "logged": 20.25
       },
       "deadline": "2026-12-08",
-      "doing": "Creating the 16:9 banner video using footage from this year's shoots",
+      "doing": "Nothing outstanding. Project closed 9 Dec",
       "action": null,
       "next": {
-        "asset": "Career site video banner",
-        "date": "2026-12-08"
+        "asset": "Nothing outstanding",
+        "date": null
       },
-      "latest": "Plan approved 2 Dec and work has started. You confirmed the 16:9 format the same day",
-      "assets": "Brief submitted. No new footage, we will reuse this year's shoot footage"
+      "latest": "Final video approved 9 Dec and working files shared the same day. Project closed",
+      "assets": "Final career site video banner and working files sent"
     },
     {
       "id": "504453",
       "title": "Blog Story IG Template",
-      "stage": "prep",
-      "statusLabel": "Plan ready for your approval",
+      "stage": "delivered",
+      "statusLabel": "Approved",
       "estimateLow": 1250.0,
       "estimateHigh": 1350.0,
-      "logged": 0.0,
-      "pct": 0.0,
+      "logged": 995.0,
+      "pct": 73.7,
       "hours": {
         "estimateHigh": 14.79,
-        "logged": 0.0
+        "logged": 11.0
       },
       "deadline": "2026-12-17",
-      "doing": "Ready to start as soon as you approve the project plan",
-      "action": "Review and approve the project plan",
+      "doing": "Ready to close the project once you confirm",
+      "action": null,
       "next": {
-        "asset": "First draft",
-        "date": "2026-12-09"
+        "asset": "Nothing outstanding",
+        "date": null
       },
-      "latest": "Project plan shared 3 Dec. First draft planned for 9 Dec once the plan is approved",
-      "assets": "Brief submitted"
+      "latest": "Designs sent 9 Dec. On 14 Dec you chose the designs on slides 3 and 5, with no changes",
+      "assets": "Two photo template designs approved"
     }
   ]
 }

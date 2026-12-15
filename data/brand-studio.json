@@ -1,47 +1,27 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-15",
   "budget": {
-    "used": 480,
-    "inProgress": 3848,
-    "available": 12762,
-    "remaining": 16610,
+    "used": 5881,
+    "inProgress": 568,
+    "available": 10641,
+    "remaining": 11209,
     "total": 17090,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 6610
+      "amount": 1209
     }
   },
   "counts": {
-    "inProgress": 3,
-    "waitingApproval": 5,
-    "drafts": 3
+    "inProgress": 2,
+    "waitingApproval": 1,
+    "drafts": 4
   },
   "actions": [
     {
-      "label": "Confirm the final files sent 11 Nov so we can close",
-      "due": null,
-      "project": "451847"
-    },
-    {
-      "label": "Feedback on the 4 Brand Model videos sent 30 Oct",
-      "due": null,
-      "project": "321003"
-    },
-    {
-      "label": "Confirm you are happy with the video so we can close",
-      "due": null,
-      "project": "246634"
-    },
-    {
-      "label": "Review and approve the project plan sent 3 Dec",
-      "due": null,
-      "project": "442519"
-    },
-    {
-      "label": "Share the exact screen dimensions and frame rate once you have them",
+      "label": "Share the design direction for video 3 once you receive it",
       "due": null,
       "project": "504439"
     }
@@ -51,70 +31,70 @@
     {
       "id": "451847",
       "title": "Travel Proud Toolkit",
-      "stage": "feedback",
-      "statusLabel": "Waiting on your feedback",
-      "estimateLow": 3100.0,
-      "estimateHigh": 3800.0,
-      "logged": 1771.42,
-      "pct": 46.6,
+      "stage": "delivered",
+      "statusLabel": "Delivered and closed",
+      "estimateLow": 2000.0,
+      "estimateHigh": 2450.0,
+      "logged": 2164.26,
+      "pct": 88.3,
       "hours": {
-        "estimateHigh": 48.8,
-        "logged": 22.55
+        "estimateHigh": 27.34,
+        "logged": 24.55
       },
       "deadline": "2026-11-13",
-      "doing": "Final designs and exports ready; we close once you confirm",
-      "action": "Confirm the final files sent 11 Nov so we can close",
+      "doing": "Project complete and closed",
+      "action": null,
       "next": {
-        "asset": "Final sign-off",
+        "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "Final designs and exports sent 11 Nov",
-      "assets": "V1 sent 6 Nov. Updated version sent 10 Nov. Final designs and exports sent 11 Nov"
+      "latest": "Approved, working files sent and project closed 10 Dec",
+      "assets": "V1 sent 6 Nov. Updated version sent 10 Nov. Final designs and exports sent 11 Nov. Working files sent 10 Dec"
     },
     {
       "id": "321003",
       "title": "Merch Store Product Showcase Templates",
-      "stage": "feedback",
-      "statusLabel": "Waiting on your feedback",
+      "stage": "delivered",
+      "statusLabel": "Delivered and closed",
       "estimateLow": 9000.0,
       "estimateHigh": 9700.0,
-      "logged": 8955.58,
-      "pct": 92.3,
+      "logged": 9009.89,
+      "pct": 92.9,
       "hours": {
         "estimateHigh": 123.56,
-        "logged": 114.55
+        "logged": 115.05
       },
       "deadline": "2026-10-30",
-      "doing": "Ready to close once you are happy with the videos",
-      "action": "Feedback on the 4 Brand Model videos sent 30 Oct",
+      "doing": "Project complete and closed",
+      "action": null,
       "next": {
-        "asset": "Final sign-off",
+        "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "4 Brand Model videos sent 30 Oct",
+      "latest": "Project closed 4 Dec",
       "assets": "Screen templates, A-frame templates and images delivered. Updated template options sent 28 Sep. 4 Brand Model videos sent 30 Oct"
     },
     {
       "id": "246634",
       "title": "US Moments Campaign",
-      "stage": "feedback",
-      "statusLabel": "Waiting on your feedback",
+      "stage": "delivered",
+      "statusLabel": "Delivered and closed",
       "estimateLow": 14950.0,
       "estimateHigh": 16150.0,
-      "logged": 13727.24,
-      "pct": 85.0,
+      "logged": 16063.74,
+      "pct": 99.5,
       "hours": {
         "estimateHigh": 189.28,
-        "logged": 187.98
+        "logged": 188.48
       },
       "deadline": "2026-10-30",
-      "doing": "Video finished; we close the project once you confirm",
-      "action": "Confirm you are happy with the video so we can close",
+      "doing": "Project complete and closed",
+      "action": null,
       "next": {
-        "asset": "Project close",
+        "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "Finished video sent 20 Oct",
+      "latest": "Project closed 4 Dec",
       "assets": "Updated static asset and exports sent 8 Oct. Finished video sent 20 Oct"
     },
     {
@@ -143,52 +123,52 @@
     {
       "id": "442519",
       "title": "Super Sale Campaign",
-      "stage": "feedback",
-      "statusLabel": "Plan ready for your review",
-      "estimateLow": 10650.0,
-      "estimateHigh": 12250.0,
-      "logged": 0.0,
-      "pct": 0.0,
+      "stage": "revisions",
+      "statusLabel": "In progress",
+      "estimateLow": 11000.0,
+      "estimateHigh": 12600.0,
+      "logged": 11133.73,
+      "pct": 88.4,
       "hours": {
-        "estimateHigh": 135.13,
-        "logged": 3.75
+        "estimateHigh": 140.13,
+        "logged": 124.15
       },
       "deadline": "2027-01-29",
-      "doing": "Plan shared for the concept creation phase; rollout to be scoped once channels and sizes are known",
-      "action": "Review and approve the project plan sent 3 Dec",
+      "doing": "Developing the campaign concepts; rollout to be scoped once channels and sizes are known",
+      "action": null,
       "next": {
-        "asset": "Plan approval",
-        "date": null
+        "asset": "Next draft",
+        "date": "2026-12-22"
       },
-      "latest": "Project plan sent 3 Dec",
-      "assets": "Project plan shared. Rollout assets to be scoped later"
+      "latest": "You approved the plan 4 Dec and work started",
+      "assets": "Concept creation underway. Rollout assets to be scoped later"
     },
     {
       "id": "504439",
       "title": "Motion Designs",
-      "stage": "prep",
-      "statusLabel": "In preparation",
-      "estimateLow": 0,
-      "estimateHigh": 0,
-      "logged": 0,
-      "pct": null,
+      "stage": "revisions",
+      "statusLabel": "In progress",
+      "estimateLow": 1100.0,
+      "estimateHigh": 1350.0,
+      "logged": 524.0,
+      "pct": 38.8,
       "hours": {
-        "estimateHigh": 0.0,
-        "logged": 0.0
+        "estimateHigh": 14.65,
+        "logged": 6.2
       },
-      "deadline": "2026-12-11",
-      "doing": "We will scope the project once we have the screen details",
-      "action": "Share the exact screen dimensions and frame rate once you have them",
+      "deadline": "2026-12-31",
+      "doing": "Working on the Berlin icons and reviewing your answers to scope the screen videos",
+      "action": "Share the design direction for video 3 once you receive it",
       "next": {
-        "asset": "Project plan",
-        "date": null
+        "asset": "1st draft",
+        "date": "2026-12-16"
       },
-      "latest": "Brief and creative direction deck received 2 Dec",
-      "assets": "Awaiting kick-off"
+      "latest": "Your answers on video length, specs and timings received 15 Dec",
+      "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. Berlin icons in progress"
     },
     {
       "id": "478083",
-      "title": "Hold Project",
+      "title": "Production Rollout",
       "stage": "hold",
       "statusLabel": "On hold",
       "estimateLow": 0,

@@ -1,17 +1,17 @@
 {
   "account": "Connectivity",
   "client": "Booking.com",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-15",
   "budget": {
-    "used": 259,
-    "inProgress": 4937,
-    "available": -1796,
-    "remaining": 3140,
+    "used": 307,
+    "inProgress": 4889,
+    "available": -1797,
+    "remaining": 3092,
     "total": 3399,
     "currency": "$",
     "expires": {
       "date": "2026-12-31",
-      "amount": 3015
+      "amount": 2967
     }
   },
   "counts": {
@@ -35,11 +35,11 @@
       "statusLabel": "Waiting on final English copy",
       "estimateLow": 5100.0,
       "estimateHigh": 5400.0,
-      "logged": 2297.0,
-      "pct": 42.5,
+      "logged": 2345.0,
+      "pct": 43.4,
       "hours": {
         "estimateHigh": 85.83,
-        "logged": 46.7
+        "logged": 47.5
       },
       "deadline": "2026-12-22",
       "doing": "Ready to load your final English copy into the approved template when it arrives",

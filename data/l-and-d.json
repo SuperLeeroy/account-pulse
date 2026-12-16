@@ -1,17 +1,17 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "budget": {
-    "used": 2115,
-    "inProgress": 1456,
+    "used": 2346,
+    "inProgress": 1225,
     "available": 12851,
-    "remaining": 14307,
+    "remaining": 14076,
     "total": 16422,
     "currency": "$",
     "expires": {
       "date": "2027-01-31",
-      "amount": 2807
+      "amount": 2576
     }
   },
   "counts": {
@@ -109,11 +109,11 @@
       "statusLabel": "Waiting on your feedback",
       "estimateLow": 2350.0,
       "estimateHigh": 2850.0,
-      "logged": 871.7,
-      "pct": 30.6,
+      "logged": 1102.79,
+      "pct": 38.7,
       "hours": {
         "estimateHigh": 32.88,
-        "logged": 10.45
+        "logged": 12.95
       },
       "deadline": "2026-12-11",
       "doing": "Updated logo options shared. We will make any further changes once we hear from you",

@@ -1,22 +1,22 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "budget": {
-    "used": 21996,
-    "inProgress": 38235,
-    "available": -16876,
-    "remaining": 21360,
-    "total": 43356,
+    "used": 22267,
+    "inProgress": 37876,
+    "available": -16788,
+    "remaining": 21088,
+    "total": 43355,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 1610
+      "amount": 1338
     }
   },
   "counts": {
     "inProgress": 10,
-    "waitingApproval": 4,
+    "waitingApproval": 5,
     "drafts": 2
   },
   "actions": [
@@ -34,6 +34,11 @@
       "label": "Answer our two questions on the hero video, sent 14 Dec",
       "due": null,
       "project": "455322"
+    },
+    {
+      "label": "Answer our questions on video length, graduate headshots, names and branding",
+      "due": null,
+      "project": "455348"
     },
     {
       "label": "Share any feedback from your team on the full deck",
@@ -208,23 +213,23 @@
       "id": "455348",
       "title": "Data Graduate Campaign 2027",
       "stage": "prep",
-      "statusLabel": "Updating the scope",
-      "estimateLow": 12650.0,
-      "estimateHigh": 14000.0,
-      "logged": 615.01,
-      "pct": 4.4,
+      "statusLabel": "Questions for you",
+      "estimateLow": 12150.0,
+      "estimateHigh": 13750.0,
+      "logged": 765.01,
+      "pct": 5.6,
       "hours": {
-        "estimateHigh": 153.48,
-        "logged": 16.0
+        "estimateHigh": 148.44,
+        "logged": 17.5
       },
       "deadline": "2027-02-01",
-      "doing": "Updating the scope and estimate for 2 Q&A videos and 2 carousels, starting with the hiring carousel and Q&A videos",
-      "action": null,
+      "doing": "Finalising the plan for 2 Q&A videos and 2 carousels at the same approved budget",
+      "action": "Answer our questions on video length, graduate headshots, names and branding",
       "next": {
-        "asset": "Updated estimate for the new scope",
+        "asset": "Updated plan for the new scope",
         "date": null
       },
-      "latest": "Clips uploaded 14 Dec. On 15 Dec you chose 2 Q&A videos and 2 carousels, without the merch video",
+      "latest": "On 15 Dec you chose 2 Q&A videos and 2 carousels, with the budget unchanged. We then sent questions on video length, headshots and branding",
       "assets": "UGC clips supplied 14 Dec. Nothing sent yet"
     },
     {
@@ -257,11 +262,11 @@
       "statusLabel": "Updated video delivered",
       "estimateLow": 11150.0,
       "estimateHigh": 12050.0,
-      "logged": 5790.01,
-      "pct": 48.0,
+      "logged": 5840.01,
+      "pct": 48.5,
       "hours": {
         "estimateHigh": 130.69,
-        "logged": 61.2
+        "logged": 61.7
       },
       "deadline": "2026-12-14",
       "doing": "Nothing outstanding unless you need further changes",
@@ -280,11 +285,11 @@
       "statusLabel": "Making your changes",
       "estimateLow": 6000.0,
       "estimateHigh": 6600.0,
-      "logged": 2303.87,
-      "pct": 34.9,
+      "logged": 2375.4,
+      "pct": 36.0,
       "hours": {
         "estimateHigh": 74.45,
-        "logged": 30.5
+        "logged": 31.25
       },
       "deadline": "2027-01-11",
       "doing": "Updating the video and TV designs (options 1, 3, 6 and 7) with your copy and design feedback",

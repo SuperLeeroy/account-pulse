@@ -98,6 +98,29 @@
       "assets": "Updated static asset and exports sent 8 Oct. Finished video sent 20 Oct"
     },
     {
+      "id": "524104",
+      "title": "Amsterdam Merch Store Print Images",
+      "stage": "prep",
+      "statusLabel": "In preparation",
+      "estimateLow": 0,
+      "estimateHigh": 0,
+      "logged": 0,
+      "pct": null,
+      "hours": {
+        "estimateHigh": 0.0,
+        "logged": 0.0
+      },
+      "deadline": "2026-12-18",
+      "doing": "Reviewing your brief",
+      "action": null,
+      "next": {
+        "asset": "Project plan",
+        "date": null
+      },
+      "latest": "Brief submitted 16 Dec",
+      "assets": "Awaiting kick-off"
+    },
+    {
       "id": "478098",
       "title": "Brand Audit",
       "stage": "prep",
@@ -121,29 +144,6 @@
       "assets": "Awaiting kick-off"
     },
     {
-      "id": "524104",
-      "title": "Amsterdam Merch Store Print Images",
-      "stage": "prep",
-      "statusLabel": "In preparation",
-      "estimateLow": 0,
-      "estimateHigh": 0,
-      "logged": 0,
-      "pct": null,
-      "hours": {
-        "estimateHigh": 0.0,
-        "logged": 0.0
-      },
-      "deadline": "2026-12-18",
-      "doing": "Reviewing your request and preparing the project plan",
-      "action": null,
-      "next": {
-        "asset": "Project plan",
-        "date": null
-      },
-      "latest": "Request received 16 Dec",
-      "assets": "Awaiting kick-off"
-    },
-    {
       "id": "442519",
       "title": "Super Sale Campaign",
       "stage": "revisions",
@@ -160,8 +160,8 @@
       "doing": "Developing the campaign concepts; rollout to be scoped once channels and sizes are known",
       "action": null,
       "next": {
-        "asset": "Second draft",
-        "date": "2026-12-22"
+        "asset": "Next draft",
+        "date": null
       },
       "latest": "You approved the plan 4 Dec and work started",
       "assets": "Concept creation underway. Rollout assets to be scoped later"
@@ -186,7 +186,7 @@
         "asset": "Updated plan and budget",
         "date": null
       },
-      "latest": "Your answers on video length, specs and timings received 15 Dec",
+      "latest": "Your answers received 15 Dec. Updated budget to follow once the video 3 direction arrives",
       "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. Berlin icons in progress"
     },
     {

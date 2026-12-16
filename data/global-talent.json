@@ -36,7 +36,7 @@
       "project": "455322"
     },
     {
-      "label": "Answer our questions on video length, graduate headshots, names and branding",
+      "label": "Answer our questions on the videos and carousels, sent 15 Dec",
       "due": null,
       "project": "455348"
     },
@@ -213,7 +213,7 @@
       "id": "455348",
       "title": "Data Graduate Campaign 2027",
       "stage": "prep",
-      "statusLabel": "Questions for you",
+      "statusLabel": "Getting started",
       "estimateLow": 12150.0,
       "estimateHigh": 13750.0,
       "logged": 765.01,
@@ -223,13 +223,13 @@
         "logged": 17.5
       },
       "deadline": "2027-02-01",
-      "doing": "Finalising the plan for 2 Q&A videos and 2 carousels at the same approved budget",
-      "action": "Answer our questions on video length, graduate headshots, names and branding",
+      "doing": "Planning the 2 Q&A videos and 2 carousels (hiring and pre-hiring)",
+      "action": "Answer our questions on the videos and carousels, sent 15 Dec",
       "next": {
-        "asset": "Updated plan for the new scope",
+        "asset": "First drafts",
         "date": null
       },
-      "latest": "On 15 Dec you chose 2 Q&A videos and 2 carousels, with the budget unchanged. We then sent questions on video length, headshots and branding",
+      "latest": "On 15 Dec you chose 2 Q&A videos and 2 carousels. We sent a few questions the same day",
       "assets": "UGC clips supplied 14 Dec. Nothing sent yet"
     },
     {

@@ -1,7 +1,7 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "budget": {
     "used": 6231,
     "inProgress": 218,
@@ -16,12 +16,17 @@
   },
   "counts": {
     "inProgress": 2,
-    "waitingApproval": 1,
+    "waitingApproval": 2,
     "drafts": 3
   },
   "actions": [
     {
-      "label": "Share the design direction for video 3 once you receive it",
+      "label": "Answer our questions about the print images brief",
+      "due": null,
+      "project": "524104"
+    },
+    {
+      "label": "Review V1 of the Berlin icons and share the video 3 design direction once received",
       "due": null,
       "project": "504439"
     }
@@ -111,13 +116,13 @@
         "logged": 0.0
       },
       "deadline": "2026-12-18",
-      "doing": "Reviewing your brief",
-      "action": null,
+      "doing": "Clarifying your brief before sharing the project plan",
+      "action": "Answer our questions about the print images brief",
       "next": {
         "asset": "Project plan",
         "date": null
       },
-      "latest": "Brief submitted 16 Dec",
+      "latest": "Brief submitted 16 Dec. Questions sent to you 16 Dec",
       "assets": "Awaiting kick-off"
     },
     {
@@ -169,8 +174,8 @@
     {
       "id": "504439",
       "title": "Motion Designs",
-      "stage": "revisions",
-      "statusLabel": "In progress",
+      "stage": "feedback",
+      "statusLabel": "Feedback needed",
       "estimateLow": 1100.0,
       "estimateHigh": 1350.0,
       "logged": 874.0,
@@ -181,13 +186,13 @@
       },
       "deadline": "2026-12-31",
       "doing": "Reviewing your answers to scope the screen videos; video 3 to be scoped once the design direction arrives",
-      "action": "Share the design direction for video 3 once you receive it",
+      "action": "Review V1 of the Berlin icons and share the video 3 design direction once received",
       "next": {
         "asset": "Updated plan and budget",
         "date": null
       },
-      "latest": "Your answers received 15 Dec. Updated budget to follow once the video 3 direction arrives",
-      "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. Berlin icons in progress"
+      "latest": "V1 of the Berlin icons sent 16 Dec. Updated budget to follow once the video 3 direction arrives",
+      "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. V1 Berlin icons sent 16 Dec"
     },
     {
       "id": "478083",

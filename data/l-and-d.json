@@ -1,7 +1,7 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "budget": {
     "used": 2346,
     "inProgress": 1225,
@@ -17,7 +17,7 @@
   "counts": {
     "inProgress": 1,
     "waitingApproval": 2,
-    "drafts": 13
+    "drafts": 12
   },
   "actions": [
     {

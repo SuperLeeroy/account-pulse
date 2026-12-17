@@ -1,21 +1,21 @@
 {
   "account": "Regional Events",
   "client": "Booking.com",
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "budget": {
-    "used": 2596,
-    "inProgress": 3258,
-    "available": 8607,
-    "remaining": 11865,
+    "used": 2894,
+    "inProgress": 2785,
+    "available": 8783,
+    "remaining": 11567,
     "total": 14461,
     "currency": "$",
     "expires": {
       "date": "2026-12-31",
-      "amount": 5865
+      "amount": 5567
     }
   },
   "counts": {
-    "inProgress": 2,
+    "inProgress": 1,
     "waitingApproval": 0,
     "drafts": 0
   },
@@ -46,24 +46,24 @@
     {
       "id": "357024",
       "title": "Elevate 2026 Presentation Design",
-      "stage": "revisions",
-      "statusLabel": "In progress, event by event",
+      "stage": "delivered",
+      "statusLabel": "Completed and closed",
       "estimateLow": 12050.0,
       "estimateHigh": 15050.0,
-      "logged": 13158.27,
-      "pct": 87.4,
-      "latest": "Updated budget shared 24 Nov, now including the Italy deck",
+      "logged": 13455.77,
+      "pct": 89.4,
+      "latest": "Final budget shared 16 Dec and the project closed",
       "deadline": "2026-12-30",
-      "doing": "Updating the Elevate decks market by market. Turkey, UK, Greece, CEE, Ireland and Italy are covered in the current budget",
+      "doing": "Nothing further needed, the project is closed",
       "action": null,
-      "assets": "2025 Elevate master decks and reference decks supplied",
+      "assets": "Decks for the Elevate 2026 campaign. Nothing outstanding",
       "next": {
-        "asset": "Next market deck",
+        "asset": "Nothing outstanding",
         "date": null
       },
       "hours": {
         "estimateHigh": 197.2,
-        "logged": 172.85
+        "logged": 176.35
       }
     },
     {

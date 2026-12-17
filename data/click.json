@@ -1,17 +1,17 @@
 {
   "account": "Click",
   "client": "Booking.com",
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "budget": {
-    "used": 3783,
-    "inProgress": 5364,
-    "available": 1306,
-    "remaining": 6670,
+    "used": 4196,
+    "inProgress": 5103,
+    "available": 1154,
+    "remaining": 6257,
     "total": 10453,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 6670
+      "amount": 6257
     }
   },
   "counts": {
@@ -29,18 +29,18 @@
       "statusLabel": "December assets delivered",
       "estimateLow": 11700.0,
       "estimateHigh": 12500.0,
-      "logged": 4565.09,
-      "pct": 36.5,
+      "logged": 4978.24,
+      "pct": 39.8,
       "hours": {
         "estimateHigh": 185.49,
-        "logged": 68.1
+        "logged": 74.3
       },
       "deadline": "2027-01-11",
-      "doing": "Planning the remaining email banners for January. We will confirm the first draft date against your 6 Jan request",
+      "doing": "Preparing the remaining email banners for January. First draft confirmed for Tuesday 22 Dec, ahead of your 6 Jan request",
       "action": null,
       "next": {
         "asset": "Remaining email banners, first draft",
-        "date": null
+        "date": "2026-12-22"
       },
       "latest": "On 14 Dec we sent the Americas save the date banner, which completes everything you need for December",
       "assets": "Banners, GIFs, toolkit, landing page images and email banners shared 3 to 14 Dec. Remaining email banners due by 11 Jan 2027"

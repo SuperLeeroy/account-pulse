@@ -1,27 +1,27 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "budget": {
-    "used": 6231,
-    "inProgress": 218,
-    "available": 10641,
-    "remaining": 10859,
+    "used": 7322,
+    "inProgress": 1202,
+    "available": 8567,
+    "remaining": 9768,
     "total": 17090,
     "currency": "$",
     "expires": {
-      "date": "2027-02-28",
-      "amount": 859
+      "date": "2027-03-31",
+      "amount": 9768
     }
   },
   "counts": {
-    "inProgress": 2,
+    "inProgress": 3,
     "waitingApproval": 2,
     "drafts": 3
   },
   "actions": [
     {
-      "label": "Answer our questions about the print images brief",
+      "label": "Tell us which print image options you prefer",
       "due": null,
       "project": "524104"
     },
@@ -105,25 +105,25 @@
     {
       "id": "524104",
       "title": "Amsterdam Merch Store Print Images",
-      "stage": "prep",
-      "statusLabel": "In preparation",
-      "estimateLow": 0,
-      "estimateHigh": 0,
-      "logged": 0,
-      "pct": null,
+      "stage": "feedback",
+      "statusLabel": "Feedback needed",
+      "estimateLow": 1850.0,
+      "estimateHigh": 2000.0,
+      "logged": 750.0,
+      "pct": 37.5,
       "hours": {
-        "estimateHigh": 0.0,
-        "logged": 0.0
+        "estimateHigh": 21.68,
+        "logged": 7.5
       },
       "deadline": "2026-12-18",
-      "doing": "Clarifying your brief before sharing the project plan",
-      "action": "Answer our questions about the print images brief",
+      "doing": "Image options shared; print-ready artwork to follow once you choose",
+      "action": "Tell us which print image options you prefer",
       "next": {
-        "asset": "Project plan",
-        "date": null
+        "asset": "Print-ready artwork",
+        "date": "2026-12-18"
       },
-      "latest": "Brief submitted 16 Dec. Questions sent to you 16 Dec",
-      "assets": "Awaiting kick-off"
+      "latest": "Plan shared 17 Dec. Image options sent 17 Dec",
+      "assets": "Image options for each print asset sent 17 Dec. Print-ready artwork to follow 18 Dec"
     },
     {
       "id": "478098",
@@ -159,7 +159,7 @@
       "pct": 96.3,
       "hours": {
         "estimateHigh": 140.13,
-        "logged": 144.65
+        "logged": 150.65
       },
       "deadline": "2027-01-29",
       "doing": "Developing the campaign concepts; rollout to be scoped once channels and sizes are known",
@@ -178,11 +178,11 @@
       "statusLabel": "Feedback needed",
       "estimateLow": 1100.0,
       "estimateHigh": 1350.0,
-      "logged": 874.0,
-      "pct": 64.7,
+      "logged": 1179.0,
+      "pct": 87.3,
       "hours": {
         "estimateHigh": 14.65,
-        "logged": 9.7
+        "logged": 12.75
       },
       "deadline": "2026-12-31",
       "doing": "Reviewing your answers to scope the screen videos; video 3 to be scoped once the design direction arrives",

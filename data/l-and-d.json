@@ -1,7 +1,7 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "budget": {
     "used": 2346,
     "inProgress": 1225,
@@ -99,7 +99,7 @@
         "asset": "Your previous directory files",
         "date": null
       },
-      "latest": "Participant data, headshots and Cohort 2 alumni updates received 10 Dec. Previous project number shared 11 Dec, access requested 14 Dec",
+      "latest": "Participant data, headshots and Cohort 2 alumni updates received 10 Dec. Previous project number shared 11 Dec. We asked again on 17 Dec for the Cohort 1 and 2 directory files",
       "assets": "Cohort 3 directory plus a new Cohort 2 alumni page and Cohort 1 title updates"
     },
     {

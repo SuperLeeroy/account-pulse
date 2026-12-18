@@ -1,17 +1,17 @@
 {
   "account": "Connectivity",
   "client": "Booking.com",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "budget": {
-    "used": 307,
-    "inProgress": 4889,
+    "used": 377,
+    "inProgress": 4819,
     "available": -1796,
-    "remaining": 3092,
+    "remaining": 3022,
     "total": 3399,
     "currency": "$",
     "expires": {
       "date": "2026-12-31",
-      "amount": 2967
+      "amount": 2897
     }
   },
   "counts": {
@@ -58,11 +58,11 @@
       "statusLabel": "Update shared 3 Dec",
       "estimateLow": 11950.0,
       "estimateHigh": 12900.0,
-      "logged": 9756.81,
-      "pct": 75.6,
+      "logged": 9826.81,
+      "pct": 76.2,
       "hours": {
         "estimateHigh": 143.3,
-        "logged": 109.15
+        "logged": 110.15
       },
       "deadline": "2026-12-18",
       "doing": "Ready to make any final changes following the 3 Dec update",

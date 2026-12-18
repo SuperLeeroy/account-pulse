@@ -1,22 +1,22 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "budget": {
-    "used": 23285,
-    "inProgress": 37304,
-    "available": -17233,
-    "remaining": 20071,
+    "used": 25287,
+    "inProgress": 32737,
+    "available": -14668,
+    "remaining": 18069,
     "total": 43355,
     "currency": "$",
     "expires": {
-      "date": "2027-02-28",
-      "amount": 321
+      "date": "2027-03-31",
+      "amount": 18069
     }
   },
   "counts": {
     "inProgress": 10,
-    "waitingApproval": 5,
+    "waitingApproval": 4,
     "drafts": 2
   },
   "actions": [
@@ -31,17 +31,12 @@
       "project": "420498"
     },
     {
-      "label": "Review the audio clip sent 16 Dec and tell us how to proceed with the edits",
-      "due": null,
-      "project": "455322"
-    },
-    {
       "label": "Share any feedback from your team on the full deck",
       "due": null,
       "project": "479875"
     },
     {
-      "label": "Review video version 2 and send the 2027 sign-up link for the QR code",
+      "label": "Review video version 2 and the updated TV designs, and send the 2027 sign-up link for the QR code",
       "due": null,
       "project": "483416"
     }
@@ -101,11 +96,11 @@
       "statusLabel": "In production",
       "estimateLow": 34650.0,
       "estimateHigh": 35700.0,
-      "logged": 13889.92,
-      "pct": 38.9,
+      "logged": 13994.92,
+      "pct": 39.2,
       "hours": {
-        "estimateHigh": 197.09,
-        "logged": 204.75
+        "estimateHigh": 258.38,
+        "logged": 205.75
       },
       "deadline": "2027-06-30",
       "doing": "Working on the next stage after the Shanghai shoot days",
@@ -189,24 +184,24 @@
     {
       "id": "455322",
       "title": "Podcast Series EC Episode",
-      "stage": "feedback",
-      "statusLabel": "Audio clip with you to review",
+      "stage": "revisions",
+      "statusLabel": "Making your edits",
       "estimateLow": 9900.0,
       "estimateHigh": 10650.0,
-      "logged": 5027.23,
-      "pct": 47.2,
+      "logged": 5241.86,
+      "pct": 49.2,
       "hours": {
         "estimateHigh": 119.04,
-        "logged": 58.0
+        "logged": 60.5
       },
       "deadline": "2027-01-04",
-      "doing": "Ready to make all the edits to the hero video in one go once you tell us how to proceed",
-      "action": "Review the audio clip sent 16 Dec and tell us how to proceed with the edits",
+      "doing": "Making all the edits to the hero video in one go, with the cut you chose after the transactional policies section",
+      "action": null,
       "next": {
         "asset": "Hero video, version 2",
         "date": null
       },
-      "latest": "Hero video version 1 sent 7 Dec and designs 8 Dec. Your team's comments arrived 16 Dec and we sent an audio clip to review",
+      "latest": "Your team's comments arrived 16 Dec and we sent an audio clip to review. You confirmed how to proceed on 17 Dec",
       "assets": "Recordings and scripts supplied. Hero video version 1, designs, key visual options, transcript and audio clip sent"
     },
     {
@@ -216,11 +211,11 @@
       "statusLabel": "In production",
       "estimateLow": 12150.0,
       "estimateHigh": 13750.0,
-      "logged": 1150.01,
-      "pct": 8.4,
+      "logged": 2300.01,
+      "pct": 16.7,
       "hours": {
         "estimateHigh": 148.44,
-        "logged": 21.5
+        "logged": 33.0
       },
       "deadline": "2027-02-01",
       "doing": "Working on the first drafts of Video 1 and carousel 1, with the minimal branding you asked for",
@@ -230,19 +225,19 @@
         "date": "2026-12-21"
       },
       "latest": "On 16 Dec you sent your answers and dates: Video 1 final 4 Jan, teaser carousel 11 Jan, Video 2 18 Jan, hiring carousel 25 Jan",
-      "assets": "UGC clips supplied 14 Dec. Graduate details supplied 16 Dec. Nothing sent yet"
+      "assets": "UGC clips supplied 14 Dec. Graduate details supplied 16 Dec. Magda will review the first video. Nothing sent yet"
     },
     {
       "id": "479875",
       "title": "Talent All Hands Festive Deck 2026",
       "stage": "feedback",
       "statusLabel": "Full deck with you for review",
-      "estimateLow": 2850.0,
-      "estimateHigh": 3050.0,
-      "logged": 2901.0,
-      "pct": 95.1,
+      "estimateLow": 3100.0,
+      "estimateHigh": 3350.0,
+      "logged": 3135.0,
+      "pct": 93.6,
       "hours": {
-        "estimateHigh": 33.19,
+        "estimateHigh": 36.11,
         "logged": 33.75
       },
       "deadline": "2026-12-18",
@@ -259,7 +254,7 @@
       "id": "481650",
       "title": "People Behind the People",
       "stage": "delivered",
-      "statusLabel": "Updated video delivered",
+      "statusLabel": "Approved, closing the project",
       "estimateLow": 11150.0,
       "estimateHigh": 12050.0,
       "logged": 5840.01,
@@ -269,37 +264,37 @@
         "logged": 61.7
       },
       "deadline": "2026-12-14",
-      "doing": "Nothing outstanding unless you need further changes",
+      "doing": "Closing the project, as you confirmed on 16 Dec",
       "action": null,
       "next": {
         "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "Updated video sent 11 Dec with your colour and music changes. You told us on 14 Dec it is perfect, and we asked on 16 Dec if we can close",
+      "latest": "Updated video sent 11 Dec with your colour and music changes. You told us on 14 Dec it is perfect and confirmed on 16 Dec that we can close",
       "assets": "Videos and host photos supplied. Intro moodboard, jingle options, drafts and updated video sent"
     },
     {
       "id": "483416",
       "title": "Talent Creator Lab 2027 Recruitment",
       "stage": "feedback",
-      "statusLabel": "Video version 2 with you",
+      "statusLabel": "Updated designs with you",
       "estimateLow": 6000.0,
       "estimateHigh": 6600.0,
-      "logged": 2876.12,
-      "pct": 43.6,
+      "logged": 3103.57,
+      "pct": 47.0,
       "hours": {
         "estimateHigh": 74.45,
-        "logged": 36.5
+        "logged": 39.55
       },
       "deadline": "2027-01-11",
-      "doing": "Updating the TV designs (options 1, 3, 6 and 7) with your copy and design feedback",
-      "action": "Review video version 2 and send the 2027 sign-up link for the QR code",
+      "doing": "Ready to apply your feedback on the video and the updated TV designs, which your team plans to share on 18 Dec",
+      "action": "Review video version 2 and the updated TV designs, and send the 2027 sign-up link for the QR code",
       "next": {
-        "asset": "Updated TV designs, options 1, 3, 6 and 7",
+        "asset": "Final video and TV designs, after your feedback",
         "date": null
       },
-      "latest": "Video version 1 and TV designs sent 10 Dec. Your feedback arrived 11 and 14 Dec. Video version 2 sent 16 Dec",
-      "assets": "Video versions 1 and 2 and TV design options sent"
+      "latest": "Video version 1 and TV designs sent 10 Dec. Video version 2 sent 16 Dec and updated TV designs 17 Dec",
+      "assets": "Video versions 1 and 2 and TV design options sent, including updated designs"
     },
     {
       "id": "500848",
@@ -308,7 +303,7 @@
       "statusLabel": "Completed",
       "estimateLow": 1900.0,
       "estimateHigh": 2050.0,
-      "logged": 1890.0,
+      "logged": 1890.01,
       "pct": 92.2,
       "hours": {
         "estimateHigh": 20.5,
@@ -331,11 +326,11 @@
       "statusLabel": "Approved, closing the project",
       "estimateLow": 1250.0,
       "estimateHigh": 1350.0,
-      "logged": 995.0,
-      "pct": 73.7,
+      "logged": 1030.0,
+      "pct": 76.3,
       "hours": {
         "estimateHigh": 14.79,
-        "logged": 11.0
+        "logged": 11.5
       },
       "deadline": "2026-12-17",
       "doing": "Closing the project, as you confirmed on 16 Dec",
@@ -351,7 +346,7 @@
       "id": "524115",
       "title": "Podcast Episode 2 - 30 Anniversary - 30 Years of Travel Tech",
       "stage": "prep",
-      "statusLabel": "Getting started",
+      "statusLabel": "Timing plan in the New Year",
       "estimateLow": 0.0,
       "estimateHigh": 0.0,
       "logged": 0.0,
@@ -361,14 +356,14 @@
         "logged": 0.0
       },
       "deadline": "2027-01-29",
-      "doing": "Preparing the project plan and estimate",
+      "doing": "Full timing plan to follow in the New Year, with all assets planned for the end of January",
       "action": null,
       "next": {
-        "asset": "Project plan and estimate",
+        "asset": "Full timing plan",
         "date": null
       },
-      "latest": "Project requested 16 Dec",
-      "assets": "Raw footage and edit files supplied 10 Dec. Nothing sent yet"
+      "latest": "Project requested 16 Dec. Raw footage and main video with transcript shared 17 Dec",
+      "assets": "Raw footage, main video and transcript supplied. Nothing sent yet"
     },
     {
       "id": "524116",

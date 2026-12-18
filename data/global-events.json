@@ -1,30 +1,25 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "budget": {
-    "used": 4484,
+    "used": 4520,
     "inProgress": 668,
-    "available": 2797,
-    "remaining": 3465,
+    "available": 2761,
+    "remaining": 3429,
     "total": 7949,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 3465
+      "amount": 3429
     }
   },
   "counts": {
     "inProgress": 3,
-    "waitingApproval": 3,
+    "waitingApproval": 2,
     "drafts": 11
   },
   "actions": [
-    {
-      "label": "Approve the print-ready files once the agency has reviewed them",
-      "due": null,
-      "project": "504438"
-    },
     {
       "label": "Confirm the video is final so we can close the project",
       "due": null,
@@ -39,10 +34,33 @@
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
   "projects": [
     {
+      "id": "525346",
+      "title": "Global Events Strategy 2027",
+      "stage": "prep",
+      "statusLabel": "Getting started",
+      "estimateLow": 0.0,
+      "estimateHigh": 0.0,
+      "logged": 0.0,
+      "pct": null,
+      "hours": {
+        "estimateHigh": 0.0,
+        "logged": 0.0
+      },
+      "deadline": "2027-01-29",
+      "doing": "Reviewing your brief for the 2027 strategy. We will confirm the plan and next steps with you",
+      "action": null,
+      "next": {
+        "asset": "Project plan and start date",
+        "date": null
+      },
+      "latest": "Project created 17 Dec",
+      "assets": "Details to be confirmed once your brief has been reviewed"
+    },
+    {
       "id": "504438",
       "title": "Fitur Event Assets - Resizing",
-      "stage": "feedback",
-      "statusLabel": "Print-ready files sent for approval",
+      "stage": "revisions",
+      "statusLabel": "Making your graphic changes",
       "estimateLow": 2300.0,
       "estimateHigh": 2450.0,
       "logged": 1937.5,
@@ -52,14 +70,14 @@
         "logged": 17.3
       },
       "deadline": "2026-12-11",
-      "doing": "All print-ready files sent 11 Dec. Waiting for the agency review and your approval",
-      "action": "Approve the print-ready files once the agency has reviewed them",
+      "doing": "Updating the pattern and back wall graphics for the booth size changes. Updated files will reach you 18 Dec",
+      "action": null,
       "next": {
-        "asset": "Your approval of the print-ready files",
-        "date": null
+        "asset": "Updated pattern and back wall graphics",
+        "date": "2026-12-18"
       },
-      "latest": "You approved the two back wall and wood structure images 9 Dec. The remaining print-ready files followed 11 Dec",
-      "assets": "Front wall pattern, meeting room logo and mission statement, back wall and wood structure images. Details of your extra request to follow"
+      "latest": "You asked for two small size changes 17 Dec. We are also preparing a rough quote for your extra video request",
+      "assets": "Front wall pattern, back wall graphic and print-ready files. Details of your extra request to follow"
     },
     {
       "id": "469318",

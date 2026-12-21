@@ -1,25 +1,35 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "budget": {
-    "used": 4520,
-    "inProgress": 668,
-    "available": 2761,
-    "remaining": 3429,
+    "used": 4996,
+    "inProgress": 534,
+    "available": 2419,
+    "remaining": 2953,
     "total": 7949,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 3429
+      "amount": 2953
     }
   },
   "counts": {
     "inProgress": 3,
-    "waitingApproval": 2,
-    "drafts": 11
+    "waitingApproval": 4,
+    "drafts": 9
   },
   "actions": [
+    {
+      "label": "Share your documents and confirm the 8 Feb timeline",
+      "due": null,
+      "project": "525346"
+    },
+    {
+      "label": "Review the updated graphics and share your video brief",
+      "due": null,
+      "project": "504438"
+    },
     {
       "label": "Confirm the video is final so we can close the project",
       "due": null,
@@ -38,46 +48,46 @@
       "title": "Global Events Strategy 2027",
       "stage": "prep",
       "statusLabel": "Getting started",
-      "estimateLow": 0.0,
-      "estimateHigh": 0.0,
+      "estimateLow": 15600.0,
+      "estimateHigh": 17050.0,
       "logged": 0.0,
-      "pct": null,
+      "pct": 0.0,
       "hours": {
-        "estimateHigh": 0.0,
+        "estimateHigh": 176.09,
         "logged": 0.0
       },
       "deadline": "2027-01-29",
-      "doing": "Reviewing your brief for the 2027 strategy. We will confirm the plan and next steps with you",
-      "action": null,
+      "doing": "Our strategy team has your revised brief and a plan. We have suggested 8 Feb for Phase 1 and a catch-up in January",
+      "action": "Share your documents and confirm the 8 Feb timeline",
       "next": {
-        "asset": "Project plan and start date",
+        "asset": "Catch-up call in January",
         "date": null
       },
-      "latest": "Project created 17 Dec",
-      "assets": "Details to be confirmed once your brief has been reviewed"
+      "latest": "Update with timeline and budget shared 18 Dec",
+      "assets": "Strategy work across two focus areas, details to follow"
     },
     {
       "id": "504438",
       "title": "Fitur Event Assets - Resizing",
-      "stage": "revisions",
-      "statusLabel": "Making your graphic changes",
+      "stage": "feedback",
+      "statusLabel": "Updated files sent, waiting for your review",
       "estimateLow": 2300.0,
       "estimateHigh": 2450.0,
-      "logged": 1937.5,
-      "pct": 79.1,
+      "logged": 2031.25,
+      "pct": 82.9,
       "hours": {
         "estimateHigh": 21.68,
-        "logged": 17.3
+        "logged": 18.05
       },
-      "deadline": "2026-12-11",
-      "doing": "Updating the pattern and back wall graphics for the booth size changes. Updated files will reach you 18 Dec",
-      "action": null,
+      "deadline": "2026-12-31",
+      "doing": "Updated pattern and back wall graphics sent 18 Dec. Please let us know if you need any further changes",
+      "action": "Review the updated graphics and share your video brief",
       "next": {
-        "asset": "Updated pattern and back wall graphics",
-        "date": "2026-12-18"
+        "asset": "Your review of the updated graphics",
+        "date": null
       },
-      "latest": "You asked for two small size changes 17 Dec. We are also preparing a rough quote for your extra video request",
-      "assets": "Front wall pattern, back wall graphic and print-ready files. Details of your extra request to follow"
+      "latest": "Updated artwork sent 18 Dec. Rough quote for your extra video request shared the same day",
+      "assets": "Front wall pattern, back wall graphic and print-ready files. Extra video to follow once your brief is ready"
     },
     {
       "id": "469318",
@@ -101,29 +111,6 @@
       },
       "latest": "You confirmed it was ready to close 25 Nov. Project closed 11 Dec",
       "assets": "Photography overview deck updated with the new images. Nothing outstanding"
-    },
-    {
-      "id": "457094",
-      "title": "Events Team Appreciation Booklet 2026",
-      "stage": "delivered",
-      "statusLabel": "Delivered and closed",
-      "estimateLow": 4300.0,
-      "estimateHigh": 4650.0,
-      "logged": 4295.9,
-      "pct": 92.4,
-      "hours": {
-        "estimateHigh": 50.45,
-        "logged": 30.0
-      },
-      "deadline": "2026-11-26",
-      "doing": "Project closed 4 Dec",
-      "action": null,
-      "next": {
-        "asset": "Nothing outstanding",
-        "date": null
-      },
-      "latest": "You confirmed the print-ready files 30 Nov. Project closed 4 Dec",
-      "assets": "Booklet design and print-ready files approved. Nothing outstanding"
     },
     {
       "id": "385082",
@@ -155,11 +142,11 @@
       "statusLabel": "On hold, waiting for your brief",
       "estimateLow": 4550.0,
       "estimateHigh": 4950.0,
-      "logged": 3740.8,
-      "pct": 75.6,
+      "logged": 3940.8,
+      "pct": 79.6,
       "hours": {
         "estimateHigh": 53.04,
-        "logged": 41.44
+        "logged": 43.44
       },
       "deadline": "2027-01-30",
       "doing": "Paused until we receive your brief for the next stage",

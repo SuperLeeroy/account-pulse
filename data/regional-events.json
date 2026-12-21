@@ -1,17 +1,17 @@
 {
   "account": "Regional Events",
   "client": "Booking.com",
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "budget": {
-    "used": 2894,
-    "inProgress": 2785,
-    "available": 8783,
-    "remaining": 11567,
+    "used": 4700,
+    "inProgress": 1935,
+    "available": 7827,
+    "remaining": 9761,
     "total": 14461,
     "currency": "$",
     "expires": {
       "date": "2026-12-31",
-      "amount": 5567
+      "amount": 3761
     }
   },
   "counts": {
@@ -25,10 +25,10 @@
       "title": "AI Live Captions",
       "stage": "revisions",
       "statusLabel": "In progress, event by event",
-      "estimateLow": 11650.0,
-      "estimateHigh": 12200.0,
-      "logged": 10879.25,
-      "pct": 89.2,
+      "estimateLow": 12400.0,
+      "estimateHigh": 12850.0,
+      "logged": 12464.25,
+      "pct": 97.0,
       "latest": "Live captions supported at the Türkiye, Greece, CEE and DACH events. Updated glossary and set-up advice shared 3 Nov",
       "deadline": "2026-12-14",
       "doing": "Supporting live captions and translation event by event, and refining the glossary as we go",
@@ -39,8 +39,8 @@
         "date": null
       },
       "hours": {
-        "estimateHigh": 77.43,
-        "logged": 65.25
+        "estimateHigh": 70.11,
+        "logged": 66.25
       }
     },
     {

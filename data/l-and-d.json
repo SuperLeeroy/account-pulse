@@ -1,22 +1,22 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "budget": {
-    "used": 2346,
+    "used": 2528,
     "inProgress": 1225,
-    "available": 12851,
-    "remaining": 14076,
+    "available": 12669,
+    "remaining": 13894,
     "total": 16422,
     "currency": "$",
     "expires": {
       "date": "2027-01-31",
-      "amount": 2576
+      "amount": 2394
     }
   },
   "counts": {
     "inProgress": 1,
-    "waitingApproval": 2,
+    "waitingApproval": 1,
     "drafts": 12
   },
   "actions": [
@@ -24,61 +24,10 @@
       "label": "Share the previous directory files and the last participant's details",
       "due": null,
       "project": "504440"
-    },
-    {
-      "label": "Share your feedback on the updated logo options",
-      "due": null,
-      "project": "508068"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
   "projects": [
-    {
-      "id": "299635",
-      "title": "Graduate Learning Journey - Presentation Design",
-      "stage": "delivered",
-      "statusLabel": "Delivered and closed",
-      "estimateLow": 6250.0,
-      "estimateHigh": 6650.0,
-      "logged": 6287.5,
-      "pct": 94.5,
-      "hours": {
-        "estimateHigh": 75.89,
-        "logged": 72.25
-      },
-      "deadline": "2026-11-20",
-      "doing": "Project closed. Let us know if you need help with the templates in future",
-      "action": null,
-      "next": {
-        "asset": "Project closed",
-        "date": null
-      },
-      "latest": "Your team confirmed 29 Oct the deck was shared with the graduates. Project closed 4 Dec",
-      "assets": "Graduate learning journey deck delivered and shared with the graduates"
-    },
-    {
-      "id": "467473",
-      "title": "Connected Learning All Hands Template",
-      "stage": "delivered",
-      "statusLabel": "Delivered and closed",
-      "estimateLow": 1450.0,
-      "estimateHigh": 1550.0,
-      "logged": 1442.0,
-      "pct": 93.0,
-      "hours": {
-        "estimateHigh": 24.15,
-        "logged": 20.75
-      },
-      "deadline": "2026-11-18",
-      "doing": "Project closed",
-      "action": null,
-      "next": {
-        "asset": "Project closed",
-        "date": null
-      },
-      "latest": "Updated slide designs (several options) sent 23 Nov. All work approved 23 Nov. Project closed 4 Dec",
-      "assets": "Template slides delivered and approved. Nothing outstanding"
-    },
     {
       "id": "504440",
       "title": "Executive Development Program Directory - Cohort 3",
@@ -105,8 +54,8 @@
     {
       "id": "508068",
       "title": "AI Mentoring for Executives Design",
-      "stage": "feedback",
-      "statusLabel": "Waiting on your feedback",
+      "stage": "revisions",
+      "statusLabel": "In progress with our team",
       "estimateLow": 2350.0,
       "estimateHigh": 2850.0,
       "logged": 1102.79,
@@ -116,13 +65,13 @@
         "logged": 12.95
       },
       "deadline": "2026-12-11",
-      "doing": "Updated logo options shared. We will make any further changes once we hear from you",
-      "action": "Share your feedback on the updated logo options",
+      "doing": "Option 3 chosen as the logo lockup. We will reply on the stock images and finish the remaining files",
+      "action": null,
       "next": {
-        "asset": "Your feedback on the updated logo options",
-        "date": null
+        "asset": "Update on the stock images",
+        "date": "2026-12-21"
       },
-      "latest": "First versions sent 11 Dec. Your team preferred options 3 and 4 and asked for edits. Updated versions shared 14 Dec",
+      "latest": "First versions sent 11 Dec. Updated versions shared 14 Dec. Your team chose Option 3 on 18 Dec and asked about the stock images",
       "assets": "Logo lockup options, Chronus and email banners, and Chronus website images"
     }
   ]

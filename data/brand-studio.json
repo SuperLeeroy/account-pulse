@@ -1,32 +1,27 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "budget": {
-    "used": 7322,
-    "inProgress": 1202,
-    "available": 8567,
-    "remaining": 9768,
+    "used": 7804,
+    "inProgress": 902,
+    "available": 8385,
+    "remaining": 9286,
     "total": 17090,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 9768
+      "amount": 9286
     }
   },
   "counts": {
     "inProgress": 3,
-    "waitingApproval": 2,
+    "waitingApproval": 1,
     "drafts": 3
   },
   "actions": [
     {
-      "label": "Tell us which print image options you prefer",
-      "due": null,
-      "project": "524104"
-    },
-    {
-      "label": "Review V1 of the Berlin icons and share the video 3 design direction once received",
+      "label": "Review V1 of the Berlin icons",
       "due": null,
       "project": "504439"
     }
@@ -57,73 +52,27 @@
       "assets": "V1 sent 6 Nov. Updated version sent 10 Nov. Final designs and exports sent 11 Nov. Working files sent 10 Dec"
     },
     {
-      "id": "321003",
-      "title": "Merch Store Product Showcase Templates",
-      "stage": "delivered",
-      "statusLabel": "Delivered and closed",
-      "estimateLow": 9000.0,
-      "estimateHigh": 9700.0,
-      "logged": 9009.89,
-      "pct": 92.9,
-      "hours": {
-        "estimateHigh": 123.56,
-        "logged": 115.05
-      },
-      "deadline": "2026-10-30",
-      "doing": "Project complete and closed",
-      "action": null,
-      "next": {
-        "asset": "Nothing outstanding",
-        "date": null
-      },
-      "latest": "Project closed 4 Dec",
-      "assets": "Screen templates, A-frame templates and images delivered. Updated template options sent 28 Sep. 4 Brand Model videos sent 30 Oct"
-    },
-    {
-      "id": "246634",
-      "title": "US Moments Campaign",
-      "stage": "delivered",
-      "statusLabel": "Delivered and closed",
-      "estimateLow": 14950.0,
-      "estimateHigh": 16150.0,
-      "logged": 16063.74,
-      "pct": 99.5,
-      "hours": {
-        "estimateHigh": 189.28,
-        "logged": 188.48
-      },
-      "deadline": "2026-10-30",
-      "doing": "Project complete and closed",
-      "action": null,
-      "next": {
-        "asset": "Nothing outstanding",
-        "date": null
-      },
-      "latest": "Project closed 4 Dec",
-      "assets": "Updated static asset and exports sent 8 Oct. Finished video sent 20 Oct"
-    },
-    {
       "id": "524104",
       "title": "Amsterdam Merch Store Print Images",
-      "stage": "feedback",
-      "statusLabel": "Feedback needed",
+      "stage": "revisions",
+      "statusLabel": "In progress",
       "estimateLow": 1850.0,
       "estimateHigh": 2000.0,
-      "logged": 750.0,
-      "pct": 37.5,
+      "logged": 1050.0,
+      "pct": 52.5,
       "hours": {
         "estimateHigh": 21.68,
-        "logged": 7.5
+        "logged": 10.5
       },
       "deadline": "2026-12-18",
-      "doing": "Image options shared; print-ready artwork to follow once you choose",
-      "action": "Tell us which print image options you prefer",
+      "doing": "Preparing the remaining print-ready images in the sizes you need",
+      "action": null,
       "next": {
         "asset": "Print-ready artwork",
-        "date": "2026-12-18"
+        "date": "2026-12-21"
       },
-      "latest": "Plan shared 17 Dec. Image options sent 17 Dec",
-      "assets": "Image options for each print asset sent 17 Dec. Print-ready artwork to follow 18 Dec"
+      "latest": "Print-ready files and updated deck sent 18 Dec",
+      "assets": "Image options sent 17 Dec. Print-ready files and version 2 of the portrait display sent 18 Dec. Suitcase image and location sizes to follow"
     },
     {
       "id": "478098",
@@ -159,7 +108,7 @@
       "pct": 96.3,
       "hours": {
         "estimateHigh": 140.13,
-        "logged": 150.65
+        "logged": 151.65
       },
       "deadline": "2027-01-29",
       "doing": "Developing the campaign concepts; rollout to be scoped once channels and sizes are known",
@@ -185,14 +134,14 @@
         "logged": 12.75
       },
       "deadline": "2026-12-31",
-      "doing": "Reviewing your answers to scope the screen videos; video 3 to be scoped once the design direction arrives",
-      "action": "Review V1 of the Berlin icons and share the video 3 design direction once received",
+      "doing": "Scoping the screen videos; video 3 to be scoped from the details you shared",
+      "action": "Review V1 of the Berlin icons",
       "next": {
         "asset": "Updated plan and budget",
         "date": null
       },
-      "latest": "V1 of the Berlin icons sent 16 Dec. Updated budget to follow once the video 3 direction arrives",
-      "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. V1 Berlin icons sent 16 Dec"
+      "latest": "V1 of the Berlin icons sent 16 Dec. Video 3 details received 18 Dec; updated budget to follow early next week",
+      "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. V1 Berlin icons sent 16 Dec. Video 3 details received 18 Dec"
     },
     {
       "id": "478083",

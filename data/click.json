@@ -1,17 +1,17 @@
 {
   "account": "Click",
   "client": "Booking.com",
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "budget": {
-    "used": 4635,
-    "inProgress": 4825,
-    "available": 993,
-    "remaining": 5818,
+    "used": 5167,
+    "inProgress": 4488,
+    "available": 797,
+    "remaining": 5285,
     "total": 10453,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 5818
+      "amount": 5285
     }
   },
   "counts": {
@@ -29,11 +29,11 @@
       "statusLabel": "December assets delivered",
       "estimateLow": 11700.0,
       "estimateHigh": 12500.0,
-      "logged": 5417.3,
-      "pct": 43.3,
+      "logged": 5949.51,
+      "pct": 47.6,
       "hours": {
         "estimateHigh": 185.49,
-        "logged": 80.9
+        "logged": 88.9
       },
       "deadline": "2027-01-11",
       "doing": "Preparing the remaining email banners for January. First draft confirmed for Tuesday 22 Dec, ahead of your 6 Jan request",

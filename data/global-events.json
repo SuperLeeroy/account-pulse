@@ -1,7 +1,7 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "budget": {
     "used": 4996,
     "inProgress": 534,
@@ -16,19 +16,14 @@
   },
   "counts": {
     "inProgress": 3,
-    "waitingApproval": 4,
-    "drafts": 9
+    "waitingApproval": 3,
+    "drafts": 11
   },
   "actions": [
     {
-      "label": "Share your documents and confirm the 8 Feb timeline",
+      "label": "Share your documents and give the final go on the budget",
       "due": null,
       "project": "525346"
-    },
-    {
-      "label": "Review the updated graphics and share your video brief",
-      "due": null,
-      "project": "504438"
     },
     {
       "label": "Confirm the video is final so we can close the project",
@@ -57,20 +52,20 @@
         "logged": 0.0
       },
       "deadline": "2027-01-29",
-      "doing": "Our strategy team has your revised brief and a plan. We have suggested 8 Feb for Phase 1 and a catch-up in January",
-      "action": "Share your documents and confirm the 8 Feb timeline",
+      "doing": "Our strategy team has your revised brief and a plan. Karlijn has been added and the 8 Feb timeline for Phase 1 is agreed",
+      "action": "Share your documents and give the final go on the budget",
       "next": {
-        "asset": "Catch-up call in January",
-        "date": null
+        "asset": "Phase 1 delivery",
+        "date": "2027-02-08"
       },
-      "latest": "Update with timeline and budget shared 18 Dec",
+      "latest": "Timeline and budget shared 18 Dec. Karlijn added to the project 21 Dec",
       "assets": "Strategy work across two focus areas, details to follow"
     },
     {
       "id": "504438",
       "title": "Fitur Event Assets - Resizing",
-      "stage": "feedback",
-      "statusLabel": "Updated files sent, waiting for your review",
+      "stage": "prep",
+      "statusLabel": "Graphics done, video about to start",
       "estimateLow": 2300.0,
       "estimateHigh": 2450.0,
       "logged": 2031.25,
@@ -80,14 +75,14 @@
         "logged": 18.05
       },
       "deadline": "2026-12-31",
-      "doing": "Updated pattern and back wall graphics sent 18 Dec. Please let us know if you need any further changes",
-      "action": "Review the updated graphics and share your video brief",
+      "doing": "Updated graphics sent 18 Dec and passed to your agency. Your 90-second video has the go-ahead and we will confirm your outline is enough for a first version",
+      "action": null,
       "next": {
-        "asset": "Your review of the updated graphics",
+        "asset": "Confirmation of your video outline",
         "date": null
       },
-      "latest": "Updated artwork sent 18 Dec. Rough quote for your extra video request shared the same day",
-      "assets": "Front wall pattern, back wall graphic and print-ready files. Extra video to follow once your brief is ready"
+      "latest": "Video estimate agreed 21 Dec. Updated artwork sent 18 Dec",
+      "assets": "Front wall pattern, back wall graphic and print-ready files. 90-second video to follow"
     },
     {
       "id": "469318",

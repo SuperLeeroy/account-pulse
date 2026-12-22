@@ -1,7 +1,7 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "budget": {
     "used": 2528,
     "inProgress": 1225,
@@ -69,7 +69,7 @@
       "action": null,
       "next": {
         "asset": "Update on the stock images",
-        "date": "2026-12-21"
+        "date": null
       },
       "latest": "First versions sent 11 Dec. Updated versions shared 14 Dec. Your team chose Option 3 on 18 Dec and asked about the stock images",
       "assets": "Logo lockup options, Chronus and email banners, and Chronus website images"

@@ -1,21 +1,21 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "budget": {
-    "used": 26709,
-    "inProgress": 32067,
-    "available": -15420,
-    "remaining": 16647,
+    "used": 27867,
+    "inProgress": 31351,
+    "available": -15862,
+    "remaining": 15489,
     "total": 43355,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 16647
+      "amount": 15489
     }
   },
   "counts": {
-    "inProgress": 9,
+    "inProgress": 8,
     "waitingApproval": 4,
     "drafts": 2
   },
@@ -31,9 +31,9 @@
       "project": "420498"
     },
     {
-      "label": "Share any feedback from your team on the full deck",
-      "due": null,
-      "project": "479875"
+      "label": "Feedback due on Video 1 first draft by 23 Dec",
+      "due": "23 Dec",
+      "project": "455348"
     },
     {
       "label": "Review video version 2 and the updated TV designs, and send the 2027 sign-up link for the QR code",
@@ -67,29 +67,6 @@
       "assets": "2 photos supplied. Updated carousel designs sent"
     },
     {
-      "id": "354103",
-      "title": "Enabling Functions Content Campaign",
-      "stage": "delivered",
-      "statusLabel": "Completed",
-      "estimateLow": 5650.0,
-      "estimateHigh": 6100.0,
-      "logged": 5652.01,
-      "pct": 92.7,
-      "hours": {
-        "estimateHigh": 65.26,
-        "logged": 61.8
-      },
-      "deadline": "2026-11-30",
-      "doing": "Nothing outstanding. Project closed 7 Dec",
-      "action": null,
-      "next": {
-        "asset": "Nothing outstanding",
-        "date": null
-      },
-      "latest": "Working files shared 7 Dec and the project is now closed",
-      "assets": "Carousel exports, approved Treasury video and working files sent"
-    },
-    {
       "id": "417129",
       "title": "Shanghai 2028 Grad Scheme",
       "stage": "revisions",
@@ -117,13 +94,13 @@
       "title": "Culture Values",
       "stage": "feedback",
       "statusLabel": "Waiting on your feedback",
-      "estimateLow": 13900.0,
-      "estimateHigh": 14950.0,
-      "logged": 12461.73,
-      "pct": 83.4,
+      "estimateLow": 13250.0,
+      "estimateHigh": 14100.0,
+      "logged": 12662.73,
+      "pct": 89.8,
       "hours": {
-        "estimateHigh": 174.34,
-        "logged": 144.9
+        "estimateHigh": 162.08,
+        "logged": 146.65
       },
       "deadline": "2026-12-31",
       "doing": "The brand guide follows once colours and animations are approved",
@@ -165,11 +142,11 @@
       "statusLabel": "Making your edits",
       "estimateLow": 9900.0,
       "estimateHigh": 10650.0,
-      "logged": 5434.71,
-      "pct": 51.0,
+      "logged": 5882.63,
+      "pct": 55.2,
       "hours": {
         "estimateHigh": 119.04,
-        "logged": 62.5
+        "logged": 67.2
       },
       "deadline": "2027-01-04",
       "doing": "Preparing hero video version 2 and three teaser videos, with the cut you chose after the transactional policies section",
@@ -184,48 +161,48 @@
     {
       "id": "455348",
       "title": "Data Graduate Campaign 2027",
-      "stage": "revisions",
-      "statusLabel": "In production",
+      "stage": "feedback",
+      "statusLabel": "First drafts with you",
       "estimateLow": 12150.0,
       "estimateHigh": 13750.0,
-      "logged": 3075.01,
-      "pct": 22.4,
+      "logged": 3715.0,
+      "pct": 27.0,
       "hours": {
         "estimateHigh": 148.44,
-        "logged": 40.75
+        "logged": 47.75
       },
       "deadline": "2027-02-01",
-      "doing": "Working on the first drafts of Video 1 and carousel 1, with the minimal branding you asked for",
-      "action": null,
+      "doing": "Preparing the second draft of Video 1 once your feedback arrives",
+      "action": "Feedback due on Video 1 first draft by 23 Dec",
       "next": {
-        "asset": "Video 1 and carousel 1, first drafts",
-        "date": "2026-12-21"
+        "asset": "Video 1 first draft feedback",
+        "date": "2026-12-23"
       },
-      "latest": "On 16 Dec you sent your answers and dates: Video 1 final 4 Jan, teaser carousel 11 Jan, Video 2 18 Jan, hiring carousel 25 Jan",
-      "assets": "UGC clips supplied 14 Dec. Graduate details supplied 16 Dec. Magda will review the first video. Nothing sent yet"
+      "latest": "First drafts of Video 1 and carousel 1 sent 21 Dec. The second draft of Video 1 is planned for 29 Dec",
+      "assets": "UGC clips and graduate details supplied. First drafts of Video 1 and carousel 1 sent 21 Dec"
     },
     {
       "id": "479875",
       "title": "Talent All Hands Festive Deck 2026",
-      "stage": "feedback",
-      "statusLabel": "Full deck with you for review",
+      "stage": "delivered",
+      "statusLabel": "Approved and closed",
       "estimateLow": 3100.0,
       "estimateHigh": 3350.0,
-      "logged": 3135.0,
-      "pct": 93.6,
+      "logged": 3205.0,
+      "pct": 95.7,
       "hours": {
         "estimateHigh": 36.11,
-        "logged": 33.75
+        "logged": 34.75
       },
       "deadline": "2026-12-18",
-      "doing": "Ready to make final changes if your team has any feedback",
-      "action": "Share any feedback from your team on the full deck",
+      "doing": "Nothing outstanding. Project closed 21 Dec",
+      "action": null,
       "next": {
-        "asset": "Final deck after your feedback",
+        "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "Full advent calendar deck sent 8 Dec with your copy, editable text and animations",
-      "assets": "Deck V1 (2 routes) and full deck sent. Your copy supplied 2 Dec"
+      "latest": "Full advent calendar deck sent 8 Dec with your copy, editable text and animations. Approved and project closed 21 Dec",
+      "assets": "Deck V1 (2 routes) and full deck approved. Your copy supplied 2 Dec"
     },
     {
       "id": "481650",
@@ -257,7 +234,7 @@
       "statusLabel": "Updated designs with you",
       "estimateLow": 6000.0,
       "estimateHigh": 6600.0,
-      "logged": 3103.58,
+      "logged": 3103.57,
       "pct": 47.0,
       "hours": {
         "estimateHigh": 74.45,

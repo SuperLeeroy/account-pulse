@@ -1,25 +1,30 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "budget": {
-    "used": 7804,
-    "inProgress": 902,
+    "used": 7874,
+    "inProgress": 832,
     "available": 8385,
-    "remaining": 9286,
+    "remaining": 9216,
     "total": 17090,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 9286
+      "amount": 9216
     }
   },
   "counts": {
     "inProgress": 3,
-    "waitingApproval": 1,
+    "waitingApproval": 2,
     "drafts": 3
   },
   "actions": [
+    {
+      "label": "Review the images sent 21 Dec",
+      "due": null,
+      "project": "524104"
+    },
     {
       "label": "Review V1 of the Berlin icons",
       "due": null,
@@ -54,25 +59,25 @@
     {
       "id": "524104",
       "title": "Amsterdam Merch Store Print Images",
-      "stage": "revisions",
-      "statusLabel": "In progress",
+      "stage": "feedback",
+      "statusLabel": "Feedback needed",
       "estimateLow": 1850.0,
       "estimateHigh": 2000.0,
-      "logged": 1050.0,
-      "pct": 52.5,
+      "logged": 1085.0,
+      "pct": 54.3,
       "hours": {
         "estimateHigh": 21.68,
-        "logged": 10.5
+        "logged": 11.0
       },
       "deadline": "2026-12-18",
-      "doing": "Preparing the remaining print-ready images in the sizes you need",
-      "action": null,
+      "doing": "Waiting on your thoughts on the latest images; remaining sizes to follow once confirmed",
+      "action": "Review the images sent 21 Dec",
       "next": {
-        "asset": "Print-ready artwork",
-        "date": "2026-12-21"
+        "asset": "Your feedback on the new images",
+        "date": null
       },
-      "latest": "Print-ready files and updated deck sent 18 Dec",
-      "assets": "Image options sent 17 Dec. Print-ready files and version 2 of the portrait display sent 18 Dec. Suitcase image and location sizes to follow"
+      "latest": "New images sent 21 Dec after checking the wall sizes with you",
+      "assets": "Image options sent 17 Dec. Print-ready files and version 2 of the portrait display sent 18 Dec. New images sent 21 Dec"
     },
     {
       "id": "478098",
@@ -108,7 +113,7 @@
       "pct": 96.3,
       "hours": {
         "estimateHigh": 140.13,
-        "logged": 151.65
+        "logged": 166.65
       },
       "deadline": "2027-01-29",
       "doing": "Developing the campaign concepts; rollout to be scoped once channels and sizes are known",
@@ -127,11 +132,11 @@
       "statusLabel": "Feedback needed",
       "estimateLow": 1100.0,
       "estimateHigh": 1350.0,
-      "logged": 1179.0,
-      "pct": 87.3,
+      "logged": 1214.0,
+      "pct": 89.9,
       "hours": {
         "estimateHigh": 14.65,
-        "logged": 12.75
+        "logged": 13.25
       },
       "deadline": "2026-12-31",
       "doing": "Scoping the screen videos; video 3 to be scoped from the details you shared",
@@ -140,7 +145,7 @@
         "asset": "Updated plan and budget",
         "date": null
       },
-      "latest": "V1 of the Berlin icons sent 16 Dec. Video 3 details received 18 Dec; updated budget to follow early next week",
+      "latest": "V1 of the Berlin icons sent 16 Dec. Access to the video 3 details confirmed 21 Dec; updated budget to follow",
       "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. V1 Berlin icons sent 16 Dec. Video 3 details received 18 Dec"
     },
     {

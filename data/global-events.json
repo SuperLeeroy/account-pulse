@@ -1,22 +1,22 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "budget": {
-    "used": 4996,
-    "inProgress": 534,
-    "available": 2419,
-    "remaining": 2953,
+    "used": 5110,
+    "inProgress": 472,
+    "available": 2367,
+    "remaining": 2840,
     "total": 7949,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 2953
+      "amount": 2840
     }
   },
   "counts": {
     "inProgress": 3,
-    "waitingApproval": 3,
+    "waitingApproval": 4,
     "drafts": 11
   },
   "actions": [
@@ -34,10 +34,38 @@
       "label": "Share your brief so we can resume",
       "due": null,
       "project": "334090"
+    },
+    {
+      "label": "Tell us when you would like your first version",
+      "due": null,
+      "project": "533230"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
   "projects": [
+    {
+      "id": "533230",
+      "title": "Fitur Event Assets - Motion",
+      "stage": "prep",
+      "statusLabel": "Getting started",
+      "estimateLow": 0.0,
+      "estimateHigh": 0.0,
+      "logged": 0.0,
+      "pct": null,
+      "hours": {
+        "estimateHigh": 0.0,
+        "logged": 0.0
+      },
+      "deadline": "2027-01-29",
+      "doing": "Your 90-second FITUR booth video now has its own project. We will share stock images for your approval before animating",
+      "action": "Tell us when you would like your first version",
+      "next": {
+        "asset": "Your preferred date for the first version",
+        "date": null
+      },
+      "latest": "New project started 22 Dec. We asked when you would like V1",
+      "assets": "90-second looping motion video for the booth entrance screen"
+    },
     {
       "id": "525346",
       "title": "Global Events Strategy 2027",
@@ -64,25 +92,25 @@
     {
       "id": "504438",
       "title": "Fitur Event Assets - Resizing",
-      "stage": "prep",
-      "statusLabel": "Graphics done, video about to start",
+      "stage": "delivered",
+      "statusLabel": "Graphics delivered",
       "estimateLow": 2300.0,
       "estimateHigh": 2450.0,
-      "logged": 2031.25,
-      "pct": 82.9,
+      "logged": 2075.0,
+      "pct": 84.7,
       "hours": {
         "estimateHigh": 21.68,
-        "logged": 18.05
+        "logged": 18.55
       },
       "deadline": "2026-12-31",
-      "doing": "Updated graphics sent 18 Dec and passed to your agency. Your 90-second video has the go-ahead and we will confirm your outline is enough for a first version",
+      "doing": "Updated graphics sent 18 Dec and passed to your agency. Your 90-second video now sits in its own project",
       "action": null,
       "next": {
-        "asset": "Confirmation of your video outline",
+        "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "Video estimate agreed 21 Dec. Updated artwork sent 18 Dec",
-      "assets": "Front wall pattern, back wall graphic and print-ready files. 90-second video to follow"
+      "latest": "Updated artwork sent 18 Dec. You passed the files to your agency 21 Dec",
+      "assets": "Front wall pattern, back wall graphic and print-ready files"
     },
     {
       "id": "469318",
@@ -114,11 +142,11 @@
       "statusLabel": "Files sent, waiting for your sign-off",
       "estimateLow": 17800.0,
       "estimateHigh": 19400.0,
-      "logged": 18855.01,
-      "pct": 97.2,
+      "logged": 18925.01,
+      "pct": 97.6,
       "hours": {
         "estimateHigh": 215.9,
-        "logged": 209.1
+        "logged": 210.1
       },
       "deadline": "2027-01-28",
       "doing": "Files you asked for sent 10 Dec. Waiting for your confirmation that the video is final",

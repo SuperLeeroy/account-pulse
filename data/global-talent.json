@@ -1,22 +1,22 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "budget": {
-    "used": 27867,
-    "inProgress": 31351,
-    "available": -15862,
-    "remaining": 15489,
-    "total": 43355,
+    "used": 28889,
+    "inProgress": 25196,
+    "available": 19271,
+    "remaining": 44467,
+    "total": 73355,
     "currency": "$",
     "expires": {
-      "date": "2027-03-31",
-      "amount": 15489
+      "date": "2027-02-28",
+      "amount": 24717
     }
   },
   "counts": {
-    "inProgress": 8,
-    "waitingApproval": 4,
+    "inProgress": 6,
+    "waitingApproval": 5,
     "drafts": 2
   },
   "actions": [
@@ -31,12 +31,17 @@
       "project": "420498"
     },
     {
+      "label": "Share your feedback on hero video version 2 and the three teaser videos before 28 Dec",
+      "due": "28 Dec",
+      "project": "455322"
+    },
+    {
       "label": "Feedback due on Video 1 first draft by 23 Dec",
       "due": "23 Dec",
       "project": "455348"
     },
     {
-      "label": "Review video version 2 and the updated TV designs, and send the 2027 sign-up link for the QR code",
+      "label": "Send the 2027 sign-up link for the QR code",
       "due": null,
       "project": "483416"
     }
@@ -96,11 +101,11 @@
       "statusLabel": "Waiting on your feedback",
       "estimateLow": 13250.0,
       "estimateHigh": 14100.0,
-      "logged": 12662.73,
-      "pct": 89.8,
+      "logged": 12790.72,
+      "pct": 90.7,
       "hours": {
         "estimateHigh": 162.08,
-        "logged": 146.65
+        "logged": 148.15
       },
       "deadline": "2026-12-31",
       "doing": "The brand guide follows once colours and animations are approved",
@@ -116,47 +121,47 @@
       "id": "453571",
       "title": "Software Engineering Graduate Campaign 2027",
       "stage": "delivered",
-      "statusLabel": "Approved, closing the project",
-      "estimateLow": 4150.0,
-      "estimateHigh": 4500.0,
-      "logged": 3696.52,
-      "pct": 82.1,
+      "statusLabel": "Approved and closed",
+      "estimateLow": 3800.0,
+      "estimateHigh": 4100.0,
+      "logged": 3803.88,
+      "pct": 92.8,
       "hours": {
-        "estimateHigh": 54.32,
-        "logged": 45.4
+        "estimateHigh": 49.03,
+        "logged": 46.4
       },
       "deadline": "2026-12-10",
-      "doing": "Closing the project, as you confirmed on 15 Dec",
+      "doing": "Nothing outstanding. Project closed 22 Dec",
       "action": null,
       "next": {
         "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "Final files sent 4 and 7 Dec, with the new QR code, TV screen export and carousel PDFs. All approved",
+      "latest": "Final files sent 4 and 7 Dec, with the new QR code, TV screen export and carousel PDFs. You approved on 15 Dec and the project closed 22 Dec",
       "assets": "All assets approved and final exports sent. Bootcamp photos supplied 24 Nov"
     },
     {
       "id": "455322",
       "title": "Podcast Series EC Episode",
-      "stage": "revisions",
-      "statusLabel": "Making your edits",
+      "stage": "feedback",
+      "statusLabel": "Videos with you",
       "estimateLow": 9900.0,
       "estimateHigh": 10650.0,
-      "logged": 5882.63,
-      "pct": 55.2,
+      "logged": 6338.32,
+      "pct": 59.5,
       "hours": {
         "estimateHigh": 119.04,
-        "logged": 67.2
+        "logged": 72.2
       },
       "deadline": "2027-01-04",
-      "doing": "Preparing hero video version 2 and three teaser videos, with the cut you chose after the transactional policies section",
-      "action": null,
+      "doing": "Ready to apply your feedback on the videos, with updated assets planned for 31 Dec",
+      "action": "Share your feedback on hero video version 2 and the three teaser videos before 28 Dec",
       "next": {
-        "asset": "Hero video version 2 and teaser videos, version 1",
-        "date": "2026-12-22"
+        "asset": "Feedback on hero video version 2 and teaser videos",
+        "date": "2026-12-28"
       },
-      "latest": "On 18 Dec we shared the plan: new videos on 22 Dec, your feedback before 28 Dec and updated assets for final approval on 31 Dec",
-      "assets": "Recordings and scripts supplied. Hero video version 1, designs, key visual options, transcript and audio clip sent"
+      "latest": "Hero video version 2 and teaser videos, version 1, sent 22 Dec. Your feedback is due before 28 Dec, with updated assets for final approval on 31 Dec",
+      "assets": "Recordings and scripts supplied. Hero video versions 1 and 2, three teaser videos, designs, key visual options, transcript and audio clip sent"
     },
     {
       "id": "455348",
@@ -165,11 +170,11 @@
       "statusLabel": "First drafts with you",
       "estimateLow": 12150.0,
       "estimateHigh": 13750.0,
-      "logged": 3715.0,
-      "pct": 27.0,
+      "logged": 3765.0,
+      "pct": 27.4,
       "hours": {
         "estimateHigh": 148.44,
-        "logged": 47.75
+        "logged": 48.25
       },
       "deadline": "2027-02-01",
       "doing": "Preparing the second draft of Video 1 once your feedback arrives",
@@ -178,7 +183,7 @@
         "asset": "Video 1 first draft feedback",
         "date": "2026-12-23"
       },
-      "latest": "First drafts of Video 1 and carousel 1 sent 21 Dec. The second draft of Video 1 is planned for 29 Dec",
+      "latest": "First drafts of Video 1 and carousel 1 sent 21 Dec. You said on 22 Dec your feedback will follow on 23 Dec. The second draft of Video 1 is planned for 29 Dec",
       "assets": "UGC clips and graduate details supplied. First drafts of Video 1 and carousel 1 sent 21 Dec"
     },
     {
@@ -208,46 +213,46 @@
       "id": "481650",
       "title": "People Behind the People",
       "stage": "delivered",
-      "statusLabel": "Approved, ready to close",
-      "estimateLow": 11150.0,
-      "estimateHigh": 12050.0,
-      "logged": 5840.01,
-      "pct": 48.5,
+      "statusLabel": "Approved and closed",
+      "estimateLow": 5850.0,
+      "estimateHigh": 6400.0,
+      "logged": 6190.01,
+      "pct": 96.7,
       "hours": {
-        "estimateHigh": 130.69,
-        "logged": 61.7
+        "estimateHigh": 65.65,
+        "logged": 66.7
       },
       "deadline": "2026-12-14",
-      "doing": "Ready to close the project once you confirm",
+      "doing": "Nothing outstanding. Project closed 22 Dec",
       "action": null,
       "next": {
         "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "Updated video sent 11 Dec with your colour and music changes. You told us on 14 Dec it is perfect. We asked on 16 Dec to confirm we can close",
+      "latest": "Updated video sent 11 Dec with your colour and music changes. You told us on 14 Dec it is perfect, and on 22 Dec you confirmed we could close the project",
       "assets": "Videos and host photos supplied. Intro moodboard, jingle options, drafts and updated video sent"
     },
     {
       "id": "483416",
       "title": "Talent Creator Lab 2027 Recruitment",
-      "stage": "feedback",
-      "statusLabel": "Updated designs with you",
+      "stage": "revisions",
+      "statusLabel": "Making your edits",
       "estimateLow": 6000.0,
       "estimateHigh": 6600.0,
-      "logged": 3103.57,
-      "pct": 47.0,
+      "logged": 3162.41,
+      "pct": 47.9,
       "hours": {
         "estimateHigh": 74.45,
-        "logged": 39.55
+        "logged": 40.3
       },
       "deadline": "2027-01-11",
-      "doing": "Ready to apply your team's feedback on the video and the updated TV designs as soon as it arrives",
-      "action": "Review video version 2 and the updated TV designs, and send the 2027 sign-up link for the QR code",
+      "doing": "Applying your feedback on the video and the TV designs",
+      "action": "Send the 2027 sign-up link for the QR code",
       "next": {
-        "asset": "Final video and TV designs, after your feedback",
+        "asset": "Updated video and TV designs",
         "date": null
       },
-      "latest": "Video version 1 and TV designs sent 10 Dec. Video version 2 sent 16 Dec and updated TV designs 17 Dec. Your team is gathering its feedback",
+      "latest": "Video version 2 sent 16 Dec and updated TV designs 17 Dec. Your team's feedback arrived 22 Dec and we have shared it with the team",
       "assets": "Video versions 1 and 2 and TV design options sent, including updated designs"
     },
     {

@@ -1,22 +1,18 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "budget": {
-    "used": 2528,
-    "inProgress": 1225,
-    "available": 12669,
-    "remaining": 13894,
+    "used": 2854,
+    "inProgress": 1673,
+    "available": 11896,
+    "remaining": 13569,
     "total": 16422,
-    "currency": "$",
-    "expires": {
-      "date": "2027-01-31",
-      "amount": 2394
-    }
+    "currency": "$"
   },
   "counts": {
-    "inProgress": 1,
-    "waitingApproval": 1,
+    "inProgress": 2,
+    "waitingApproval": 2,
     "drafts": 12
   },
   "actions": [
@@ -24,6 +20,11 @@
       "label": "Share the previous directory files and the last participant's details",
       "due": null,
       "project": "504440"
+    },
+    {
+      "label": "Review the final exports",
+      "due": null,
+      "project": "508068"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -33,45 +34,45 @@
       "title": "Executive Development Program Directory - Cohort 3",
       "stage": "prep",
       "statusLabel": "Waiting on your files",
-      "estimateLow": 0.0,
-      "estimateHigh": 0.0,
-      "logged": 0.0,
-      "pct": null,
+      "estimateLow": 1050.0,
+      "estimateHigh": 1200.0,
+      "logged": 175.0,
+      "pct": 14.6,
       "hours": {
-        "estimateHigh": 0.0,
-        "logged": 1.5
+        "estimateHigh": 18.91,
+        "logged": 2.5
       },
       "deadline": "2027-01-04",
-      "doing": "Preparing the project plan. We need access to the previous directory files linked in the brief",
+      "doing": "Project plan approved and work is starting. We still need access to the previous directory files linked in the brief",
       "action": "Share the previous directory files and the last participant's details",
       "next": {
         "asset": "Your previous directory files",
         "date": null
       },
-      "latest": "Participant data, headshots and Cohort 2 alumni updates received 10 Dec. Previous project number shared 11 Dec. We asked again on 17 Dec for the Cohort 1 and 2 directory files",
+      "latest": "Participant data, headshots and Cohort 2 alumni updates received 10 Dec. We asked again on 17 Dec for the Cohort 1 and 2 directory files. Project plan shared and work started 22 Dec",
       "assets": "Cohort 3 directory plus a new Cohort 2 alumni page and Cohort 1 title updates"
     },
     {
       "id": "508068",
       "title": "AI Mentoring for Executives Design",
-      "stage": "revisions",
-      "statusLabel": "In progress with our team",
+      "stage": "feedback",
+      "statusLabel": "Ready for your review",
       "estimateLow": 2350.0,
       "estimateHigh": 2850.0,
-      "logged": 1102.79,
-      "pct": 38.7,
+      "logged": 1253.33,
+      "pct": 44.0,
       "hours": {
         "estimateHigh": 32.88,
-        "logged": 12.95
+        "logged": 14.7
       },
       "deadline": "2026-12-11",
-      "doing": "Option 3 chosen as the logo lockup. We will reply on the stock images and finish the remaining files",
-      "action": null,
+      "doing": "Final exports of the logo lockup, banners and website images shared on 22 Dec. We are also checking the stock images question",
+      "action": "Review the final exports",
       "next": {
-        "asset": "Update on the stock images",
+        "asset": "Your review of the final exports",
         "date": null
       },
-      "latest": "First versions sent 11 Dec. Updated versions shared 14 Dec. Your team chose Option 3 on 18 Dec and asked about the stock images",
+      "latest": "Your team chose Option 3 on 18 Dec and asked about the stock images. Exports shared 22 Dec",
       "assets": "Logo lockup options, Chronus and email banners, and Chronus website images"
     }
   ]

@@ -3,15 +3,15 @@
   "client": "Booking.com",
   "asOf": "2026-12-23",
   "budget": {
-    "used": 7974,
+    "used": 8094,
     "inProgress": 732,
-    "available": 8385,
-    "remaining": 9116,
+    "available": 8264,
+    "remaining": 8996,
     "total": 17090,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 9116
+      "amount": 8996
     }
   },
   "counts": {
@@ -70,13 +70,13 @@
         "logged": 12.0
       },
       "deadline": "2026-12-18",
-      "doing": "Waiting on your thoughts on the latest images; remaining sizes to follow once confirmed",
+      "doing": "Waiting on your thoughts on the latest images",
       "action": "Review the images sent 21 Dec",
       "next": {
         "asset": "Your feedback on the new images",
         "date": null
       },
-      "latest": "New images sent 21 Dec after checking the wall sizes with you",
+      "latest": "New images sent 21 Dec after checking the right-hand wall size with you",
       "assets": "Image options sent 17 Dec. Print-ready files and version 2 of the portrait display sent 18 Dec. New images sent 21 Dec"
     },
     {
@@ -113,14 +113,14 @@
       "pct": 96.7,
       "hours": {
         "estimateHigh": 140.13,
-        "logged": 166.65
+        "logged": 134.78
       },
       "deadline": "2027-01-29",
       "doing": "Developing the campaign concepts; rollout to be scoped once channels and sizes are known",
       "action": null,
       "next": {
-        "asset": "Second draft",
-        "date": "2026-12-23"
+        "asset": "Next draft",
+        "date": null
       },
       "latest": "You approved the plan 4 Dec and work started",
       "assets": "Concept creation underway. Rollout assets to be scoped later"

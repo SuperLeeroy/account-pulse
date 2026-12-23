@@ -7,7 +7,7 @@
     "inProgress": 1673,
     "available": 11896,
     "remaining": 13569,
-    "total": 16422,
+    "total": 16423,
     "currency": "$"
   },
   "counts": {
@@ -22,7 +22,7 @@
       "project": "504440"
     },
     {
-      "label": "Review the final exports",
+      "label": "Review the exports",
       "due": null,
       "project": "508068"
     }
@@ -32,8 +32,8 @@
     {
       "id": "504440",
       "title": "Executive Development Program Directory - Cohort 3",
-      "stage": "prep",
-      "statusLabel": "Waiting on your files",
+      "stage": "revisions",
+      "statusLabel": "Work has started",
       "estimateLow": 1050.0,
       "estimateHigh": 1200.0,
       "logged": 175.0,
@@ -43,13 +43,13 @@
         "logged": 2.5
       },
       "deadline": "2027-01-04",
-      "doing": "Project plan approved and work is starting. We still need access to the previous directory files linked in the brief",
+      "doing": "Work started on 22 Dec. We have asked for the Cohort 1 and 2 directory files so we know what to update",
       "action": "Share the previous directory files and the last participant's details",
       "next": {
-        "asset": "Your previous directory files",
-        "date": null
+        "asset": "Final delivery of the Cohort 3 directory",
+        "date": "2027-01-04"
       },
-      "latest": "Participant data, headshots and Cohort 2 alumni updates received 10 Dec. We asked again on 17 Dec for the Cohort 1 and 2 directory files. Project plan shared and work started 22 Dec",
+      "latest": "Participant data, headshots and Cohort 2 alumni updates received 10 Dec. We asked for the previous directories on 17 Dec. Plan shared 22 Dec",
       "assets": "Cohort 3 directory plus a new Cohort 2 alumni page and Cohort 1 title updates"
     },
     {
@@ -66,10 +66,10 @@
         "logged": 14.7
       },
       "deadline": "2026-12-11",
-      "doing": "Final exports of the logo lockup, banners and website images shared on 22 Dec. We are also checking the stock images question",
-      "action": "Review the final exports",
+      "doing": "Exports shared on 22 Dec for your review. We will also confirm the answer to your stock images question",
+      "action": "Review the exports",
       "next": {
-        "asset": "Your review of the final exports",
+        "asset": "Your review of the exports",
         "date": null
       },
       "latest": "Your team chose Option 3 on 18 Dec and asked about the stock images. Exports shared 22 Dec",

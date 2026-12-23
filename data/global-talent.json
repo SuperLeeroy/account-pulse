@@ -3,15 +3,15 @@
   "client": "Booking.com",
   "asOf": "2026-12-23",
   "budget": {
-    "used": 28889,
-    "inProgress": 25196,
-    "available": 19271,
-    "remaining": 44467,
-    "total": 73355,
+    "used": 28937,
+    "inProgress": 25160,
+    "available": 19259,
+    "remaining": 44419,
+    "total": 73356,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 24717
+      "amount": 24669
     }
   },
   "counts": {
@@ -68,7 +68,7 @@
         "asset": "Final carousel once your feedback is in",
         "date": null
       },
-      "latest": "Updated carousel designs sent 11 Nov. On 1 Dec you let us know you are still waiting on feedback",
+      "latest": "Updated carousel designs sent 11 Nov. On 1 Dec you told us you are still waiting for feedback on your side",
       "assets": "2 photos supplied. Updated carousel designs sent"
     },
     {
@@ -137,7 +137,7 @@
         "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "Final files sent 4 and 7 Dec, with the new QR code, TV screen export and carousel PDFs. You approved on 15 Dec and the project closed 22 Dec",
+      "latest": "Final files sent 4 and 7 Dec, with the new QR code, TV screen export and carousel PDFs. You confirmed on 15 Dec we could close",
       "assets": "All assets approved and final exports sent. Bootcamp photos supplied 24 Nov"
     },
     {
@@ -147,11 +147,11 @@
       "statusLabel": "Videos with you",
       "estimateLow": 9900.0,
       "estimateHigh": 10650.0,
-      "logged": 6338.32,
-      "pct": 59.5,
+      "logged": 6386.53,
+      "pct": 60.0,
       "hours": {
         "estimateHigh": 119.04,
-        "logged": 72.2
+        "logged": 72.7
       },
       "deadline": "2027-01-04",
       "doing": "Ready to apply your feedback on the videos, with updated assets planned for 31 Dec",
@@ -160,7 +160,7 @@
         "asset": "Feedback on hero video version 2 and teaser videos",
         "date": "2026-12-28"
       },
-      "latest": "Hero video version 2 and teaser videos, version 1, sent 22 Dec. Your feedback is due before 28 Dec, with updated assets for final approval on 31 Dec",
+      "latest": "Hero video version 2 and three teaser videos sent 22 Dec. Feedback is due before 28 Dec, with updated assets for final approval on 31 Dec",
       "assets": "Recordings and scripts supplied. Hero video versions 1 and 2, three teaser videos, designs, key visual options, transcript and audio clip sent"
     },
     {
@@ -183,7 +183,7 @@
         "asset": "Video 1 first draft feedback",
         "date": "2026-12-23"
       },
-      "latest": "First drafts of Video 1 and carousel 1 sent 21 Dec. You said on 22 Dec your feedback will follow on 23 Dec. The second draft of Video 1 is planned for 29 Dec",
+      "latest": "First drafts of Video 1 and carousel 1 sent 21 Dec. You said your feedback will follow on 23 Dec. Video 1 second draft is planned for 29 Dec",
       "assets": "UGC clips and graduate details supplied. First drafts of Video 1 and carousel 1 sent 21 Dec"
     },
     {
@@ -229,8 +229,8 @@
         "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "Updated video sent 11 Dec with your colour and music changes. You told us on 14 Dec it is perfect, and on 22 Dec you confirmed we could close the project",
-      "assets": "Videos and host photos supplied. Intro moodboard, jingle options, drafts and updated video sent"
+      "latest": "Updated video sent 11 Dec, which you told us is perfect. You confirmed on 22 Dec we could close, and we shared the working files that day",
+      "assets": "Videos and host photos supplied. Intro moodboard, jingle options, drafts, updated video and working files sent"
     },
     {
       "id": "483416",
@@ -252,7 +252,7 @@
         "asset": "Updated video and TV designs",
         "date": null
       },
-      "latest": "Video version 2 sent 16 Dec and updated TV designs 17 Dec. Your team's feedback arrived 22 Dec and we have shared it with the team",
+      "latest": "Video version 2 sent 16 Dec and updated TV designs 17 Dec. Your feedback arrived 22 Dec and is with our creative team",
       "assets": "Video versions 1 and 2 and TV design options sent, including updated designs"
     },
     {
@@ -321,7 +321,7 @@
         "asset": "Full timing plan",
         "date": null
       },
-      "latest": "Project requested 16 Dec. Raw footage and main video with transcript shared 17 Dec",
+      "latest": "Project set up 16 Dec. Links to your raw footage, main video and transcript added 17 Dec",
       "assets": "Raw footage, main video and transcript supplied. Nothing sent yet"
     },
     {
@@ -344,7 +344,7 @@
         "asset": "Project plan and estimate",
         "date": null
       },
-      "latest": "Project requested 16 Dec",
+      "latest": "Project set up 16 Dec",
       "assets": "Nothing sent yet"
     },
     {
@@ -367,7 +367,7 @@
         "asset": "Project plan and estimate",
         "date": null
       },
-      "latest": "Project requested 16 Dec",
+      "latest": "Project set up 16 Dec",
       "assets": "Nothing sent yet"
     }
   ]

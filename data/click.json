@@ -16,17 +16,23 @@
   },
   "counts": {
     "inProgress": 2,
-    "waitingApproval": 0,
+    "waitingApproval": 1,
     "drafts": 3
   },
-  "actions": [],
+  "actions": [
+    {
+      "label": "Share your feedback on the first draft of the remaining email banners",
+      "due": null,
+      "project": "478118"
+    }
+  ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
   "projects": [
     {
       "id": "478118",
       "title": "Click 2027 Marketing and Comms Assets",
       "stage": "feedback",
-      "statusLabel": "Remaining banners shared",
+      "statusLabel": "Remaining banners with you for review",
       "estimateLow": 11700.0,
       "estimateHigh": 12500.0,
       "logged": 6450.18,
@@ -36,20 +42,20 @@
         "logged": 96.4
       },
       "deadline": "2027-01-11",
-      "doing": "Preparing the second draft of the remaining email banners, building on the first draft shared on 21 Dec",
-      "action": null,
+      "doing": "The first draft of the remaining email banners is with you for review. We will make any changes once we have your comments",
+      "action": "Share your feedback on the first draft of the remaining email banners",
       "next": {
-        "asset": "Remaining email banners, second draft",
-        "date": "2027-01-08"
+        "asset": "Remaining email banners, final delivery",
+        "date": "2027-01-11"
       },
       "latest": "On 21 Dec we shared the first draft of the remaining email banners, ahead of your 6 Jan request, and updated the Figma file on 22 Dec",
-      "assets": "Banners, GIFs, toolkit, landing page images and email banners shared 3 to 22 Dec. Second draft of the remaining email banners due 8 Jan, final by 11 Jan 2027"
+      "assets": "Banners, GIFs, toolkit, landing page images and email banners shared 3 to 22 Dec. Final delivery of the remaining banners by 11 Jan 2027"
     },
     {
       "id": "244891",
       "title": "Click 2026 AMS Weekend Work",
       "stage": "delivered",
-      "statusLabel": "Weekend work completed, hours reconciled",
+      "statusLabel": "Weekend work completed",
       "estimateLow": 7900.0,
       "estimateHigh": 8250.0,
       "logged": 7021.83,
@@ -59,14 +65,14 @@
         "logged": 50.0
       },
       "deadline": "2026-10-30",
-      "doing": "Recording the hours worked over the 16 and 17 May weekend ahead of Click EMEA",
+      "doing": "Weekend support on 16 and 17 May, ahead of Click EMEA, is complete",
       "action": null,
       "next": {
         "asset": "Project closure",
         "date": null
       },
-      "latest": "Project started 20 Oct to record the weekend hours worked before Click EMEA",
-      "assets": "Weekend support, charged by hours worked. Nothing outstanding from you"
+      "latest": "Project started on 20 Oct to cover the May weekend work ahead of Click EMEA",
+      "assets": "Weekend support for Click EMEA. Nothing outstanding from you"
     }
   ]
 }

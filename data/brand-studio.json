@@ -54,8 +54,8 @@
     {
       "id": "524104",
       "title": "Amsterdam Merch Store Print Images",
-      "stage": "delivered",
-      "statusLabel": "Images received",
+      "stage": "feedback",
+      "statusLabel": "With the print agency",
       "estimateLow": 1850.0,
       "estimateHigh": 2000.0,
       "logged": 1220.0,
@@ -65,10 +65,10 @@
         "logged": 12.5
       },
       "deadline": "2026-12-18",
-      "doing": "Images received by the print agency",
+      "doing": "Images are with the print agency; ready to help with any questions",
       "action": null,
       "next": {
-        "asset": "Nothing outstanding",
+        "asset": "Your update from the print agency",
         "date": null
       },
       "latest": "New images sent 21 Dec. You confirmed on 23 Dec that the agency has them",
@@ -108,14 +108,14 @@
       "pct": 97.0,
       "hours": {
         "estimateHigh": 140.13,
-        "logged": 201.4
+        "logged": 135.28
       },
       "deadline": "2027-01-29",
       "doing": "Developing the campaign concepts; rollout to be scoped once channels and sizes are known",
       "action": null,
       "next": {
-        "asset": "Third draft",
-        "date": "2026-12-29"
+        "asset": "Next draft",
+        "date": null
       },
       "latest": "You approved the plan 4 Dec and work started",
       "assets": "Concept creation underway. Rollout assets to be scoped later"
@@ -134,7 +134,7 @@
         "logged": 13.75
       },
       "deadline": "2026-12-31",
-      "doing": "Scoping video 3 from the details you shared; updated budget to follow this week",
+      "doing": "Scoping the screen videos; video 3 to be scoped from the details you shared",
       "action": "Review V1 of the Berlin icons",
       "next": {
         "asset": "Updated plan and budget",

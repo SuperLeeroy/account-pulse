@@ -38,20 +38,20 @@
         "logged": 6.2
       },
       "deadline": "2027-01-04",
-      "doing": "Work started on 22 Dec. First version of the directory is planned for 29 Dec",
+      "doing": "Work started on 22 Dec. The first version of the directory is planned for 29 Dec",
       "action": "Share the previous directory files and the last participant's details",
       "next": {
         "asset": "First version of the Cohort 3 directory",
         "date": "2026-12-29"
       },
-      "latest": "Plan shared 22 Dec. We confirmed on 23 Dec that the first version will be shared on 29 Dec",
+      "latest": "Participant data, headshots and Cohort 2 alumni updates received 10 Dec. Plan shared 22 Dec. First version date shared with you 23 Dec",
       "assets": "Cohort 3 directory plus a new Cohort 2 alumni page and Cohort 1 title updates"
     },
     {
       "id": "508068",
       "title": "AI Mentoring for Executives Design",
       "stage": "delivered",
-      "statusLabel": "Delivered",
+      "statusLabel": "Delivered and approved",
       "estimateLow": 2350.0,
       "estimateHigh": 2850.0,
       "logged": 1288.33,
@@ -61,13 +61,13 @@
         "logged": 15.2
       },
       "deadline": "2026-12-11",
-      "doing": "Final exports shared on 22 Dec and your team confirmed on 23 Dec that everything is in place",
+      "doing": "Exports shared on 22 Dec. Your team reviewed them on 23 Dec and confirmed everything is there",
       "action": null,
       "next": {
-        "asset": "Final delivery",
+        "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "Your team chose Option 3 on 18 Dec. Exports shared 22 Dec and confirmed as received on 23 Dec",
+      "latest": "Your team chose Option 3 on 18 Dec. Exports shared 22 Dec and approved 23 Dec",
       "assets": "Logo lockup options, Chronus and email banners, and Chronus website images"
     }
   ]

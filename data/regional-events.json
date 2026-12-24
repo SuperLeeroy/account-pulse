@@ -23,19 +23,19 @@
     {
       "id": "319827",
       "title": "AI Live Captions",
-      "stage": "revisions",
-      "statusLabel": "In progress, event by event",
+      "stage": "delivered",
+      "statusLabel": "Completed",
       "estimateLow": 12400.0,
       "estimateHigh": 12850.0,
       "logged": 12506.75,
       "pct": 97.3,
-      "latest": "Live captions supported at the Türkiye, Greece, CEE and DACH events. Updated glossary and set-up advice shared 3 Nov",
+      "latest": "You confirmed on 15 Dec that everything is complete",
       "deadline": "2026-12-14",
-      "doing": "Supporting live captions and translation event by event, and refining the glossary as we go",
+      "doing": "Nothing further needed for now",
       "action": null,
       "assets": "Event details sheet and Elevate deck context supplied",
       "next": {
-        "asset": "Next Elevate event",
+        "asset": "Nothing outstanding",
         "date": null
       },
       "hours": {

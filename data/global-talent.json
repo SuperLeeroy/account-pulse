@@ -36,12 +36,12 @@
       "project": "455322"
     },
     {
-      "label": "Confirm 2027 on the carousel cover and the Apply now wording",
+      "label": "Confirm your preferred date for the updates, 2027 on the carousel cover and the Apply now wording",
       "due": null,
       "project": "455348"
     },
     {
-      "label": "Send the 2027 sign-up link for the QR code",
+      "label": "Send the 2027 sign-up link for the QR code and confirm final sign-off on the TV designs",
       "due": null,
       "project": "483416"
     }
@@ -178,12 +178,12 @@
       },
       "deadline": "2027-02-01",
       "doing": "Working through your feedback on Video 1 and carousel 1",
-      "action": "Confirm 2027 on the carousel cover and the Apply now wording",
+      "action": "Confirm your preferred date for the updates, 2027 on the carousel cover and the Apply now wording",
       "next": {
         "asset": "Video 1 second draft",
         "date": "2026-12-29"
       },
-      "latest": "First drafts of Video 1 and carousel 1 sent 21 Dec. Your feedback arrived 23 Dec and is with our creative team. Video 1 second draft is planned for 29 Dec",
+      "latest": "Your feedback on Video 1 and carousel 1 arrived 23 Dec and is with our creative team. Video 1 second draft is planned for 29 Dec",
       "assets": "UGC clips and graduate details supplied. First drafts of Video 1 and carousel 1 sent 21 Dec"
     },
     {
@@ -246,13 +246,13 @@
         "logged": 45.3
       },
       "deadline": "2027-01-11",
-      "doing": "Applying your feedback on the video, with updated TV designs shared",
-      "action": "Send the 2027 sign-up link for the QR code",
+      "doing": "Applying your feedback on the video. Updated TV designs are with you for final sign-off",
+      "action": "Send the 2027 sign-up link for the QR code and confirm final sign-off on the TV designs",
       "next": {
-        "asset": "Updated video and TV designs",
+        "asset": "Updated video",
         "date": null
       },
-      "latest": "Video version 2 sent 16 Dec. Your feedback arrived 22 Dec and is with our creative team. Updated TV designs sent 23 Dec, and you will confirm once your final sign-off is in",
+      "latest": "Your video feedback arrived 22 Dec. Updated TV designs sent 23 Dec look good to you, with final sign-off to follow",
       "assets": "Video versions 1 and 2 and TV design options sent, including updated designs"
     },
     {

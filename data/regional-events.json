@@ -1,17 +1,17 @@
 {
   "account": "Regional Events",
   "client": "Booking.com",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "budget": {
-    "used": 4700,
-    "inProgress": 1935,
-    "available": 7826,
-    "remaining": 9761,
+    "used": 5401,
+    "inProgress": 1892,
+    "available": 7168,
+    "remaining": 9060,
     "total": 14461,
     "currency": "$",
     "expires": {
       "date": "2026-12-31",
-      "amount": 3761
+      "amount": 3060
     }
   },
   "counts": {
@@ -27,8 +27,8 @@
       "statusLabel": "In progress, event by event",
       "estimateLow": 12400.0,
       "estimateHigh": 12850.0,
-      "logged": 12464.25,
-      "pct": 97.0,
+      "logged": 12506.75,
+      "pct": 97.3,
       "latest": "Live captions supported at the Türkiye, Greece, CEE and DACH events. Updated glossary and set-up advice shared 3 Nov",
       "deadline": "2026-12-14",
       "doing": "Supporting live captions and translation event by event, and refining the glossary as we go",
@@ -40,7 +40,7 @@
       },
       "hours": {
         "estimateHigh": 70.11,
-        "logged": 66.25
+        "logged": 66.75
       }
     },
     {

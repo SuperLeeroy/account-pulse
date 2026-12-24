@@ -1,18 +1,18 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "budget": {
-    "used": 2854,
-    "inProgress": 1673,
-    "available": 11896,
-    "remaining": 13569,
-    "total": 16423,
+    "used": 3660,
+    "inProgress": 1474,
+    "available": 11288,
+    "remaining": 12762,
+    "total": 16422,
     "currency": "$"
   },
   "counts": {
     "inProgress": 2,
-    "waitingApproval": 2,
+    "waitingApproval": 1,
     "drafts": 12
   },
   "actions": [
@@ -20,11 +20,6 @@
       "label": "Share the previous directory files and the last participant's details",
       "due": null,
       "project": "504440"
-    },
-    {
-      "label": "Review the exports",
-      "due": null,
-      "project": "508068"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -36,43 +31,43 @@
       "statusLabel": "Work has started",
       "estimateLow": 1050.0,
       "estimateHigh": 1200.0,
-      "logged": 175.0,
-      "pct": 14.6,
+      "logged": 404.0,
+      "pct": 33.7,
       "hours": {
         "estimateHigh": 18.91,
-        "logged": 2.5
+        "logged": 6.2
       },
       "deadline": "2027-01-04",
-      "doing": "Work started on 22 Dec. We have asked for the Cohort 1 and 2 directory files so we know what to update",
+      "doing": "Work started on 22 Dec. First version of the directory is planned for 29 Dec",
       "action": "Share the previous directory files and the last participant's details",
       "next": {
-        "asset": "Final delivery of the Cohort 3 directory",
-        "date": "2027-01-04"
+        "asset": "First version of the Cohort 3 directory",
+        "date": "2026-12-29"
       },
-      "latest": "Participant data, headshots and Cohort 2 alumni updates received 10 Dec. We asked for the previous directories on 17 Dec. Plan shared 22 Dec",
+      "latest": "Plan shared 22 Dec. We confirmed on 23 Dec that the first version will be shared on 29 Dec",
       "assets": "Cohort 3 directory plus a new Cohort 2 alumni page and Cohort 1 title updates"
     },
     {
       "id": "508068",
       "title": "AI Mentoring for Executives Design",
-      "stage": "feedback",
-      "statusLabel": "Ready for your review",
+      "stage": "delivered",
+      "statusLabel": "Delivered",
       "estimateLow": 2350.0,
       "estimateHigh": 2850.0,
-      "logged": 1253.33,
-      "pct": 44.0,
+      "logged": 1288.33,
+      "pct": 45.2,
       "hours": {
         "estimateHigh": 32.88,
-        "logged": 14.7
+        "logged": 15.2
       },
       "deadline": "2026-12-11",
-      "doing": "Exports shared on 22 Dec for your review. We will also confirm the answer to your stock images question",
-      "action": "Review the exports",
+      "doing": "Final exports shared on 22 Dec and your team confirmed on 23 Dec that everything is in place",
+      "action": null,
       "next": {
-        "asset": "Your review of the exports",
+        "asset": "Final delivery",
         "date": null
       },
-      "latest": "Your team chose Option 3 on 18 Dec and asked about the stock images. Exports shared 22 Dec",
+      "latest": "Your team chose Option 3 on 18 Dec. Exports shared 22 Dec and confirmed as received on 23 Dec",
       "assets": "Logo lockup options, Chronus and email banners, and Chronus website images"
     }
   ]

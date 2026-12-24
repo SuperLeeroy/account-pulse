@@ -1,17 +1,17 @@
 {
   "account": "Click",
   "client": "Booking.com",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "budget": {
-    "used": 5668,
-    "inProgress": 4171,
+    "used": 5773,
+    "inProgress": 4066,
     "available": 614,
-    "remaining": 4785,
+    "remaining": 4680,
     "total": 10453,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 4785
+      "amount": 4680
     }
   },
   "counts": {
@@ -45,11 +45,11 @@
       "doing": "The first draft of the remaining email banners is with you for review. We will make any changes once we have your comments",
       "action": "Share your feedback on the first draft of the remaining email banners",
       "next": {
-        "asset": "Remaining email banners, final delivery",
-        "date": "2027-01-11"
+        "asset": "Remaining email banners, second draft",
+        "date": "2027-01-08"
       },
       "latest": "On 21 Dec we shared the first draft of the remaining email banners, ahead of your 6 Jan request, and updated the Figma file on 22 Dec",
-      "assets": "Banners, GIFs, toolkit, landing page images and email banners shared 3 to 22 Dec. Final delivery of the remaining banners by 11 Jan 2027"
+      "assets": "Banners, GIFs, toolkit, landing page images and email banners shared 3 to 22 Dec. Second draft of the remaining banners by 8 Jan 2027, final delivery by 11 Jan 2027"
     },
     {
       "id": "244891",
@@ -58,11 +58,11 @@
       "statusLabel": "Weekend work completed",
       "estimateLow": 7900.0,
       "estimateHigh": 8250.0,
-      "logged": 7021.83,
-      "pct": 85.1,
+      "logged": 7126.83,
+      "pct": 86.4,
       "hours": {
         "estimateHigh": 58.75,
-        "logged": 50.0
+        "logged": 51.5
       },
       "deadline": "2026-10-30",
       "doing": "Weekend support on 16 and 17 May, ahead of Click EMEA, is complete",

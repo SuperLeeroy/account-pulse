@@ -1,30 +1,25 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "budget": {
-    "used": 8094,
-    "inProgress": 732,
-    "available": 8264,
-    "remaining": 8996,
+    "used": 8796,
+    "inProgress": 662,
+    "available": 7632,
+    "remaining": 8294,
     "total": 17090,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 8996
+      "amount": 8294
     }
   },
   "counts": {
     "inProgress": 3,
-    "waitingApproval": 2,
+    "waitingApproval": 1,
     "drafts": 3
   },
   "actions": [
-    {
-      "label": "Review the images sent 21 Dec",
-      "due": null,
-      "project": "524104"
-    },
     {
       "label": "Review V1 of the Berlin icons",
       "due": null,
@@ -59,24 +54,24 @@
     {
       "id": "524104",
       "title": "Amsterdam Merch Store Print Images",
-      "stage": "feedback",
-      "statusLabel": "Feedback needed",
+      "stage": "delivered",
+      "statusLabel": "Images received",
       "estimateLow": 1850.0,
       "estimateHigh": 2000.0,
-      "logged": 1185.0,
-      "pct": 59.3,
+      "logged": 1220.0,
+      "pct": 61.0,
       "hours": {
         "estimateHigh": 21.68,
-        "logged": 12.0
+        "logged": 12.5
       },
       "deadline": "2026-12-18",
-      "doing": "Waiting on your thoughts on the latest images",
-      "action": "Review the images sent 21 Dec",
+      "doing": "Images received by the print agency",
+      "action": null,
       "next": {
-        "asset": "Your feedback on the new images",
+        "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "New images sent 21 Dec after checking the right-hand wall size with you",
+      "latest": "New images sent 21 Dec. You confirmed on 23 Dec that the agency has them",
       "assets": "Image options sent 17 Dec. Print-ready files and version 2 of the portrait display sent 18 Dec. New images sent 21 Dec"
     },
     {
@@ -109,18 +104,18 @@
       "statusLabel": "In progress",
       "estimateLow": 11000.0,
       "estimateHigh": 12600.0,
-      "logged": 12183.3,
-      "pct": 96.7,
+      "logged": 12218.3,
+      "pct": 97.0,
       "hours": {
         "estimateHigh": 140.13,
-        "logged": 134.78
+        "logged": 201.4
       },
       "deadline": "2027-01-29",
       "doing": "Developing the campaign concepts; rollout to be scoped once channels and sizes are known",
       "action": null,
       "next": {
-        "asset": "Next draft",
-        "date": null
+        "asset": "Third draft",
+        "date": "2026-12-29"
       },
       "latest": "You approved the plan 4 Dec and work started",
       "assets": "Concept creation underway. Rollout assets to be scoped later"
@@ -132,20 +127,20 @@
       "statusLabel": "Feedback needed",
       "estimateLow": 1100.0,
       "estimateHigh": 1350.0,
-      "logged": 1214.0,
-      "pct": 89.9,
+      "logged": 1249.0,
+      "pct": 92.5,
       "hours": {
         "estimateHigh": 14.65,
-        "logged": 13.25
+        "logged": 13.75
       },
       "deadline": "2026-12-31",
-      "doing": "Scoping the screen videos; video 3 to be scoped from the details you shared",
+      "doing": "Scoping video 3 from the details you shared; updated budget to follow this week",
       "action": "Review V1 of the Berlin icons",
       "next": {
         "asset": "Updated plan and budget",
         "date": null
       },
-      "latest": "V1 of the Berlin icons sent 16 Dec. Access to the video 3 details confirmed 21 Dec; updated budget to follow",
+      "latest": "V1 of the Berlin icons sent 16 Dec. Access to the video 3 details confirmed 21 Dec; updated budget to follow this week",
       "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. V1 Berlin icons sent 16 Dec. Video 3 details received 18 Dec"
     },
     {

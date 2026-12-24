@@ -1,22 +1,22 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "budget": {
-    "used": 5110,
-    "inProgress": 472,
-    "available": 2368,
-    "remaining": 2840,
-    "total": 7950,
+    "used": 5836,
+    "inProgress": 906,
+    "available": 1208,
+    "remaining": 2113,
+    "total": 7949,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 2840
+      "amount": 2113
     }
   },
   "counts": {
-    "inProgress": 3,
-    "waitingApproval": 3,
+    "inProgress": 4,
+    "waitingApproval": 2,
     "drafts": 11
   },
   "actions": [
@@ -29,11 +29,6 @@
       "label": "Review the files shared 10 Dec and tell us if you need anything else",
       "due": null,
       "project": "385082"
-    },
-    {
-      "label": "Tell us when you would like your first version",
-      "due": null,
-      "project": "533230"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -43,22 +38,22 @@
       "title": "Fitur Event Assets - Motion",
       "stage": "prep",
       "statusLabel": "Getting started",
-      "estimateLow": 0.0,
-      "estimateHigh": 0.0,
-      "logged": 0.0,
-      "pct": null,
+      "estimateLow": 2200.0,
+      "estimateHigh": 2350.0,
+      "logged": 105.0,
+      "pct": 4.5,
       "hours": {
-        "estimateHigh": 0.0,
-        "logged": 0.0
+        "estimateHigh": 25.57,
+        "logged": 1.5
       },
       "deadline": "2027-01-29",
-      "doing": "Your 90-second FITUR booth video now has its own project. We will share stock images for your approval before animating",
-      "action": "Tell us when you would like your first version",
+      "doing": "Your 90-second FITUR booth video is set up. We will share stock images for your approval on 8 Jan, before animating",
+      "action": null,
       "next": {
-        "asset": "Your preferred date for the first version",
-        "date": null
+        "asset": "Stock images for your review",
+        "date": "2027-01-08"
       },
-      "latest": "New project set up 22 Dec. We asked when you would like your first version",
+      "latest": "You confirmed your dates 23 Dec. Stock images due 8 Jan, final video aimed for 12 Jan",
       "assets": "90-second looping motion video for the booth entrance screen"
     },
     {
@@ -72,16 +67,16 @@
       "pct": 0.0,
       "hours": {
         "estimateHigh": 176.09,
-        "logged": 0.0
+        "logged": 0.5
       },
       "deadline": "2027-01-29",
-      "doing": "Our strategy team has your revised brief and the 8 Feb timeline for Phase 1 is agreed. The budget is with your colleagues for the final go",
+      "doing": "Our strategy team has your revised brief and the 8 Feb timeline for Phase 1 is agreed. Your colleagues will review the budget and give the final go",
       "action": "Share your documents and give the final go on the budget",
       "next": {
         "asset": "Phase 1 delivery",
         "date": "2027-02-08"
       },
-      "latest": "Timeline and budget shared 18 Dec. Your colleague was added to the project 21 Dec",
+      "latest": "Timeline and budget shared 18 Dec. Your colleague was added 21 Dec and we will catch up in early January",
       "assets": "Strategy work across two focus areas, details to follow"
     },
     {
@@ -91,11 +86,11 @@
       "statusLabel": "Graphics delivered",
       "estimateLow": 2300.0,
       "estimateHigh": 2450.0,
-      "logged": 2075.0,
-      "pct": 84.7,
+      "logged": 2118.75,
+      "pct": 86.5,
       "hours": {
         "estimateHigh": 21.68,
-        "logged": 18.55
+        "logged": 19.05
       },
       "deadline": "2026-12-31",
       "doing": "Updated graphics sent 18 Dec and passed to your agency. Your 90-second video now sits in its own project",
@@ -137,11 +132,11 @@
       "statusLabel": "Files sent, waiting for your sign-off",
       "estimateLow": 17800.0,
       "estimateHigh": 19400.0,
-      "logged": 18925.01,
-      "pct": 97.6,
+      "logged": 18960.01,
+      "pct": 97.7,
       "hours": {
         "estimateHigh": 215.9,
-        "logged": 210.1
+        "logged": 210.6
       },
       "deadline": "2027-01-28",
       "doing": "Full video sent 30 Nov and further files shared 10 Dec. Let us know if you need anything else",

@@ -5,7 +5,7 @@
   "budget": {
     "used": 30346,
     "inProgress": 24659,
-    "available": 18350,
+    "available": 18351,
     "remaining": 43010,
     "total": 73356,
     "currency": "$",
@@ -36,17 +36,17 @@
       "project": "455322"
     },
     {
-      "label": "Choose the carousel cover with or without 2027 and confirm the Apply now wording",
+      "label": "Confirm your carousel 1 cover choice, the Apply now wording and your preferred date for the Video 1 update",
       "due": null,
       "project": "455348"
     },
     {
-      "label": "Check the clip where Laura speaks, send the 2027 sign-up link and confirm final sign-off on the TV designs",
+      "label": "Check for a Talent Lab introduction clip to end the video, send the 2027 sign-up link and confirm final sign-off on the TV designs",
       "due": null,
       "project": "483416"
     },
     {
-      "label": "Let us know if you have a legal inclusions and exclusions document for this episode",
+      "label": "Let us know if there is a legal inclusions and exclusions document for this episode",
       "due": null,
       "project": "524115"
     }
@@ -182,13 +182,13 @@
         "logged": 51.5
       },
       "deadline": "2027-02-01",
-      "doing": "Working through your feedback on Video 1. Updated carousel 1 sent 24 Dec",
-      "action": "Choose the carousel cover with or without 2027 and confirm the Apply now wording",
+      "doing": "Working through your feedback on Video 1. Updated carousel 1 is with you",
+      "action": "Confirm your carousel 1 cover choice, the Apply now wording and your preferred date for the Video 1 update",
       "next": {
         "asset": "Video 1 second draft",
         "date": "2026-12-29"
       },
-      "latest": "Your feedback on Video 1 and carousel 1 arrived 23 Dec. Updated carousel 1 sent 24 Dec, with and without 2027 on the cover. Video 1 second draft is planned for 29 Dec",
+      "latest": "Updated carousel 1 sent 24 Dec, with and without 2027 on the cover. Video 1 second draft is planned for 29 Dec",
       "assets": "UGC clips and graduate details supplied. First drafts of Video 1 and carousel 1 sent 21 Dec. Updated carousel 1 sent 24 Dec"
     },
     {
@@ -252,12 +252,12 @@
       },
       "deadline": "2027-01-11",
       "doing": "Applying your feedback on the video. Updated TV designs are with you for final sign-off",
-      "action": "Check the clip where Laura speaks, send the 2027 sign-up link and confirm final sign-off on the TV designs",
+      "action": "Check for a Talent Lab introduction clip to end the video, send the 2027 sign-up link and confirm final sign-off on the TV designs",
       "next": {
         "asset": "Updated video",
         "date": null
       },
-      "latest": "Your video feedback arrived 22 Dec. Updated TV designs sent 23 Dec look good to you, with final sign-off to follow. We have asked you to check the clip where Laura speaks",
+      "latest": "Updated TV designs sent 23 Dec look good to you, with final sign-off to follow. On 24 Dec we asked about the clip to end the video",
       "assets": "Video versions 1 and 2 and TV design options sent, including updated designs"
     },
     {
@@ -298,12 +298,12 @@
       },
       "deadline": "2027-01-29",
       "doing": "Full timing plan to follow in the New Year, with all assets planned for the end of January",
-      "action": "Let us know if you have a legal inclusions and exclusions document for this episode",
+      "action": "Let us know if there is a legal inclusions and exclusions document for this episode",
       "next": {
         "asset": "Full timing plan",
         "date": null
       },
-      "latest": "Project set up 16 Dec. Links to your raw footage, main video and transcript added 17 Dec. We asked on 24 Dec whether you have a legal inclusions and exclusions document",
+      "latest": "Links to your raw footage, main video and transcript added 17 Dec. On 24 Dec we asked about legal inclusions and exclusions",
       "assets": "Raw footage, main video and transcript supplied. Nothing sent yet"
     },
     {

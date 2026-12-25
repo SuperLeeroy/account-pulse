@@ -16,10 +16,15 @@
   },
   "counts": {
     "inProgress": 3,
-    "waitingApproval": 1,
+    "waitingApproval": 2,
     "drafts": 3
   },
   "actions": [
+    {
+      "label": "Share your team's feedback on the updated concept deck",
+      "due": "28 Dec",
+      "project": "442519"
+    },
     {
       "label": "Review V1 of the Berlin icons",
       "due": null,
@@ -77,8 +82,8 @@
     {
       "id": "442519",
       "title": "Super Sale Campaign",
-      "stage": "revisions",
-      "statusLabel": "In progress",
+      "stage": "feedback",
+      "statusLabel": "Feedback needed",
       "estimateLow": 11000.0,
       "estimateHigh": 12600.0,
       "logged": 12218.3,
@@ -88,14 +93,14 @@
         "logged": 135.28
       },
       "deadline": "2027-01-29",
-      "doing": "Developing the campaign concepts; rollout to be scoped once channels and sizes are known",
-      "action": null,
+      "doing": "Ready to refine the concepts once your feedback is in; rollout to be scoped once channels and sizes are known",
+      "action": "Share your team's feedback on the updated concept deck",
       "next": {
-        "asset": "Next draft",
-        "date": null
+        "asset": "Your feedback on the updated concepts",
+        "date": "2026-12-28"
       },
-      "latest": "You approved the plan 4 Dec and work started",
-      "assets": "Concept creation underway. Rollout assets to be scoped later"
+      "latest": "Updated concepts presented and deck shared 23 Dec. Next review call set for 5 Jan",
+      "assets": "First concepts shared 15 Dec. Your feedback received 18 Dec. Updated concept deck shared 23 Dec"
     },
     {
       "id": "504439",
@@ -117,7 +122,7 @@
         "asset": "Updated plan and budget",
         "date": null
       },
-      "latest": "V1 of the Berlin icons sent 16 Dec. Access to the video 3 details confirmed 21 Dec; updated budget to follow this week",
+      "latest": "V1 of the Berlin icons sent 16 Dec. Access to the video 3 details confirmed 21 Dec; updated budget to follow",
       "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. V1 Berlin icons sent 16 Dec. Video 3 details received 18 Dec"
     },
     {

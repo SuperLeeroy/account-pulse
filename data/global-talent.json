@@ -1,22 +1,22 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "budget": {
-    "used": 30271,
-    "inProgress": 24690,
-    "available": 18395,
-    "remaining": 43085,
+    "used": 30346,
+    "inProgress": 24659,
+    "available": 18350,
+    "remaining": 43010,
     "total": 73356,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 23335
+      "amount": 23260
     }
   },
   "counts": {
     "inProgress": 6,
-    "waitingApproval": 5,
+    "waitingApproval": 6,
     "drafts": 2
   },
   "actions": [
@@ -36,14 +36,19 @@
       "project": "455322"
     },
     {
-      "label": "Confirm your preferred date for the updates, 2027 on the carousel cover and the Apply now wording",
+      "label": "Choose the carousel cover with or without 2027 and confirm the Apply now wording",
       "due": null,
       "project": "455348"
     },
     {
-      "label": "Send the 2027 sign-up link for the QR code and confirm final sign-off on the TV designs",
+      "label": "Check the clip where Laura speaks, send the 2027 sign-up link and confirm final sign-off on the TV designs",
       "due": null,
       "project": "483416"
+    },
+    {
+      "label": "Let us know if you have a legal inclusions and exclusions document for this episode",
+      "due": null,
+      "project": "524115"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -170,21 +175,21 @@
       "statusLabel": "Making your edits",
       "estimateLow": 12150.0,
       "estimateHigh": 13750.0,
-      "logged": 4000.0,
-      "pct": 29.1,
+      "logged": 4075.0,
+      "pct": 29.6,
       "hours": {
         "estimateHigh": 148.44,
-        "logged": 50.75
+        "logged": 51.5
       },
       "deadline": "2027-02-01",
-      "doing": "Working through your feedback on Video 1 and carousel 1",
-      "action": "Confirm your preferred date for the updates, 2027 on the carousel cover and the Apply now wording",
+      "doing": "Working through your feedback on Video 1. Updated carousel 1 sent 24 Dec",
+      "action": "Choose the carousel cover with or without 2027 and confirm the Apply now wording",
       "next": {
         "asset": "Video 1 second draft",
         "date": "2026-12-29"
       },
-      "latest": "Your feedback on Video 1 and carousel 1 arrived 23 Dec and is with our creative team. Video 1 second draft is planned for 29 Dec",
-      "assets": "UGC clips and graduate details supplied. First drafts of Video 1 and carousel 1 sent 21 Dec"
+      "latest": "Your feedback on Video 1 and carousel 1 arrived 23 Dec. Updated carousel 1 sent 24 Dec, with and without 2027 on the cover. Video 1 second draft is planned for 29 Dec",
+      "assets": "UGC clips and graduate details supplied. First drafts of Video 1 and carousel 1 sent 21 Dec. Updated carousel 1 sent 24 Dec"
     },
     {
       "id": "479875",
@@ -247,12 +252,12 @@
       },
       "deadline": "2027-01-11",
       "doing": "Applying your feedback on the video. Updated TV designs are with you for final sign-off",
-      "action": "Send the 2027 sign-up link for the QR code and confirm final sign-off on the TV designs",
+      "action": "Check the clip where Laura speaks, send the 2027 sign-up link and confirm final sign-off on the TV designs",
       "next": {
         "asset": "Updated video",
         "date": null
       },
-      "latest": "Your video feedback arrived 22 Dec. Updated TV designs sent 23 Dec look good to you, with final sign-off to follow",
+      "latest": "Your video feedback arrived 22 Dec. Updated TV designs sent 23 Dec look good to you, with final sign-off to follow. We have asked you to check the clip where Laura speaks",
       "assets": "Video versions 1 and 2 and TV design options sent, including updated designs"
     },
     {
@@ -293,12 +298,12 @@
       },
       "deadline": "2027-01-29",
       "doing": "Full timing plan to follow in the New Year, with all assets planned for the end of January",
-      "action": null,
+      "action": "Let us know if you have a legal inclusions and exclusions document for this episode",
       "next": {
         "asset": "Full timing plan",
         "date": null
       },
-      "latest": "Project set up 16 Dec. Links to your raw footage, main video and transcript added 17 Dec",
+      "latest": "Project set up 16 Dec. Links to your raw footage, main video and transcript added 17 Dec. We asked on 24 Dec whether you have a legal inclusions and exclusions document",
       "assets": "Raw footage, main video and transcript supplied. Nothing sent yet"
     },
     {

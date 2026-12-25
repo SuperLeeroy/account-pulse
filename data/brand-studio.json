@@ -1,7 +1,7 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "budget": {
     "used": 8796,
     "inProgress": 662,
@@ -28,29 +28,6 @@
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
   "projects": [
-    {
-      "id": "451847",
-      "title": "Travel Proud Toolkit",
-      "stage": "delivered",
-      "statusLabel": "Delivered and closed",
-      "estimateLow": 2000.0,
-      "estimateHigh": 2450.0,
-      "logged": 2164.26,
-      "pct": 88.3,
-      "hours": {
-        "estimateHigh": 27.34,
-        "logged": 24.55
-      },
-      "deadline": "2026-11-13",
-      "doing": "Project complete and closed",
-      "action": null,
-      "next": {
-        "asset": "Nothing outstanding",
-        "date": null
-      },
-      "latest": "Approved, working files sent and project closed 10 Dec",
-      "assets": "V1 sent 6 Nov. Updated version sent 10 Nov. Final designs and exports sent 11 Nov. Working files sent 10 Dec"
-    },
     {
       "id": "524104",
       "title": "Amsterdam Merch Store Print Images",

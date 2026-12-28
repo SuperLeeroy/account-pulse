@@ -1,17 +1,17 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-28",
   "budget": {
-    "used": 30346,
-    "inProgress": 24659,
-    "available": 18351,
-    "remaining": 43010,
-    "total": 73356,
+    "used": 30428,
+    "inProgress": 24612,
+    "available": 18315,
+    "remaining": 42927,
+    "total": 73355,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 23260
+      "amount": 23177
     }
   },
   "counts": {
@@ -106,11 +106,11 @@
       "statusLabel": "Waiting on your feedback",
       "estimateLow": 13250.0,
       "estimateHigh": 14100.0,
-      "logged": 12965.21,
-      "pct": 92.0,
+      "logged": 13011.71,
+      "pct": 92.3,
       "hours": {
         "estimateHigh": 162.08,
-        "logged": 150.15
+        "logged": 150.65
       },
       "deadline": "2026-12-31",
       "doing": "The brand guide follows once colours and animations are approved",
@@ -175,11 +175,11 @@
       "statusLabel": "Making your edits",
       "estimateLow": 12150.0,
       "estimateHigh": 13750.0,
-      "logged": 4075.0,
-      "pct": 29.6,
+      "logged": 4110.0,
+      "pct": 29.9,
       "hours": {
         "estimateHigh": 148.44,
-        "logged": 51.5
+        "logged": 52.0
       },
       "deadline": "2027-02-01",
       "doing": "Working through your feedback on Video 1. Updated carousel 1 is with you",
@@ -244,11 +244,11 @@
       "statusLabel": "Making your edits",
       "estimateLow": 6000.0,
       "estimateHigh": 6600.0,
-      "logged": 3613.9,
-      "pct": 54.8,
+      "logged": 3661.61,
+      "pct": 55.5,
       "hours": {
         "estimateHigh": 74.45,
-        "logged": 45.3
+        "logged": 45.8
       },
       "deadline": "2027-01-11",
       "doing": "Applying your feedback on the video. Updated TV designs are with you for final sign-off",

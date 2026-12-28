@@ -1,17 +1,17 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-28",
   "budget": {
-    "used": 8796,
-    "inProgress": 662,
+    "used": 8854,
+    "inProgress": 604,
     "available": 7632,
-    "remaining": 8294,
+    "remaining": 8236,
     "total": 17090,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 8294
+      "amount": 8236
     }
   },
   "counts": {
@@ -109,21 +109,21 @@
       "statusLabel": "Feedback needed",
       "estimateLow": 1100.0,
       "estimateHigh": 1350.0,
-      "logged": 1249.0,
-      "pct": 92.5,
+      "logged": 1307.1,
+      "pct": 96.8,
       "hours": {
         "estimateHigh": 14.65,
-        "logged": 13.75
+        "logged": 14.58
       },
       "deadline": "2026-12-31",
-      "doing": "Scoping the screen videos; video 3 to be scoped from the details you shared",
+      "doing": "Icons V1 is with you for review; budget for the videos and icons shared",
       "action": "Review V1 of the Berlin icons",
       "next": {
-        "asset": "Updated plan and budget",
+        "asset": "Your review of V1 and the updated budget",
         "date": null
       },
-      "latest": "V1 of the Berlin icons sent 16 Dec. Access to the video 3 details confirmed 21 Dec; updated budget to follow",
-      "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. V1 Berlin icons sent 16 Dec. Video 3 details received 18 Dec"
+      "latest": "V1 of the Berlin icons sent 16 Dec. Access to the video 3 details confirmed 21 Dec. Updated budget shared 28 Dec",
+      "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. V1 Berlin icons sent 16 Dec. Updated budget shared 28 Dec"
     },
     {
       "id": "478083",

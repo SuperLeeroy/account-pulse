@@ -1,7 +1,7 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-28",
   "budget": {
     "used": 5836,
     "inProgress": 906,
@@ -96,29 +96,6 @@
       },
       "latest": "Updated artwork sent 18 Dec. You passed the files to your agency 21 Dec",
       "assets": "Front wall pattern, back wall graphic and print-ready files"
-    },
-    {
-      "id": "469318",
-      "title": "Photography Overview for Events",
-      "stage": "delivered",
-      "statusLabel": "Delivered and closed",
-      "estimateLow": 700.0,
-      "estimateHigh": 700.0,
-      "logged": 662.4,
-      "pct": 94.6,
-      "hours": {
-        "estimateHigh": 10.92,
-        "logged": 7.6
-      },
-      "deadline": "2026-12-04",
-      "doing": "Project closed 11 Dec",
-      "action": null,
-      "next": {
-        "asset": "Nothing outstanding",
-        "date": null
-      },
-      "latest": "You confirmed it was ready to close 25 Nov. Project closed 11 Dec",
-      "assets": "Photography overview deck updated with the new images. Nothing outstanding"
     },
     {
       "id": "385082",

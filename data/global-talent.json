@@ -16,7 +16,7 @@
   },
   "counts": {
     "inProgress": 6,
-    "waitingApproval": 6,
+    "waitingApproval": 5,
     "drafts": 2
   },
   "actions": [
@@ -26,12 +26,7 @@
       "project": "328037"
     },
     {
-      "label": "Review the updated icons and confirm colours and animations",
-      "due": null,
-      "project": "420498"
-    },
-    {
-      "label": "Share your feedback on hero video version 2 and the three teaser videos before 28 Dec",
+      "label": "Share your feedback on hero video version 2 and the three teaser videos",
       "due": "28 Dec",
       "project": "455322"
     },
@@ -102,8 +97,8 @@
     {
       "id": "420498",
       "title": "Culture Values",
-      "stage": "feedback",
-      "statusLabel": "Waiting on your feedback",
+      "stage": "revisions",
+      "statusLabel": "In production",
       "estimateLow": 13250.0,
       "estimateHigh": 14100.0,
       "logged": 13011.71,
@@ -113,14 +108,14 @@
         "logged": 150.65
       },
       "deadline": "2026-12-31",
-      "doing": "The brand guide follows once colours and animations are approved",
-      "action": "Review the updated icons and confirm colours and animations",
+      "doing": "Preparing the full set of icons with value names in your chosen design, option 2",
+      "action": null,
       "next": {
-        "asset": "Brand guide document, after colours and animations are approved",
+        "asset": "Full set of icons with value names",
         "date": null
       },
-      "latest": "All exported icons shared 11 Dec, also saved in a shared folder. Updated icons sent 13 Nov",
-      "assets": "Moodboards, icons, stickers, values deck and exported icons sent"
+      "latest": "Brand guide and updated values deck shared 9 Dec. Icon options with value names sent 22 Dec, and you chose option 2 on 23 Dec",
+      "assets": "Moodboards, stickers, values deck, culture guidebook, brand guide, exported icons and first icons with value names sent"
     },
     {
       "id": "453571",
@@ -159,13 +154,13 @@
         "logged": 73.2
       },
       "deadline": "2027-01-04",
-      "doing": "Ready to apply your feedback on the videos, with updated assets planned for 31 Dec",
-      "action": "Share your feedback on hero video version 2 and the three teaser videos before 28 Dec",
+      "doing": "Ready to apply your feedback on the videos as soon as it arrives",
+      "action": "Share your feedback on hero video version 2 and the three teaser videos",
       "next": {
         "asset": "Feedback on hero video version 2 and teaser videos",
         "date": "2026-12-28"
       },
-      "latest": "Hero video version 2 and three teaser videos sent 22 Dec. Feedback is due before 28 Dec, with updated assets for final approval on 31 Dec",
+      "latest": "Hero video version 2 and three teaser videos sent 22 Dec. We asked for feedback before 28 Dec so updated assets could follow on 31 Dec",
       "assets": "Recordings and scripts supplied. Hero video versions 1 and 2, three teaser videos, designs, key visual options, transcript and audio clip sent"
     },
     {

@@ -1,12 +1,12 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "budget": {
-    "used": 3660,
-    "inProgress": 1474,
-    "available": 11288,
-    "remaining": 12762,
+    "used": 3995,
+    "inProgress": 1222,
+    "available": 11205,
+    "remaining": 12427,
     "total": 16422,
     "currency": "$"
   },
@@ -17,7 +17,7 @@
   },
   "actions": [
     {
-      "label": "Share the last participant's details",
+      "label": "Share feedback on the first version of the directory",
       "due": null,
       "project": "504440"
     }
@@ -27,24 +27,24 @@
     {
       "id": "504440",
       "title": "Executive Development Program Directory - Cohort 3",
-      "stage": "revisions",
-      "statusLabel": "Work has started",
+      "stage": "feedback",
+      "statusLabel": "First version shared",
       "estimateLow": 1050.0,
       "estimateHigh": 1200.0,
-      "logged": 404.0,
-      "pct": 33.7,
+      "logged": 693.0,
+      "pct": 57.8,
       "hours": {
         "estimateHigh": 18.91,
-        "logged": 6.2
+        "logged": 10.9
       },
       "deadline": "2027-01-04",
-      "doing": "Work started on 22 Dec. The first version of the directory is planned for 29 Dec",
-      "action": "Share the last participant's details",
+      "doing": "First version of the directory shared on 28 Dec. Waiting for your feedback",
+      "action": "Share feedback on the first version of the directory",
       "next": {
-        "asset": "First version of the Cohort 3 directory",
-        "date": "2026-12-29"
+        "asset": "Feedback on the first version",
+        "date": null
       },
-      "latest": "Participant data, headshots and Cohort 2 alumni updates received 10 Dec. Plan shared 22 Dec. First version date shared with you 23 Dec",
+      "latest": "Plan shared 22 Dec. First version shared 28 Dec, ahead of the 29 Dec date we gave you",
       "assets": "Cohort 3 directory plus a new Cohort 2 alumni page and Cohort 1 title updates"
     },
     {
@@ -54,11 +54,11 @@
       "statusLabel": "Delivered and approved",
       "estimateLow": 2350.0,
       "estimateHigh": 2850.0,
-      "logged": 1288.33,
-      "pct": 45.2,
+      "logged": 1334.54,
+      "pct": 46.8,
       "hours": {
         "estimateHigh": 32.88,
-        "logged": 15.2
+        "logged": 15.7
       },
       "deadline": "2026-12-11",
       "doing": "Exports shared on 22 Dec. Your team reviewed them on 23 Dec and confirmed everything is there",

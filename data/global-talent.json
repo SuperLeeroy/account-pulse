@@ -1,17 +1,17 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "budget": {
-    "used": 30428,
-    "inProgress": 24612,
-    "available": 18315,
-    "remaining": 42927,
+    "used": 31642,
+    "inProgress": 24012,
+    "available": 17701,
+    "remaining": 41713,
     "total": 73355,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 23177
+      "amount": 21963
     }
   },
   "counts": {
@@ -27,11 +27,11 @@
     },
     {
       "label": "Share your feedback on hero video version 2 and the three teaser videos",
-      "due": "28 Dec",
+      "due": null,
       "project": "455322"
     },
     {
-      "label": "Confirm your carousel 1 cover choice, the Apply now wording and your preferred date for the Video 1 update",
+      "label": "Confirm your carousel 1 cover choice (with or without 2027) and whether the Apply now wording works for a January post",
       "due": null,
       "project": "455348"
     },
@@ -101,11 +101,11 @@
       "statusLabel": "In production",
       "estimateLow": 13250.0,
       "estimateHigh": 14100.0,
-      "logged": 13011.71,
-      "pct": 92.3,
+      "logged": 13232.7,
+      "pct": 93.8,
       "hours": {
         "estimateHigh": 162.08,
-        "logged": 150.65
+        "logged": 153.15
       },
       "deadline": "2026-12-31",
       "doing": "Preparing the full set of icons with value names in your chosen design, option 2",
@@ -147,20 +147,20 @@
       "statusLabel": "Videos with you",
       "estimateLow": 9900.0,
       "estimateHigh": 10650.0,
-      "logged": 6421.53,
-      "pct": 60.3,
+      "logged": 6493.86,
+      "pct": 61.0,
       "hours": {
         "estimateHigh": 119.04,
-        "logged": 73.2
+        "logged": 73.95
       },
       "deadline": "2027-01-04",
       "doing": "Ready to apply your feedback on the videos as soon as it arrives",
       "action": "Share your feedback on hero video version 2 and the three teaser videos",
       "next": {
-        "asset": "Feedback on hero video version 2 and teaser videos",
-        "date": "2026-12-28"
+        "asset": "Updated hero video and teaser videos",
+        "date": "2026-12-31"
       },
-      "latest": "Hero video version 2 and three teaser videos sent 22 Dec. We asked for feedback before 28 Dec so updated assets could follow on 31 Dec",
+      "latest": "Hero video version 2 and three teaser videos sent 22 Dec. On 28 Dec we shared a link so you could download the hero video. Updated assets are planned for 31 Dec once your feedback is in",
       "assets": "Recordings and scripts supplied. Hero video versions 1 and 2, three teaser videos, designs, key visual options, transcript and audio clip sent"
     },
     {
@@ -170,20 +170,20 @@
       "statusLabel": "Making your edits",
       "estimateLow": 12150.0,
       "estimateHigh": 13750.0,
-      "logged": 4110.0,
-      "pct": 29.9,
+      "logged": 4810.0,
+      "pct": 35.0,
       "hours": {
         "estimateHigh": 148.44,
-        "logged": 52.0
+        "logged": 59.0
       },
       "deadline": "2027-02-01",
-      "doing": "Working through your feedback on Video 1. Updated carousel 1 is with you",
-      "action": "Confirm your carousel 1 cover choice, the Apply now wording and your preferred date for the Video 1 update",
+      "doing": "Preparing the Video 1 second draft and applying your carousel copy edit. Copy for the hiring carousel is underway",
+      "action": "Confirm your carousel 1 cover choice (with or without 2027) and whether the Apply now wording works for a January post",
       "next": {
         "asset": "Video 1 second draft",
         "date": "2026-12-29"
       },
-      "latest": "Updated carousel 1 sent 24 Dec, with and without 2027 on the cover. Video 1 second draft is planned for 29 Dec",
+      "latest": "Updated carousel 1 sent 24 Dec, with and without 2027 on the cover. On 28 Dec you shared a copy edit and programme details. Video 1 second draft is planned for 29 Dec",
       "assets": "UGC clips and graduate details supplied. First drafts of Video 1 and carousel 1 sent 21 Dec. Updated carousel 1 sent 24 Dec"
     },
     {
@@ -239,11 +239,11 @@
       "statusLabel": "Making your edits",
       "estimateLow": 6000.0,
       "estimateHigh": 6600.0,
-      "logged": 3661.61,
-      "pct": 55.5,
+      "logged": 4043.1,
+      "pct": 61.3,
       "hours": {
         "estimateHigh": 74.45,
-        "logged": 45.8
+        "logged": 49.8
       },
       "deadline": "2027-01-11",
       "doing": "Applying your feedback on the video. Updated TV designs are with you for final sign-off",

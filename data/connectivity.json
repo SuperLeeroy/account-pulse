@@ -1,11 +1,11 @@
 {
   "account": "Connectivity",
   "client": "Booking.com",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "budget": {
     "used": 447,
     "inProgress": 4749,
-    "available": -1797,
+    "available": -1796,
     "remaining": 2952,
     "total": 3399,
     "currency": "$",

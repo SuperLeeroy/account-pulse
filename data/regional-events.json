@@ -1,7 +1,7 @@
 {
   "account": "Regional Events",
   "client": "Booking.com",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "budget": {
     "used": 5401,
     "inProgress": 1892,
@@ -64,52 +64,6 @@
       "hours": {
         "estimateHigh": 197.2,
         "logged": 176.35
-      }
-    },
-    {
-      "id": "481684",
-      "title": "LPS Leadership Deck",
-      "stage": "delivered",
-      "statusLabel": "Completed and closed",
-      "estimateLow": 3050.0,
-      "estimateHigh": 3700.0,
-      "logged": 3057.5,
-      "pct": 82.6,
-      "latest": "Leadership deck completed. Project closed 14 Dec",
-      "deadline": "2026-11-27",
-      "doing": "Nothing further needed, the project is closed",
-      "action": null,
-      "assets": "Leadership deck in the Booking.com template. Nothing outstanding",
-      "next": {
-        "asset": "Nothing outstanding",
-        "date": null
-      },
-      "hours": {
-        "estimateHigh": 47.4,
-        "logged": 40.0
-      }
-    },
-    {
-      "id": "492136",
-      "title": "Self Service Asset Resize",
-      "stage": "delivered",
-      "statusLabel": "Final files shared, now closed",
-      "estimateLow": 900.0,
-      "estimateHigh": 950.0,
-      "logged": 877.5,
-      "pct": 92.4,
-      "latest": "Final France files shared 14 Dec and the project closed",
-      "deadline": "2026-12-18",
-      "doing": "Nothing further needed, the project is closed",
-      "action": null,
-      "assets": "V1 shared 27 Nov and final France files shared 14 Dec. Nothing outstanding",
-      "next": {
-        "asset": "Nothing outstanding",
-        "date": null
-      },
-      "hours": {
-        "estimateHigh": 12.28,
-        "logged": 11.2
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "budget": {
     "used": 8854,
     "inProgress": 604,
@@ -22,11 +22,11 @@
   "actions": [
     {
       "label": "Share your team's feedback on the updated concept deck",
-      "due": "28 Dec",
+      "due": null,
       "project": "442519"
     },
     {
-      "label": "Review V1 of the Berlin icons and the budget for the videos",
+      "label": "Review V1 of the Berlin icons and the budgets for the videos",
       "due": null,
       "project": "504439"
     }
@@ -97,9 +97,9 @@
       "action": "Share your team's feedback on the updated concept deck",
       "next": {
         "asset": "Your feedback on the updated concepts",
-        "date": "2026-12-28"
+        "date": null
       },
-      "latest": "Updated concepts presented and deck shared 23 Dec. Next review call set for 5 Jan",
+      "latest": "Updated concepts presented and deck shared 23 Dec",
       "assets": "First concepts shared 15 Dec. Your feedback received 18 Dec. Updated concept deck shared 23 Dec"
     },
     {
@@ -116,14 +116,14 @@
         "logged": 14.58
       },
       "deadline": "2026-12-31",
-      "doing": "V1 of the Berlin icons and the budget for the 3 videos are with you",
-      "action": "Review V1 of the Berlin icons and the budget for the videos",
+      "doing": "V1 of the Berlin icons and the budgets for the videos are with you",
+      "action": "Review V1 of the Berlin icons and the budgets for the videos",
       "next": {
         "asset": "Your review of the icons and budget",
         "date": null
       },
-      "latest": "Budget for the 3 videos and the icons shared 28 Dec. V1 of the Berlin icons sent 16 Dec",
-      "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. V1 Berlin icons sent 16 Dec. Video 3 details received 18 Dec. Budget shared 28 Dec"
+      "latest": "Budgets for the videos and the icons shared 28 Dec. V1 of the Berlin icons sent 16 Dec",
+      "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. V1 Berlin icons sent 16 Dec. Video 3 details received 18 Dec. Budgets shared 28 Dec"
     },
     {
       "id": "478083",

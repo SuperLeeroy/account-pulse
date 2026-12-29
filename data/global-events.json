@@ -3,15 +3,15 @@
   "client": "Booking.com",
   "asOf": "2026-12-29",
   "budget": {
-    "used": 5850,
-    "inProgress": 902,
-    "available": 1197,
-    "remaining": 2099,
+    "used": 5950,
+    "inProgress": 879,
+    "available": 1120,
+    "remaining": 1999,
     "total": 7949,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 2099
+      "amount": 1999
     }
   },
   "counts": {
@@ -35,11 +35,11 @@
       "statusLabel": "Work has started",
       "estimateLow": 2200.0,
       "estimateHigh": 2350.0,
-      "logged": 119.0,
-      "pct": 5.1,
+      "logged": 219.0,
+      "pct": 9.3,
       "hours": {
         "estimateHigh": 25.57,
-        "logged": 1.7
+        "logged": 2.7
       },
       "deadline": "2027-01-29",
       "doing": "Your 90-second FITUR booth video is under way. We will share stock images for your review before animating",
@@ -65,13 +65,13 @@
         "logged": 0.0
       },
       "deadline": "2027-01-29",
-      "doing": "Our strategy team has your revised brief and the 8 Feb timeline for Phase 1 is agreed. Karlijn has been added, and the budget is with your colleagues for the final go",
+      "doing": "Our strategy team has your revised brief and the 8 Feb timeline for Phase 1 is agreed. The budget is with your colleagues for the final go",
       "action": "Share your documents and give the final go on the budget",
       "next": {
         "asset": "Phase 1 delivery",
         "date": "2027-02-08"
       },
-      "latest": "Timeline and budget shared 18 Dec. Early January catch-up agreed 21 Dec and Karlijn added to the project",
+      "latest": "Timeline and budget shared 18 Dec. Early January catch-up agreed 21 Dec",
       "assets": "Strategy work across two focus areas, details to follow"
     },
     {

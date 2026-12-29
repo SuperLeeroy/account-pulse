@@ -22,7 +22,7 @@
   "actions": [
     {
       "label": "Share your team's feedback on the updated concept deck",
-      "due": null,
+      "due": "29 Dec",
       "project": "442519"
     },
     {
@@ -97,9 +97,9 @@
       "action": "Share your team's feedback on the updated concept deck",
       "next": {
         "asset": "Your feedback on the updated concepts",
-        "date": null
+        "date": "2026-12-29"
       },
-      "latest": "Updated concepts presented and deck shared 23 Dec",
+      "latest": "Updated concepts presented and deck shared 23 Dec. Next review call to be confirmed once your feedback is in",
       "assets": "First concepts shared 15 Dec. Your feedback received 18 Dec. Updated concept deck shared 23 Dec"
     },
     {
@@ -116,13 +116,13 @@
         "logged": 14.58
       },
       "deadline": "2026-12-31",
-      "doing": "V1 of the Berlin icons and the budgets for the videos are with you",
+      "doing": "V1 of the Berlin icons and the budgets for the 3 videos are with you",
       "action": "Review V1 of the Berlin icons and the budgets for the videos",
       "next": {
-        "asset": "Your review of the icons and budget",
+        "asset": "Your review of the icons and budgets",
         "date": null
       },
-      "latest": "Budgets for the videos and the icons shared 28 Dec. V1 of the Berlin icons sent 16 Dec",
+      "latest": "Two budgets shared 28 Dec: videos 1 and 2 with the icons, and video 3 on its own",
       "assets": "Approved to start 10 Dec. Screen specs received 14 Dec. V1 Berlin icons sent 16 Dec. Video 3 details received 18 Dec. Budgets shared 28 Dec"
     },
     {

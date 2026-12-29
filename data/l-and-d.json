@@ -17,7 +17,7 @@
   },
   "actions": [
     {
-      "label": "Share feedback on the first version of the directory",
+      "label": "Share feedback on the first version, two headshots and one participant's details",
       "due": null,
       "project": "504440"
     }
@@ -38,13 +38,13 @@
         "logged": 10.9
       },
       "deadline": "2027-01-04",
-      "doing": "First version of the directory shared on 28 Dec. Waiting for your feedback",
-      "action": "Share feedback on the first version of the directory",
+      "doing": "First version of the directory shared on 28 Dec. Waiting for your feedback and the last missing details",
+      "action": "Share feedback on the first version, two headshots and one participant's details",
       "next": {
-        "asset": "Feedback on the first version",
+        "asset": "Your feedback on the first version",
         "date": null
       },
-      "latest": "Plan shared 22 Dec. First version shared 28 Dec, ahead of the 29 Dec date we gave you",
+      "latest": "First version shared 28 Dec. It marks the missing details and includes one shortened profile text for your approval",
       "assets": "Cohort 3 directory plus a new Cohort 2 alumni page and Cohort 1 title updates"
     },
     {

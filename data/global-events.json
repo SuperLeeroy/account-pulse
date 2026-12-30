@@ -16,7 +16,7 @@
   },
   "counts": {
     "inProgress": 4,
-    "waitingApproval": 1,
+    "waitingApproval": 2,
     "drafts": 11
   },
   "actions": [
@@ -24,6 +24,11 @@
       "label": "Share your documents and give the final go on the budget",
       "due": null,
       "project": "525346"
+    },
+    {
+      "label": "Confirm the graphics are approved or tell us what else you need",
+      "due": null,
+      "project": "504438"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -77,8 +82,8 @@
     {
       "id": "504438",
       "title": "Fitur Event Assets - Resizing",
-      "stage": "delivered",
-      "statusLabel": "Graphics delivered",
+      "stage": "feedback",
+      "statusLabel": "Awaiting your confirmation",
       "estimateLow": 2300.0,
       "estimateHigh": 2450.0,
       "logged": 2118.75,
@@ -88,13 +93,13 @@
         "logged": 19.05
       },
       "deadline": "2026-12-31",
-      "doing": "Updated graphics sent 18 Dec and passed to your agency. Your 90-second video now sits in its own project",
-      "action": null,
+      "doing": "Updated graphics sent 18 Dec and passed to your agency. Please confirm you are happy for us to wrap up",
+      "action": "Confirm the graphics are approved or tell us what else you need",
       "next": {
-        "asset": "Nothing outstanding",
+        "asset": "Your confirmation",
         "date": null
       },
-      "latest": "Updated artwork sent 18 Dec. You passed the files to your agency 21 Dec",
+      "latest": "We asked on 30 Dec if everything is approved. You passed the files to your agency 21 Dec",
       "assets": "Front wall pattern, back wall graphic and print-ready files"
     },
     {

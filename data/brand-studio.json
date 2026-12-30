@@ -16,24 +16,19 @@
   },
   "counts": {
     "inProgress": 3,
-    "waitingApproval": 3,
+    "waitingApproval": 2,
     "drafts": 3
   },
   "actions": [
     {
-      "label": "Share your team's feedback on the updated concept deck",
+      "label": "Confirm the images are approved, or tell us what else you need",
       "due": null,
-      "project": "442519"
+      "project": "524104"
     },
     {
       "label": "Review V1 of the Berlin icons and the budgets for the videos",
       "due": null,
       "project": "504439"
-    },
-    {
-      "label": "Confirm whether the project is approved or if you need anything else",
-      "due": null,
-      "project": "524104"
     }
   ],
   "projectUrlTemplate": "https://app.superside.com/project/{id}/chat",
@@ -52,20 +47,20 @@
         "logged": 0.0
       },
       "deadline": "2027-01-29",
-      "doing": "Preparing the project plan",
+      "doing": "Getting ready for the briefing call",
       "action": null,
       "next": {
-        "asset": "Project plan",
+        "asset": "Briefing call",
         "date": null
       },
-      "latest": "Project created 29 Dec",
-      "assets": "Awaiting kick-off"
+      "latest": "Project set up 29 Dec. Briefing call slots are held for 6, 7 and 8 Jan, final time to be confirmed",
+      "assets": "Your overview document received 18 Dec. Full brief to follow"
     },
     {
       "id": "524104",
       "title": "Amsterdam Merch Store Print Images",
       "stage": "feedback",
-      "statusLabel": "With the print agency",
+      "statusLabel": "Approval needed",
       "estimateLow": 1850.0,
       "estimateHigh": 2000.0,
       "logged": 1220.0,
@@ -75,13 +70,13 @@
         "logged": 12.5
       },
       "deadline": "2026-12-18",
-      "doing": "Images are with the print agency; we have asked whether the project is approved",
-      "action": "Confirm whether the project is approved or if you need anything else",
+      "doing": "Images are with the print agency; ready to help if anything else is needed",
+      "action": "Confirm the images are approved, or tell us what else you need",
       "next": {
-        "asset": "Your confirmation that the project is approved",
+        "asset": "Your approval of the images",
         "date": null
       },
-      "latest": "New images sent 21 Dec. You confirmed on 23 Dec that the agency has them. We checked in on 30 Dec",
+      "latest": "New images sent 21 Dec. You confirmed on 23 Dec that the agency has them. We asked on 30 Dec if all is approved",
       "assets": "Image options sent 17 Dec. Print-ready files and version 2 of the portrait display sent 18 Dec. New images sent 21 Dec"
     },
     {
@@ -110,8 +105,8 @@
     {
       "id": "442519",
       "title": "Super Sale Campaign",
-      "stage": "feedback",
-      "statusLabel": "Feedback needed",
+      "stage": "revisions",
+      "statusLabel": "Making changes",
       "estimateLow": 11000.0,
       "estimateHigh": 12600.0,
       "logged": 12267.3,
@@ -121,14 +116,14 @@
         "logged": 135.98
       },
       "deadline": "2027-01-29",
-      "doing": "Ready to refine the concepts once your feedback is in; rollout to be scoped once channels and sizes are known",
-      "action": "Share your team's feedback on the updated concept deck",
+      "doing": "Updating the concepts with your feedback; rollout to be scoped once channels and sizes are known",
+      "action": null,
       "next": {
-        "asset": "Third concept draft",
-        "date": "2027-01-05"
+        "asset": "Third round of concepts",
+        "date": null
       },
-      "latest": "Updated concepts presented and deck shared 23 Dec. Next review call to be confirmed once your feedback is in",
-      "assets": "First concepts shared 15 Dec. Your feedback received 18 Dec. Updated concept deck shared 23 Dec"
+      "latest": "Your feedback received 29 Dec, with lock-up option 1 confirmed. Review call is in the diary for 5 Jan, timing to be confirmed",
+      "assets": "First concepts shared 15 Dec. Updated concept deck shared 23 Dec. Your feedback on it received 29 Dec"
     },
     {
       "id": "504439",

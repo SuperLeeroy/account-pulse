@@ -5,7 +5,7 @@
   "budget": {
     "used": 32768,
     "inProgress": 23533,
-    "available": 17055,
+    "available": 17054,
     "remaining": 40587,
     "total": 73355,
     "currency": "$",
@@ -26,17 +26,17 @@
       "project": "328037"
     },
     {
-      "label": "Share your feedback on hero video version 2 and the three teaser videos",
+      "label": "Share any other feedback on hero video version 2 and the teaser videos",
       "due": null,
       "project": "455322"
     },
     {
-      "label": "Confirm your carousel 1 cover choice, with or without 2027, and whether the Apply now wording works for a January post",
-      "due": null,
+      "label": "Feedback due on the hiring carousel by 4 Jan. Please also confirm your carousel 1 cover and the Apply now wording for January",
+      "due": "4 Jan",
       "project": "455348"
     },
     {
-      "label": "Share a clip of Laura speaking and the correct QR code, and confirm final sign-off on the TV designs",
+      "label": "Share feedback on the updated video, the Talent Lab introduction clip and the correct QR code, and sign off the TV designs",
       "due": null,
       "project": "483416"
     },
@@ -75,7 +75,7 @@
       "id": "417129",
       "title": "Shanghai 2028 Grad Scheme",
       "stage": "revisions",
-      "statusLabel": "In production",
+      "statusLabel": "Shoots complete",
       "estimateLow": 34650.0,
       "estimateHigh": 35700.0,
       "logged": 14029.92,
@@ -85,7 +85,7 @@
         "logged": 206.25
       },
       "deadline": "2027-06-30",
-      "doing": "Working on the next stage after the Shanghai shoot days",
+      "doing": "Next steps after the Shanghai shoot days are to be confirmed",
       "action": null,
       "next": {
         "asset": "Next steps after the Shanghai shoots",
@@ -143,8 +143,8 @@
     {
       "id": "455322",
       "title": "Podcast Series EC Episode",
-      "stage": "feedback",
-      "statusLabel": "Videos with you",
+      "stage": "revisions",
+      "statusLabel": "Making your edits",
       "estimateLow": 9900.0,
       "estimateHigh": 10650.0,
       "logged": 6542.05,
@@ -154,13 +154,13 @@
         "logged": 74.45
       },
       "deadline": "2027-01-04",
-      "doing": "Working on an alternative to the Massive Change teaser and ready to apply any other feedback as soon as it arrives",
-      "action": "Share your feedback on hero video version 2 and the three teaser videos",
+      "doing": "Your request for an alternative teaser is with the team. Ready to apply any other feedback as soon as it arrives",
+      "action": "Share any other feedback on hero video version 2 and the teaser videos",
       "next": {
         "asset": "Alternative teaser video",
         "date": null
       },
-      "latest": "Hero video version 2 and three teaser videos sent 22 Dec. On 28 Dec we shared a separate link to download the hero video. On 29 Dec you asked for an alternative to the Massive Change teaser",
+      "latest": "Hero video version 2 and three teaser videos sent 22 Dec. On 29 Dec you asked for an alternative to the Massive Change teaser",
       "assets": "Recordings and scripts supplied. Hero video versions 1 and 2, three teaser videos, designs, key visual options, transcript and audio clip sent"
     },
     {
@@ -177,14 +177,14 @@
         "logged": 69.75
       },
       "deadline": "2027-02-01",
-      "doing": "Working on the Video 1 second draft, which needs a little more time, and your carousel 1 copy edit. Version 1 of the hiring carousel is with you",
-      "action": "Confirm your carousel 1 cover choice, with or without 2027, and whether the Apply now wording works for a January post",
+      "doing": "Working on the Video 1 second draft, which needs a little more time, and your carousel 1 copy edit",
+      "action": "Feedback due on the hiring carousel by 4 Jan. Please also confirm your carousel 1 cover and the Apply now wording for January",
       "next": {
-        "asset": "Video 1 second draft",
-        "date": null
+        "asset": "Your feedback on the hiring carousel",
+        "date": "2027-01-04"
       },
-      "latest": "Version 1 of the hiring carousel sent 29 Dec. On 28 Dec you shared a copy edit for slide 5 and the programme details for the hiring carousel",
-      "assets": "UGC clips, graduate and programme details supplied. First drafts of Video 1 and carousel 1 sent 21 Dec. Updated carousel 1 sent 24 Dec. Hiring carousel version 1 sent 29 Dec"
+      "latest": "First version of the hiring carousel sent 29 Dec. We will confirm a new date for the Video 1 second draft",
+      "assets": "UGC clips and programme details supplied. Video 1 first draft, updated carousel 1 and hiring carousel first version sent"
     },
     {
       "id": "479875",
@@ -235,8 +235,8 @@
     {
       "id": "483416",
       "title": "Talent Creator Lab 2027 Recruitment",
-      "stage": "revisions",
-      "statusLabel": "Making your edits",
+      "stage": "feedback",
+      "statusLabel": "Updated video with you",
       "estimateLow": 6000.0,
       "estimateHigh": 6600.0,
       "logged": 4060.6,
@@ -246,14 +246,14 @@
         "logged": 50.05
       },
       "deadline": "2027-01-11",
-      "doing": "Applying your feedback on the video. An updated video edit was sent 29 Dec and we are waiting on a clip and the QR code to finish it",
-      "action": "Share a clip of Laura speaking and the correct QR code, and confirm final sign-off on the TV designs",
+      "doing": "Updated video and TV designs are with you. Ready to finish the video once the clip and QR code arrive",
+      "action": "Share feedback on the updated video, the Talent Lab introduction clip and the correct QR code, and sign off the TV designs",
       "next": {
-        "asset": "Final video once the clip and QR code arrive",
+        "asset": "Final video once your feedback, the clip and the QR code are in",
         "date": null
       },
-      "latest": "Updated TV designs sent 23 Dec look good to you, with final sign-off to follow from Laura. Updated video edit sent 29 Dec",
-      "assets": "Video versions 1 and 2 and TV design options sent, including updated designs. Updated video edit sent 29 Dec"
+      "latest": "Updated video sent 29 Dec. Updated TV designs sent 23 Dec look good to you, with final sign-off to follow",
+      "assets": "Video versions 1 and 2, updated video and TV design options sent, including updated designs"
     },
     {
       "id": "504453",

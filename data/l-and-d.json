@@ -51,7 +51,7 @@
       "id": "508068",
       "title": "AI Mentoring for Executives Design",
       "stage": "delivered",
-      "statusLabel": "Delivered and approved",
+      "statusLabel": "Delivered and closed",
       "estimateLow": 1500.0,
       "estimateHigh": 1950.0,
       "logged": 1592.5,
@@ -61,18 +61,18 @@
         "logged": 18.25
       },
       "deadline": "2026-12-11",
-      "doing": "Exports shared on 22 Dec. Your team reviewed them on 23 Dec and confirmed everything is there",
+      "doing": "Exports shared on 22 Dec and approved by your team on 23 Dec. The project is now closed",
       "action": null,
       "next": {
         "asset": "Nothing outstanding",
         "date": null
       },
-      "latest": "Your team chose Option 3 on 18 Dec. Exports shared 22 Dec and approved 23 Dec",
+      "latest": "Your team confirmed on 23 Dec that everything is there. Project closed 30 Dec",
       "assets": "Logo lockup options, Chronus and email banners, and Chronus website images"
     },
     {
       "id": "523924",
-      "title": "Alumni Community Visual Assets",
+      "title": "Leadership & Executive Development Alumni Community Visual Assets",
       "stage": "prep",
       "statusLabel": "Brief received",
       "estimateLow": 0,
@@ -80,18 +80,18 @@
       "logged": 0,
       "pct": null,
       "hours": {
-        "estimateHigh": 0,
-        "logged": 0
+        "estimateHigh": 0.0,
+        "logged": 0.0
       },
       "deadline": "2027-01-22",
-      "doing": "Brief submitted on 29 Dec. Your project manager is reviewing it and will be in touch",
+      "doing": "We received your brief on 29 Dec. We will review it and get back to you",
       "action": null,
       "next": {
-        "asset": "Project plan and first dates to follow",
+        "asset": "Project plan",
         "date": null
       },
       "latest": "Brief submitted 29 Dec",
-      "assets": "Visual assets for the alumni community"
+      "assets": "Community logo or mark and an email header, with up to 3 creative routes to compare"
     }
   ]
 }

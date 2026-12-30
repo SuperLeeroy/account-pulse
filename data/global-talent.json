@@ -1,17 +1,17 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "budget": {
-    "used": 31642,
-    "inProgress": 24012,
-    "available": 17701,
-    "remaining": 41713,
+    "used": 32768,
+    "inProgress": 23533,
+    "available": 17055,
+    "remaining": 40587,
     "total": 73355,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 21963
+      "amount": 20837
     }
   },
   "counts": {
@@ -36,7 +36,7 @@
       "project": "455348"
     },
     {
-      "label": "Check for a Talent Lab introduction clip to end the video, send the 2027 sign-up link and confirm final sign-off on the TV designs",
+      "label": "Share a clip of Laura speaking and the correct QR code, and confirm final sign-off on the TV designs",
       "due": null,
       "project": "483416"
     },
@@ -147,20 +147,20 @@
       "statusLabel": "Videos with you",
       "estimateLow": 9900.0,
       "estimateHigh": 10650.0,
-      "logged": 6493.86,
-      "pct": 61.0,
+      "logged": 6542.05,
+      "pct": 61.4,
       "hours": {
         "estimateHigh": 119.04,
-        "logged": 73.95
+        "logged": 74.45
       },
       "deadline": "2027-01-04",
-      "doing": "Ready to apply your feedback on the videos as soon as it arrives",
+      "doing": "Working on an alternative to the Massive Change teaser and ready to apply any other feedback as soon as it arrives",
       "action": "Share your feedback on hero video version 2 and the three teaser videos",
       "next": {
-        "asset": "Updated videos once your feedback is in",
+        "asset": "Alternative teaser video",
         "date": null
       },
-      "latest": "Hero video version 2 and three teaser videos sent 22 Dec. On 28 Dec we shared a separate link to download the hero video",
+      "latest": "Hero video version 2 and three teaser videos sent 22 Dec. On 28 Dec we shared a separate link to download the hero video. On 29 Dec you asked for an alternative to the Massive Change teaser",
       "assets": "Recordings and scripts supplied. Hero video versions 1 and 2, three teaser videos, designs, key visual options, transcript and audio clip sent"
     },
     {
@@ -170,21 +170,21 @@
       "statusLabel": "Making your edits",
       "estimateLow": 12150.0,
       "estimateHigh": 13750.0,
-      "logged": 4810.0,
-      "pct": 35.0,
+      "logged": 5870.0,
+      "pct": 42.7,
       "hours": {
         "estimateHigh": 148.44,
-        "logged": 59.0
+        "logged": 69.75
       },
       "deadline": "2027-02-01",
-      "doing": "Working on the Video 1 second draft, your carousel 1 copy edit and the hiring carousel, with its first draft planned for 30 Dec",
+      "doing": "Working on the Video 1 second draft, which needs a little more time, and your carousel 1 copy edit. Version 1 of the hiring carousel is with you",
       "action": "Confirm your carousel 1 cover choice, with or without 2027, and whether the Apply now wording works for a January post",
       "next": {
         "asset": "Video 1 second draft",
-        "date": "2026-12-29"
+        "date": null
       },
-      "latest": "Updated carousel 1 sent 24 Dec. On 28 Dec you shared a copy edit for slide 5 and the programme details for the hiring carousel",
-      "assets": "UGC clips, graduate and programme details supplied. First drafts of Video 1 and carousel 1 sent 21 Dec. Updated carousel 1 sent 24 Dec"
+      "latest": "Version 1 of the hiring carousel sent 29 Dec. On 28 Dec you shared a copy edit for slide 5 and the programme details for the hiring carousel",
+      "assets": "UGC clips, graduate and programme details supplied. First drafts of Video 1 and carousel 1 sent 21 Dec. Updated carousel 1 sent 24 Dec. Hiring carousel version 1 sent 29 Dec"
     },
     {
       "id": "479875",
@@ -239,21 +239,21 @@
       "statusLabel": "Making your edits",
       "estimateLow": 6000.0,
       "estimateHigh": 6600.0,
-      "logged": 4043.1,
-      "pct": 61.3,
+      "logged": 4060.6,
+      "pct": 61.5,
       "hours": {
         "estimateHigh": 74.45,
-        "logged": 49.8
+        "logged": 50.05
       },
       "deadline": "2027-01-11",
-      "doing": "Applying your feedback on the video. Updated TV designs are with you for final sign-off",
-      "action": "Check for a Talent Lab introduction clip to end the video, send the 2027 sign-up link and confirm final sign-off on the TV designs",
+      "doing": "Applying your feedback on the video. An updated video edit was sent 29 Dec and we are waiting on a clip and the QR code to finish it",
+      "action": "Share a clip of Laura speaking and the correct QR code, and confirm final sign-off on the TV designs",
       "next": {
-        "asset": "Updated video",
+        "asset": "Final video once the clip and QR code arrive",
         "date": null
       },
-      "latest": "Updated TV designs sent 23 Dec look good to you, with final sign-off to follow. On 24 Dec we asked about the clip to end the video",
-      "assets": "Video versions 1 and 2 and TV design options sent, including updated designs"
+      "latest": "Updated TV designs sent 23 Dec look good to you, with final sign-off to follow from Laura. Updated video edit sent 29 Dec",
+      "assets": "Video versions 1 and 2 and TV design options sent, including updated designs. Updated video edit sent 29 Dec"
     },
     {
       "id": "504453",

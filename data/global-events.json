@@ -1,17 +1,17 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "budget": {
-    "used": 5950,
-    "inProgress": 879,
-    "available": 1120,
-    "remaining": 1999,
+    "used": 6300,
+    "inProgress": 796,
+    "available": 853,
+    "remaining": 1649,
     "total": 7949,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 1999
+      "amount": 1649
     }
   },
   "counts": {
@@ -35,11 +35,11 @@
       "statusLabel": "Work has started",
       "estimateLow": 2200.0,
       "estimateHigh": 2350.0,
-      "logged": 219.0,
-      "pct": 9.3,
+      "logged": 569.0,
+      "pct": 24.2,
       "hours": {
         "estimateHigh": 25.57,
-        "logged": 2.7
+        "logged": 6.2
       },
       "deadline": "2027-01-29",
       "doing": "Your 90-second FITUR booth video is under way. We will share stock images for your review before animating",

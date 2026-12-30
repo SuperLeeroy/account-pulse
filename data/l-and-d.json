@@ -1,19 +1,19 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "budget": {
-    "used": 3995,
-    "inProgress": 1222,
-    "available": 11205,
-    "remaining": 12427,
+    "used": 4313,
+    "inProgress": 185,
+    "available": 11924,
+    "remaining": 12109,
     "total": 16422,
     "currency": "$"
   },
   "counts": {
-    "inProgress": 2,
+    "inProgress": 1,
     "waitingApproval": 1,
-    "drafts": 12
+    "drafts": 11
   },
   "actions": [
     {
@@ -31,11 +31,11 @@
       "statusLabel": "First version shared",
       "estimateLow": 1050.0,
       "estimateHigh": 1200.0,
-      "logged": 693.0,
-      "pct": 57.8,
+      "logged": 753.0,
+      "pct": 62.8,
       "hours": {
         "estimateHigh": 18.91,
-        "logged": 10.9
+        "logged": 11.9
       },
       "deadline": "2027-01-04",
       "doing": "First version of the directory shared on 28 Dec. Waiting for your feedback and the last missing details",
@@ -52,13 +52,13 @@
       "title": "AI Mentoring for Executives Design",
       "stage": "delivered",
       "statusLabel": "Delivered and approved",
-      "estimateLow": 2350.0,
-      "estimateHigh": 2850.0,
-      "logged": 1334.54,
-      "pct": 46.8,
+      "estimateLow": 1500.0,
+      "estimateHigh": 1950.0,
+      "logged": 1592.5,
+      "pct": 81.7,
       "hours": {
-        "estimateHigh": 32.88,
-        "logged": 15.7
+        "estimateHigh": 19.5,
+        "logged": 18.25
       },
       "deadline": "2026-12-11",
       "doing": "Exports shared on 22 Dec. Your team reviewed them on 23 Dec and confirmed everything is there",
@@ -69,6 +69,29 @@
       },
       "latest": "Your team chose Option 3 on 18 Dec. Exports shared 22 Dec and approved 23 Dec",
       "assets": "Logo lockup options, Chronus and email banners, and Chronus website images"
+    },
+    {
+      "id": "523924",
+      "title": "Alumni Community Visual Assets",
+      "stage": "prep",
+      "statusLabel": "Brief received",
+      "estimateLow": 0,
+      "estimateHigh": 0,
+      "logged": 0,
+      "pct": null,
+      "hours": {
+        "estimateHigh": 0,
+        "logged": 0
+      },
+      "deadline": "2027-01-22",
+      "doing": "Brief submitted on 29 Dec. Your project manager is reviewing it and will be in touch",
+      "action": null,
+      "next": {
+        "asset": "Project plan and first dates to follow",
+        "date": null
+      },
+      "latest": "Brief submitted 29 Dec",
+      "assets": "Visual assets for the alumni community"
     }
   ]
 }

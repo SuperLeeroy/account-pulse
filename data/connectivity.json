@@ -1,17 +1,17 @@
 {
   "account": "Connectivity",
   "client": "Booking.com",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "budget": {
-    "used": 447,
-    "inProgress": 4749,
+    "used": 496,
+    "inProgress": 4700,
     "available": -1797,
-    "remaining": 2952,
+    "remaining": 2903,
     "total": 3399,
     "currency": "$",
     "expires": {
       "date": "2026-12-31",
-      "amount": 2827
+      "amount": 2778
     }
   },
   "counts": {
@@ -35,11 +35,11 @@
       "statusLabel": "Waiting on final English copy",
       "estimateLow": 5100.0,
       "estimateHigh": 5400.0,
-      "logged": 2380.0,
-      "pct": 44.1,
+      "logged": 2411.5,
+      "pct": 44.7,
       "hours": {
         "estimateHigh": 85.83,
-        "logged": 48.0
+        "logged": 48.45
       },
       "deadline": "2026-12-22",
       "doing": "Ready to load your final English copy into the approved template when it arrives",
@@ -48,30 +48,30 @@
         "asset": "Final English CPP Guide as a PDF",
         "date": "2027-01-25"
       },
-      "latest": "Plan confirmed 2 Dec, with your copy due by 18 Jan. We are keeping the project open until the copy is ready",
+      "latest": "Plan confirmed 2 Dec, with your copy due by 18 Jan. You mentioned on 30 Dec it may arrive sooner, around 11 Jan. We are keeping the project open until the copy is ready",
       "assets": "Badges approved 20 Nov, exports sent 23 Nov. Line graphics approved 27 Nov. English guide V1 shared 6 Nov"
     },
     {
       "id": "345827",
       "title": "Journey-Based Theme Enablement Assets",
-      "stage": "revisions",
-      "statusLabel": "Assets rolled out",
+      "stage": "feedback",
+      "statusLabel": "With you for review",
       "estimateLow": 11950.0,
       "estimateHigh": 12900.0,
-      "logged": 9861.81,
-      "pct": 76.4,
+      "logged": 9879.31,
+      "pct": 76.6,
       "hours": {
         "estimateHigh": 143.3,
-        "logged": 110.65
+        "logged": 110.9
       },
       "deadline": "2026-12-18",
-      "doing": "Ready to make any final changes following the 3 Dec update",
+      "doing": "Ready to make any final changes once you have reviewed the 3 Dec update",
       "action": null,
       "next": {
         "asset": "Any final changes",
         "date": null
       },
-      "latest": "You told us on 8 Dec that the assets have been rolled out. Updated prompt document sent 3 Dec, now pointing to the CPP Identity Toolkit",
+      "latest": "Updated prompt document sent 3 Dec, now pointing to the CPP Identity Toolkit",
       "assets": "Onboarding pack reviewed 12 Nov. Updated deck and prompt document sent 17 Nov. Header options 23 Nov. Updates shared 27 Nov and 3 Dec"
     }
   ]

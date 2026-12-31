@@ -1,17 +1,17 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "budget": {
-    "used": 4313,
-    "inProgress": 185,
-    "available": 11924,
-    "remaining": 12109,
+    "used": 4741,
+    "inProgress": 138,
+    "available": 11543,
+    "remaining": 11681,
     "total": 16422,
     "currency": "$"
   },
   "counts": {
-    "inProgress": 1,
+    "inProgress": 2,
     "waitingApproval": 1,
     "drafts": 11
   },
@@ -31,11 +31,11 @@
       "statusLabel": "First version shared",
       "estimateLow": 1050.0,
       "estimateHigh": 1200.0,
-      "logged": 753.0,
-      "pct": 62.8,
+      "logged": 939.5,
+      "pct": 78.3,
       "hours": {
         "estimateHigh": 18.91,
-        "logged": 11.9
+        "logged": 14.85
       },
       "deadline": "2027-01-04",
       "doing": "First version of the directory shared on 28 Dec. Waiting for your feedback and the last missing details",
@@ -44,7 +44,7 @@
         "asset": "Your feedback on the first version",
         "date": null
       },
-      "latest": "First version shared 28 Dec. It marks the missing details and includes one shortened profile text for your approval",
+      "latest": "First version shared 28 Dec. You added comments on 30 Dec and plan to follow up next week",
       "assets": "Cohort 3 directory plus a new Cohort 2 alumni page and Cohort 1 title updates"
     },
     {
@@ -74,23 +74,23 @@
       "id": "523924",
       "title": "Leadership & Executive Development Alumni Community Visual Assets",
       "stage": "prep",
-      "statusLabel": "Brief received",
-      "estimateLow": 0,
-      "estimateHigh": 0,
-      "logged": 0,
-      "pct": null,
+      "statusLabel": "Project started",
+      "estimateLow": 2050.0,
+      "estimateHigh": 2200.0,
+      "logged": 84.0,
+      "pct": 3.8,
       "hours": {
-        "estimateHigh": 0.0,
-        "logged": 0.0
+        "estimateHigh": 24.1,
+        "logged": 1.2
       },
       "deadline": "2027-01-22",
-      "doing": "We received your brief on 29 Dec. We will review it and get back to you",
+      "doing": "Your brief is in and the team has started. We shared the project plan on 31 Dec",
       "action": null,
       "next": {
-        "asset": "Project plan",
-        "date": null
+        "asset": "First draft",
+        "date": "2027-01-08"
       },
-      "latest": "Brief submitted 29 Dec",
+      "latest": "Project started 31 Dec, with final delivery planned for 22 Jan",
       "assets": "Community logo or mark and an email header, with up to 3 creative routes to compare"
     }
   ]

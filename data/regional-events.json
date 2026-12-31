@@ -1,70 +1,34 @@
 {
   "account": "Regional Events",
   "client": "Booking.com",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "budget": {
-    "used": 5401,
-    "inProgress": 1892,
-    "available": 7168,
-    "remaining": 9060,
+    "used": 5720,
+    "inProgress": 0,
+    "available": 8741,
+    "remaining": 8741,
     "total": 14461,
     "currency": "$",
-    "expires": {
-      "date": "2026-12-31",
-      "amount": 3060
-    }
+    "expires": {"date": "2026-12-31", "amount": 2741}
   },
-  "counts": {
-    "inProgress": 1,
-    "waitingApproval": 0,
-    "drafts": 0
-  },
+  "counts": {"inProgress": 0, "waitingApproval": 0, "drafts": 0},
   "projects": [
     {
       "id": "319827",
       "title": "AI Live Captions",
       "stage": "delivered",
-      "statusLabel": "Completed",
+      "statusLabel": "Completed and closed",
       "estimateLow": 12400.0,
       "estimateHigh": 12850.0,
-      "logged": 12506.75,
-      "pct": 97.3,
-      "latest": "You confirmed on 15 Dec that everything is complete",
+      "logged": 12634.26,
+      "pct": 98.3,
+      "latest": "Your approval was received and the project closed on 31 Dec",
       "deadline": "2026-12-14",
-      "doing": "Nothing further needed for now",
-      "action": null,
-      "assets": "Event details sheet and Elevate deck context supplied",
-      "next": {
-        "asset": "Nothing outstanding",
-        "date": null
-      },
-      "hours": {
-        "estimateHigh": 70.11,
-        "logged": 66.75
-      }
-    },
-    {
-      "id": "357024",
-      "title": "Elevate 2026 Presentation Design",
-      "stage": "delivered",
-      "statusLabel": "Completed and closed",
-      "estimateLow": 12050.0,
-      "estimateHigh": 15050.0,
-      "logged": 13455.77,
-      "pct": 89.4,
-      "latest": "Final budget shared 16 Dec and the project closed",
-      "deadline": "2026-12-30",
       "doing": "Nothing further needed, the project is closed",
       "action": null,
-      "assets": "Decks for the Elevate 2026 campaign. Nothing outstanding",
-      "next": {
-        "asset": "Nothing outstanding",
-        "date": null
-      },
-      "hours": {
-        "estimateHigh": 197.2,
-        "logged": 176.35
-      }
+      "assets": "Event details sheet and Elevate deck context supplied",
+      "next": {"asset": "Nothing outstanding", "date": null},
+      "hours": {"estimateHigh": 70.11, "logged": 68.25}
     }
   ],
   "actions": [],

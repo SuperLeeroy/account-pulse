@@ -1,22 +1,22 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "budget": {
-    "used": 32768,
-    "inProgress": 23533,
-    "available": 17054,
-    "remaining": 40587,
+    "used": 33656,
+    "inProgress": 22293,
+    "available": 17406,
+    "remaining": 39699,
     "total": 73355,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 20837
+      "amount": 19949
     }
   },
   "counts": {
     "inProgress": 6,
-    "waitingApproval": 5,
+    "waitingApproval": 4,
     "drafts": 2
   },
   "actions": [
@@ -26,13 +26,8 @@
       "project": "328037"
     },
     {
-      "label": "Share any other feedback on hero video version 2 and the teaser videos",
+      "label": "Share feedback on the Video 1 second draft",
       "due": null,
-      "project": "455322"
-    },
-    {
-      "label": "Feedback due on the hiring carousel by 4 Jan. Please also confirm your carousel 1 cover and the Apply now wording for January",
-      "due": "4 Jan",
       "project": "455348"
     },
     {
@@ -55,13 +50,13 @@
       "statusLabel": "Waiting on your feedback",
       "estimateLow": 4400.0,
       "estimateHigh": 4700.0,
-      "logged": 3827.12,
-      "pct": 81.4,
+      "logged": 3844.62,
+      "pct": 81.8,
       "hours": {
         "estimateHigh": 61.75,
-        "logged": 50.8
+        "logged": 51.05
       },
-      "deadline": "2026-12-11",
+      "deadline": "2027-01-29",
       "doing": "Ready to apply any final edits as soon as your feedback arrives",
       "action": "Confirm any final feedback on the updated carousel designs",
       "next": {
@@ -78,11 +73,11 @@
       "statusLabel": "Shoots complete",
       "estimateLow": 34650.0,
       "estimateHigh": 35700.0,
-      "logged": 14029.92,
+      "logged": 14047.42,
       "pct": 39.3,
       "hours": {
         "estimateHigh": 258.38,
-        "logged": 206.25
+        "logged": 206.5
       },
       "deadline": "2027-06-30",
       "doing": "Next steps after the Shanghai shoot days are to be confirmed",
@@ -98,24 +93,24 @@
       "id": "420498",
       "title": "Culture Values",
       "stage": "feedback",
-      "statusLabel": "Full icon set sent",
+      "statusLabel": "Icons with you",
       "estimateLow": 13250.0,
       "estimateHigh": 14100.0,
-      "logged": 13232.7,
-      "pct": 93.8,
+      "logged": 13363.19,
+      "pct": 94.8,
       "hours": {
         "estimateHigh": 162.08,
-        "logged": 153.15
+        "logged": 154.85
       },
-      "deadline": "2026-12-31",
-      "doing": "Full set of icons with value names is with you. Ready to help if you need any changes",
+      "deadline": "2027-01-29",
+      "doing": "Exported icons are with you. Ready to help if you need any changes",
       "action": null,
       "next": {
         "asset": "Any changes once you have checked the icons",
         "date": null
       },
-      "latest": "You chose option 2 on 23 Dec, and we sent the full set of icons with value names on 28 Dec",
-      "assets": "Moodboards, stickers, values deck, culture guidebook, brand guide, exported icons and full set of icons with value names sent"
+      "latest": "Exported icons shared 11 Dec. No action needed from you unless you would like changes",
+      "assets": "Moodboards, stickers, values deck, culture guidebook, brand guide and exported icons sent"
     },
     {
       "id": "453571",
@@ -143,25 +138,25 @@
     {
       "id": "455322",
       "title": "Podcast Series EC Episode",
-      "stage": "revisions",
-      "statusLabel": "Making your edits",
+      "stage": "feedback",
+      "statusLabel": "Awaiting your sign-off",
       "estimateLow": 9900.0,
       "estimateHigh": 10650.0,
-      "logged": 6542.05,
-      "pct": 61.4,
+      "logged": 6608.55,
+      "pct": 62.1,
       "hours": {
         "estimateHigh": 119.04,
-        "logged": 74.45
+        "logged": 75.4
       },
       "deadline": "2027-01-04",
-      "doing": "Your request for an alternative teaser is with the team. Ready to apply any other feedback as soon as it arrives",
-      "action": "Share any other feedback on hero video version 2 and the teaser videos",
+      "doing": "Hero video version 2 and the teasers are with you. We will pick this up again on Monday 4 Jan",
+      "action": null,
       "next": {
-        "asset": "Alternative teaser video",
-        "date": null
+        "asset": "Final delivery",
+        "date": "2027-01-04"
       },
-      "latest": "Hero video version 2 and three teaser videos sent 22 Dec. On 29 Dec you asked for an alternative to the Massive Change teaser",
-      "assets": "Recordings and scripts supplied. Hero video versions 1 and 2, three teaser videos, designs, key visual options, transcript and audio clip sent"
+      "latest": "Hero video version 2 and teaser videos sent 22 Dec. On 30 Dec you told us it works on your side, with final sign-off to follow",
+      "assets": "Recordings and scripts supplied. Hero video versions 1 and 2, teaser videos, designs, key visual options, transcript and audio clip sent"
     },
     {
       "id": "455348",
@@ -170,21 +165,21 @@
       "statusLabel": "Making your edits",
       "estimateLow": 12150.0,
       "estimateHigh": 13750.0,
-      "logged": 5870.0,
-      "pct": 42.7,
+      "logged": 6450.0,
+      "pct": 46.9,
       "hours": {
         "estimateHigh": 148.44,
-        "logged": 69.75
+        "logged": 76.0
       },
       "deadline": "2027-02-01",
-      "doing": "Working on the Video 1 second draft, which needs a little more time, and your carousel 1 copy edit",
-      "action": "Feedback due on the hiring carousel by 4 Jan. Please also confirm your carousel 1 cover and the Apply now wording for January",
+      "doing": "Applying your hiring carousel feedback, including new opening and closing pictures and the slide wording",
+      "action": "Share feedback on the Video 1 second draft",
       "next": {
-        "asset": "Your feedback on the hiring carousel",
-        "date": "2027-01-04"
+        "asset": "Carousel 2 and 3 second draft",
+        "date": "2027-01-07"
       },
-      "latest": "First version of the hiring carousel sent 29 Dec. We will confirm a new date for the Video 1 second draft",
-      "assets": "UGC clips and programme details supplied. Video 1 first draft, updated carousel 1 and hiring carousel first version sent"
+      "latest": "Video 1 second draft sent 30 Dec. You shared hiring carousel feedback on 30 Dec and we are applying it",
+      "assets": "UGC clips and programme details supplied. Video 1 first and second drafts, updated carousel 1 and hiring carousel first version sent"
     },
     {
       "id": "479875",
@@ -239,11 +234,11 @@
       "statusLabel": "Updated video with you",
       "estimateLow": 6000.0,
       "estimateHigh": 6600.0,
-      "logged": 4060.6,
-      "pct": 61.5,
+      "logged": 4109.6,
+      "pct": 62.3,
       "hours": {
         "estimateHigh": 74.45,
-        "logged": 50.05
+        "logged": 50.75
       },
       "deadline": "2027-01-11",
       "doing": "Updated video and TV designs are with you. Ready to finish the video once the clip and QR code arrive",

@@ -1,17 +1,17 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "budget": {
-    "used": 6300,
-    "inProgress": 796,
-    "available": 853,
-    "remaining": 1649,
+    "used": 6817,
+    "inProgress": 707,
+    "available": 425,
+    "remaining": 1132,
     "total": 7949,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 1649
+      "amount": 1132
     }
   },
   "counts": {
@@ -40,11 +40,11 @@
       "statusLabel": "Work has started",
       "estimateLow": 2200.0,
       "estimateHigh": 2350.0,
-      "logged": 569.0,
-      "pct": 24.2,
+      "logged": 889.0,
+      "pct": 37.8,
       "hours": {
         "estimateHigh": 25.57,
-        "logged": 6.2
+        "logged": 9.7
       },
       "deadline": "2027-01-29",
       "doing": "Your 90-second FITUR booth video is under way. We will share stock images for your review before animating",
@@ -67,7 +67,7 @@
       "pct": 0.0,
       "hours": {
         "estimateHigh": 176.09,
-        "logged": 0.0
+        "logged": 0.5
       },
       "deadline": "2027-01-29",
       "doing": "Our strategy team has your revised brief and the 8 Feb timeline for Phase 1 is agreed. The budget is with your colleagues for the final go",
@@ -86,11 +86,11 @@
       "statusLabel": "Awaiting your confirmation",
       "estimateLow": 2300.0,
       "estimateHigh": 2450.0,
-      "logged": 2118.75,
-      "pct": 86.5,
+      "logged": 2123.13,
+      "pct": 86.7,
       "hours": {
         "estimateHigh": 21.68,
-        "logged": 19.05
+        "logged": 20.0
       },
       "deadline": "2026-12-31",
       "doing": "Updated graphics sent 18 Dec and passed to your agency. Please confirm you are happy for us to wrap up",
@@ -109,11 +109,11 @@
       "statusLabel": "Final files delivered",
       "estimateLow": 17800.0,
       "estimateHigh": 19400.0,
-      "logged": 18960.01,
-      "pct": 97.7,
+      "logged": 18995.01,
+      "pct": 97.9,
       "hours": {
         "estimateHigh": 215.9,
-        "logged": 210.6
+        "logged": 295.85
       },
       "deadline": "2027-01-28",
       "doing": "Full video sent 30 Nov and working files shared 10 Dec. Let us know if you need anything else",
@@ -136,7 +136,7 @@
       "pct": 79.6,
       "hours": {
         "estimateHigh": 53.04,
-        "logged": 43.44
+        "logged": 54.0
       },
       "deadline": "2027-01-30",
       "doing": "Paused for now. Your revised brief is with our strategy team in the new Global Events Strategy 2027 project",

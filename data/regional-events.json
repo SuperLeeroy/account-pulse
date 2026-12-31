@@ -9,9 +9,16 @@
     "remaining": 8741,
     "total": 14461,
     "currency": "$",
-    "expires": {"date": "2026-12-31", "amount": 2741}
+    "expires": {
+      "date": "2026-12-31",
+      "amount": 2741
+    }
   },
-  "counts": {"inProgress": 0, "waitingApproval": 0, "drafts": 0},
+  "counts": {
+    "inProgress": 0,
+    "waitingApproval": 0,
+    "drafts": 0
+  },
   "projects": [
     {
       "id": "319827",
@@ -22,13 +29,19 @@
       "estimateHigh": 12850.0,
       "logged": 12634.26,
       "pct": 98.3,
-      "latest": "Your approval was received and the project closed on 31 Dec",
+      "latest": "You confirmed on 15 Dec that everything is complete, and the project closed on 31 Dec",
       "deadline": "2026-12-14",
       "doing": "Nothing further needed, the project is closed",
       "action": null,
       "assets": "Event details sheet and Elevate deck context supplied",
-      "next": {"asset": "Nothing outstanding", "date": null},
-      "hours": {"estimateHigh": 70.11, "logged": 68.25}
+      "next": {
+        "asset": "Nothing outstanding",
+        "date": null
+      },
+      "hours": {
+        "estimateHigh": 70.11,
+        "logged": 68.25
+      }
     }
   ],
   "actions": [],

@@ -17,7 +17,7 @@
   },
   "actions": [
     {
-      "label": "Share feedback on the first version, two headshots and one participant's details",
+      "label": "Send your follow-ups on the first version, including any missing headshots and participant details",
       "due": null,
       "project": "504440"
     }
@@ -28,7 +28,7 @@
       "id": "504440",
       "title": "Executive Development Program Directory - Cohort 3",
       "stage": "feedback",
-      "statusLabel": "First version shared",
+      "statusLabel": "Waiting for your follow-ups",
       "estimateLow": 1050.0,
       "estimateHigh": 1200.0,
       "logged": 939.5,
@@ -38,13 +38,13 @@
         "logged": 14.85
       },
       "deadline": "2027-01-04",
-      "doing": "First version of the directory shared on 28 Dec. Waiting for your feedback and the last missing details",
-      "action": "Share feedback on the first version, two headshots and one participant's details",
+      "doing": "Your first comments are with the team. Ready to start the next version once we have your follow-ups",
+      "action": "Send your follow-ups on the first version, including any missing headshots and participant details",
       "next": {
-        "asset": "Your feedback on the first version",
+        "asset": "Your follow-ups on the first version",
         "date": null
       },
-      "latest": "First version shared 28 Dec. You added comments on 30 Dec and plan to follow up next week",
+      "latest": "You added comments on 30 Dec and plan to follow up next week. First version was shared on 28 Dec",
       "assets": "Cohort 3 directory plus a new Cohort 2 alumni page and Cohort 1 title updates"
     },
     {
@@ -73,7 +73,7 @@
     {
       "id": "523924",
       "title": "Leadership & Executive Development Alumni Community Visual Assets",
-      "stage": "prep",
+      "stage": "revisions",
       "statusLabel": "Project started",
       "estimateLow": 2050.0,
       "estimateHigh": 2200.0,
@@ -84,13 +84,13 @@
         "logged": 1.2
       },
       "deadline": "2027-01-22",
-      "doing": "Your brief is in and the team has started. We shared the project plan on 31 Dec",
+      "doing": "Getting started on your creative routes. We will confirm the first draft date with you",
       "action": null,
       "next": {
         "asset": "First draft",
-        "date": "2027-01-08"
+        "date": null
       },
-      "latest": "Project started 31 Dec, with final delivery planned for 22 Jan",
+      "latest": "Project plan shared and project started on 31 Dec. Final delivery is planned for 22 Jan",
       "assets": "Community logo or mark and an email header, with up to 3 creative routes to compare"
     }
   ]

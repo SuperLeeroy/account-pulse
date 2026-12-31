@@ -54,8 +54,8 @@
     {
       "id": "524104",
       "title": "Amsterdam Merch Store Print Images",
-      "stage": "delivered",
-      "statusLabel": "Delivered",
+      "stage": "feedback",
+      "statusLabel": "With your print agency",
       "estimateLow": 1850.0,
       "estimateHigh": 2000.0,
       "logged": 1220.0,
@@ -65,13 +65,13 @@
         "logged": 12.5
       },
       "deadline": "2026-12-18",
-      "doing": "Images are with your print agency; we are keeping the project open to the end of next week",
+      "doing": "Images are with your print agency; we are keeping the project open while you make sure everything is okay",
       "action": null,
       "next": {
-        "asset": "Project close",
+        "asset": "Your update once the agency has checked the images",
         "date": null
       },
-      "latest": "New images sent 21 Dec. You confirmed on 23 Dec that the agency has them. On 30 Dec you asked us to keep the project open while the agency checks them",
+      "latest": "On 30 Dec you told us the agency had no remarks so far, and asked to keep the project open until at least the end of the week of 4 Jan",
       "assets": "Image options sent 17 Dec. Print-ready files and version 2 of the portrait display sent 18 Dec. New images sent 21 Dec"
     },
     {
@@ -111,14 +111,14 @@
         "logged": 136.73
       },
       "deadline": "2027-01-29",
-      "doing": "Updating the concepts with your feedback; rollout to be scoped once channels and sizes are known",
+      "doing": "Updating the concepts with your feedback and new copy; rollout to be scoped once channels and sizes are known",
       "action": null,
       "next": {
         "asset": "Third round of concepts",
-        "date": "2027-01-05"
+        "date": null
       },
-      "latest": "Your feedback received 29 Dec, with lock-up option 1 confirmed. Review call is in the diary for 5 Jan, timing to be confirmed",
-      "assets": "First concepts shared 15 Dec. Updated concept deck shared 23 Dec. Your feedback on it received 29 Dec"
+      "latest": "Your updated copy received 30 Dec, to be added to the mock-ups. Review call is in the diary for 5 Jan, timing to be confirmed",
+      "assets": "First concepts shared 15 Dec. Updated concept deck shared 23 Dec. Your feedback received 29 Dec and updated copy 30 Dec"
     },
     {
       "id": "504439",

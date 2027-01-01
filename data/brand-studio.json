@@ -1,17 +1,17 @@
 {
   "account": "Brand Studio",
   "client": "Booking.com",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "budget": {
-    "used": 9012,
-    "inProgress": 604,
-    "available": 7474,
-    "remaining": 8078,
-    "total": 17090,
+    "used": 0,
+    "inProgress": 954,
+    "available": 19529,
+    "remaining": 20483,
+    "total": 20483,
     "currency": "$",
     "expires": {
-      "date": "2027-03-31",
-      "amount": 8078
+      "date": "2027-02-28",
+      "amount": 856
     }
   },
   "counts": {
@@ -56,10 +56,10 @@
       "title": "Amsterdam Merch Store Print Images",
       "stage": "feedback",
       "statusLabel": "With your print agency",
-      "estimateLow": 1850.0,
-      "estimateHigh": 2000.0,
+      "estimateLow": 2050.0,
+      "estimateHigh": 2200.0,
       "logged": 1220.0,
-      "pct": 61.0,
+      "pct": 55.5,
       "hours": {
         "estimateHigh": 21.68,
         "logged": 12.5
@@ -71,7 +71,7 @@
         "asset": "Your update once the agency has checked the images",
         "date": null
       },
-      "latest": "On 30 Dec you told us the agency had no remarks so far, and asked to keep the project open until at least the end of the week of 4 Jan",
+      "latest": "On 30 Dec you asked us to keep the project open until at least the end of the week of 4 Jan. On 31 Dec you said you would check in with your agency",
       "assets": "Image options sent 17 Dec. Print-ready files and version 2 of the portrait display sent 18 Dec. New images sent 21 Dec"
     },
     {
@@ -102,10 +102,10 @@
       "title": "Super Sale Campaign",
       "stage": "revisions",
       "statusLabel": "Making changes",
-      "estimateLow": 11000.0,
-      "estimateHigh": 12600.0,
+      "estimateLow": 12200.0,
+      "estimateHigh": 14000.0,
       "logged": 12319.8,
-      "pct": 97.8,
+      "pct": 88.0,
       "hours": {
         "estimateHigh": 140.13,
         "logged": 136.73
@@ -115,7 +115,7 @@
       "action": null,
       "next": {
         "asset": "Third round of concepts",
-        "date": null
+        "date": "2027-01-05"
       },
       "latest": "Your updated copy received 30 Dec, to be added to the mock-ups. Review call is in the diary for 5 Jan, timing to be confirmed",
       "assets": "First concepts shared 15 Dec. Updated concept deck shared 23 Dec. Your feedback received 29 Dec and updated copy 30 Dec"
@@ -125,10 +125,10 @@
       "title": "Motion Designs",
       "stage": "feedback",
       "statusLabel": "Feedback needed",
-      "estimateLow": 1100.0,
-      "estimateHigh": 1350.0,
+      "estimateLow": 1250.0,
+      "estimateHigh": 1500.0,
       "logged": 1307.1,
-      "pct": 96.8,
+      "pct": 87.1,
       "hours": {
         "estimateHigh": 14.65,
         "logged": 14.58

@@ -1,17 +1,17 @@
 {
   "account": "Connectivity",
   "client": "Booking.com",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "budget": {
-    "used": 496,
-    "inProgress": 4700,
-    "available": -1797,
-    "remaining": 2903,
-    "total": 3399,
+    "used": 0,
+    "inProgress": 5351,
+    "available": -5226,
+    "remaining": 125,
+    "total": 125,
     "currency": "$",
     "expires": {
-      "date": "2026-12-31",
-      "amount": 2778
+      "date": "2027-01-31",
+      "amount": 125
     }
   },
   "counts": {
@@ -33,10 +33,10 @@
       "title": "CPP 27 Go-to-Market Campaign",
       "stage": "hold",
       "statusLabel": "Waiting on final English copy",
-      "estimateLow": 5100.0,
-      "estimateHigh": 5400.0,
+      "estimateLow": 5900.0,
+      "estimateHigh": 6250.0,
       "logged": 2411.5,
-      "pct": 44.7,
+      "pct": 38.6,
       "hours": {
         "estimateHigh": 85.83,
         "logged": 48.45
@@ -56,10 +56,10 @@
       "title": "Journey-Based Theme Enablement Assets",
       "stage": "revisions",
       "statusLabel": "Assets rolled out",
-      "estimateLow": 11950.0,
-      "estimateHigh": 12900.0,
+      "estimateLow": 13300.0,
+      "estimateHigh": 14300.0,
       "logged": 9879.31,
-      "pct": 76.6,
+      "pct": 69.1,
       "hours": {
         "estimateHigh": 143.3,
         "logged": 110.9

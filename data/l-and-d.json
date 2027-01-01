@@ -1,7 +1,7 @@
 {
   "account": "L&D",
   "client": "Booking.com",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "budget": {
     "used": 4741,
     "inProgress": 138,
@@ -88,7 +88,7 @@
       "action": null,
       "next": {
         "asset": "First draft",
-        "date": null
+        "date": "2027-01-08"
       },
       "latest": "Project plan shared and project started on 31 Dec. Final delivery is planned for 22 Jan",
       "assets": "Community logo or mark and an email header, with up to 3 creative routes to compare"

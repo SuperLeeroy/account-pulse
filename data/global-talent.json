@@ -1,17 +1,17 @@
 {
   "account": "Global Talent",
   "client": "Booking.com",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "budget": {
-    "used": 33656,
-    "inProgress": 22293,
-    "available": 17406,
-    "remaining": 39699,
-    "total": 73355,
+    "used": 0,
+    "inProgress": 26660,
+    "available": 35244,
+    "remaining": 61904,
+    "total": 61904,
     "currency": "$",
     "expires": {
       "date": "2027-02-28",
-      "amount": 19949
+      "amount": 26415
     }
   },
   "counts": {
@@ -31,7 +31,7 @@
       "project": "455322"
     },
     {
-      "label": "Share feedback on the Video 1 second draft. Please also confirm your carousel 1 cover and the Apply now wording for January",
+      "label": "Share feedback on the Video 1 second draft and the updated hiring carousel. Please also confirm your carousel 1 cover and the Apply now wording for January",
       "due": null,
       "project": "455348"
     },
@@ -53,10 +53,10 @@
       "title": "From Code to Check-in Podcast",
       "stage": "feedback",
       "statusLabel": "Waiting on your feedback",
-      "estimateLow": 4400.0,
-      "estimateHigh": 4700.0,
+      "estimateLow": 5000.0,
+      "estimateHigh": 5350.0,
       "logged": 3844.62,
-      "pct": 81.8,
+      "pct": 71.9,
       "hours": {
         "estimateHigh": 61.75,
         "logged": 51.05
@@ -76,10 +76,10 @@
       "title": "Shanghai 2028 Grad Scheme",
       "stage": "revisions",
       "statusLabel": "Shoots complete",
-      "estimateLow": 34650.0,
-      "estimateHigh": 35700.0,
+      "estimateLow": 37100.0,
+      "estimateHigh": 38300.0,
       "logged": 14047.42,
-      "pct": 39.3,
+      "pct": 36.7,
       "hours": {
         "estimateHigh": 258.38,
         "logged": 206.5
@@ -99,10 +99,10 @@
       "title": "Culture Values",
       "stage": "feedback",
       "statusLabel": "Full icon set sent",
-      "estimateLow": 13250.0,
-      "estimateHigh": 14100.0,
+      "estimateLow": 14750.0,
+      "estimateHigh": 15700.0,
       "logged": 13363.19,
-      "pct": 94.8,
+      "pct": 85.1,
       "hours": {
         "estimateHigh": 162.08,
         "logged": 154.85
@@ -145,10 +145,10 @@
       "title": "Podcast Series EC Episode",
       "stage": "feedback",
       "statusLabel": "Waiting on your sign-off",
-      "estimateLow": 9900.0,
-      "estimateHigh": 10650.0,
+      "estimateLow": 11000.0,
+      "estimateHigh": 11850.0,
       "logged": 6608.55,
-      "pct": 62.1,
+      "pct": 55.8,
       "hours": {
         "estimateHigh": 119.04,
         "logged": 75.4
@@ -166,25 +166,25 @@
     {
       "id": "455348",
       "title": "Data Graduate Campaign 2027",
-      "stage": "revisions",
-      "statusLabel": "Making your edits",
-      "estimateLow": 12150.0,
-      "estimateHigh": 13750.0,
-      "logged": 6450.0,
-      "pct": 46.9,
+      "stage": "feedback",
+      "statusLabel": "Waiting on your feedback",
+      "estimateLow": 13500.0,
+      "estimateHigh": 15200.0,
+      "logged": 6620.0,
+      "pct": 43.6,
       "hours": {
         "estimateHigh": 148.44,
-        "logged": 76.0
+        "logged": 77.7
       },
       "deadline": "2027-02-01",
-      "doing": "Applying your hiring carousel feedback, including new opening and closing pictures and your wording changes",
-      "action": "Share feedback on the Video 1 second draft. Please also confirm your carousel 1 cover and the Apply now wording for January",
+      "doing": "Updated hiring carousel and Video 1 second draft are with you. Carousels 2 and 3 second draft is next",
+      "action": "Share feedback on the Video 1 second draft and the updated hiring carousel. Please also confirm your carousel 1 cover and the Apply now wording for January",
       "next": {
-        "asset": "Video 2 first draft",
-        "date": "2027-01-13"
+        "asset": "Carousels 2 and 3 second draft",
+        "date": "2027-01-07"
       },
-      "latest": "Video 1 second draft sent 30 Dec. You shared your hiring carousel feedback the same day and it is with the team",
-      "assets": "UGC clips and programme details supplied. Video 1 first and second drafts, updated carousel 1 and hiring carousel first version sent"
+      "latest": "Video 1 second draft sent 30 Dec and updated hiring carousel sent 31 Dec. Final approvals to follow once your team is back on Monday",
+      "assets": "UGC clips and programme details supplied. Video 1 first and second drafts, updated carousel 1, hiring carousel first version and update sent"
     },
     {
       "id": "479875",
@@ -237,10 +237,10 @@
       "title": "Talent Creator Lab 2027 Recruitment",
       "stage": "feedback",
       "statusLabel": "Updated video with you",
-      "estimateLow": 6000.0,
-      "estimateHigh": 6600.0,
+      "estimateLow": 6700.0,
+      "estimateHigh": 7350.0,
       "logged": 4109.6,
-      "pct": 62.3,
+      "pct": 55.9,
       "hours": {
         "estimateHigh": 74.45,
         "logged": 50.75

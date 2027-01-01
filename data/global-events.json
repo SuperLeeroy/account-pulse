@@ -1,17 +1,17 @@
 {
   "account": "Global Events",
   "client": "Booking.com",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "budget": {
-    "used": 6817,
-    "inProgress": 707,
-    "available": 425,
-    "remaining": 1132,
-    "total": 7949,
+    "used": 0,
+    "inProgress": 2307,
+    "available": 10664,
+    "remaining": 12971,
+    "total": 12971,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
-      "amount": 1132
+      "amount": 832
     }
   },
   "counts": {
@@ -38,13 +38,13 @@
       "title": "Fitur Event Assets - Motion",
       "stage": "revisions",
       "statusLabel": "Work has started",
-      "estimateLow": 2200.0,
-      "estimateHigh": 2350.0,
-      "logged": 889.0,
-      "pct": 37.8,
+      "estimateLow": 2400.0,
+      "estimateHigh": 2600.0,
+      "logged": 1189.0,
+      "pct": 45.7,
       "hours": {
         "estimateHigh": 25.57,
-        "logged": 9.7
+        "logged": 12.7
       },
       "deadline": "2027-01-29",
       "doing": "Your 90-second FITUR booth video is under way. We will share stock images for your review before animating",
@@ -61,8 +61,8 @@
       "title": "Global Events Strategy 2027",
       "stage": "prep",
       "statusLabel": "Getting started",
-      "estimateLow": 15600.0,
-      "estimateHigh": 17050.0,
+      "estimateLow": 17250.0,
+      "estimateHigh": 18800.0,
       "logged": 0.0,
       "pct": 0.0,
       "hours": {
@@ -84,10 +84,10 @@
       "title": "Fitur Event Assets - Resizing",
       "stage": "feedback",
       "statusLabel": "Awaiting your confirmation",
-      "estimateLow": 2300.0,
-      "estimateHigh": 2450.0,
+      "estimateLow": 2050.0,
+      "estimateHigh": 2200.0,
       "logged": 2123.13,
-      "pct": 86.7,
+      "pct": 96.5,
       "hours": {
         "estimateHigh": 21.68,
         "logged": 19.1
@@ -107,10 +107,10 @@
       "title": "ELT Connects Motion Design",
       "stage": "delivered",
       "statusLabel": "Final files delivered",
-      "estimateLow": 17800.0,
-      "estimateHigh": 19400.0,
+      "estimateLow": 19750.0,
+      "estimateHigh": 21550.0,
       "logged": 18995.01,
-      "pct": 97.9,
+      "pct": 88.1,
       "hours": {
         "estimateHigh": 215.9,
         "logged": 211.1
@@ -130,10 +130,10 @@
       "title": "Global Events Strategy Phase II",
       "stage": "hold",
       "statusLabel": "On hold",
-      "estimateLow": 4550.0,
-      "estimateHigh": 4950.0,
+      "estimateLow": 5050.0,
+      "estimateHigh": 5450.0,
       "logged": 3940.8,
-      "pct": 79.6,
+      "pct": 72.3,
       "hours": {
         "estimateHigh": 53.04,
         "logged": 43.44

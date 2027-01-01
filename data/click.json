@@ -1,13 +1,13 @@
 {
   "account": "Click",
   "client": "Booking.com",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "budget": {
-    "used": 6612,
-    "inProgress": 3251,
-    "available": 589,
+    "used": 0,
+    "inProgress": 5893,
+    "available": -2053,
     "remaining": 3840,
-    "total": 10452,
+    "total": 3840,
     "currency": "$",
     "expires": {
       "date": "2027-03-31",
@@ -33,10 +33,10 @@
       "title": "Click 2027 Marketing and Comms Assets",
       "stage": "feedback",
       "statusLabel": "Remaining banners with you for review",
-      "estimateLow": 11700.0,
-      "estimateHigh": 12500.0,
+      "estimateLow": 13400.0,
+      "estimateHigh": 14400.0,
       "logged": 6516.68,
-      "pct": 52.1,
+      "pct": 45.3,
       "hours": {
         "estimateHigh": 185.49,
         "logged": 97.35
@@ -45,11 +45,11 @@
       "doing": "The first draft of the remaining email banners is with you for review. We will make any changes once we have your comments",
       "action": "Share your feedback on the first draft of the remaining email banners",
       "next": {
-        "asset": "Remaining email banners, final delivery",
-        "date": "2027-01-11"
+        "asset": "Remaining email banners, second draft",
+        "date": "2027-01-08"
       },
       "latest": "On 21 Dec we shared the first draft of the remaining email banners, ahead of your 6 Jan request, and updated the Figma file on 22 Dec",
-      "assets": "Banners, GIFs, toolkit, landing page images and email banners shared 3 to 22 Dec. Final delivery of the remaining banners by 11 Jan 2027"
+      "assets": "Banners, GIFs, toolkit, landing page images and email banners shared 3 to 22 Dec. Second draft of the remaining banners planned for 8 Jan, final delivery by 11 Jan 2027"
     }
   ]
 }

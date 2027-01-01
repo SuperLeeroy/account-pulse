@@ -31,7 +31,7 @@
       "project": "455322"
     },
     {
-      "label": "Share feedback on the Video 1 second draft and the updated hiring carousel. Please also confirm your carousel 1 cover and the Apply now wording for January",
+      "label": "Share final approval or feedback on Video 1 and the hiring carousel, and confirm your carousel 1 cover and the Apply now wording for January",
       "due": null,
       "project": "455348"
     },
@@ -59,7 +59,7 @@
       "pct": 71.9,
       "hours": {
         "estimateHigh": 61.75,
-        "logged": 51.05
+        "logged": 48.85
       },
       "deadline": "2027-01-29",
       "doing": "Ready to apply any final edits as soon as your feedback arrives",
@@ -82,7 +82,7 @@
       "pct": 36.7,
       "hours": {
         "estimateHigh": 258.38,
-        "logged": 206.5
+        "logged": 172.18
       },
       "deadline": "2027-06-30",
       "doing": "Next steps after the Shanghai shoot days are to be confirmed",
@@ -128,7 +128,7 @@
       "pct": 92.8,
       "hours": {
         "estimateHigh": 49.03,
-        "logged": 46.4
+        "logged": 42.9
       },
       "deadline": "2026-12-10",
       "doing": "Nothing outstanding. Project closed 22 Dec",
@@ -174,17 +174,17 @@
       "pct": 43.6,
       "hours": {
         "estimateHigh": 148.44,
-        "logged": 77.7
+        "logged": 69.2
       },
       "deadline": "2027-02-01",
-      "doing": "Updated hiring carousel and Video 1 second draft are with you. Carousels 2 and 3 second draft is next",
-      "action": "Share feedback on the Video 1 second draft and the updated hiring carousel. Please also confirm your carousel 1 cover and the Apply now wording for January",
+      "doing": "Video 1 second draft and the updated hiring carousel are with you. Video 2 first draft is next",
+      "action": "Share final approval or feedback on Video 1 and the hiring carousel, and confirm your carousel 1 cover and the Apply now wording for January",
       "next": {
-        "asset": "Carousels 2 and 3 second draft",
-        "date": "2027-01-07"
+        "asset": "Video 2 first draft",
+        "date": "2027-01-13"
       },
-      "latest": "Video 1 second draft sent 30 Dec and updated hiring carousel sent 31 Dec. Final approvals to follow once your team is back on Monday",
-      "assets": "UGC clips and programme details supplied. Video 1 first and second drafts, updated carousel 1, hiring carousel first version and update sent"
+      "latest": "Video 1 second draft sent 30 Dec and updated hiring carousel sent 31 Dec. You told us final approvals will follow from 4 Jan",
+      "assets": "UGC clips and programme details supplied. Video 1 first and second drafts, updated carousel 1 and updated hiring carousel sent"
     },
     {
       "id": "479875",
@@ -220,7 +220,7 @@
       "pct": 96.7,
       "hours": {
         "estimateHigh": 65.65,
-        "logged": 66.7
+        "logged": 57.7
       },
       "deadline": "2026-12-14",
       "doing": "Nothing outstanding. Project closed 22 Dec",
@@ -243,7 +243,7 @@
       "pct": 55.9,
       "hours": {
         "estimateHigh": 74.45,
-        "logged": 50.75
+        "logged": 47.0
       },
       "deadline": "2027-01-11",
       "doing": "Updated video and TV designs are with you. Ready to finish the video once the clip and QR code arrive",
@@ -289,7 +289,7 @@
       "pct": null,
       "hours": {
         "estimateHigh": 0.0,
-        "logged": 0.5
+        "logged": 0.0
       },
       "deadline": "2027-01-29",
       "doing": "Full timing plan to follow in the New Year, with all assets planned for the end of January",
@@ -312,7 +312,7 @@
       "pct": null,
       "hours": {
         "estimateHigh": 0.0,
-        "logged": 0.5
+        "logged": 0.0
       },
       "deadline": "2027-02-12",
       "doing": "Preparing the project plan and estimate",
@@ -335,7 +335,7 @@
       "pct": null,
       "hours": {
         "estimateHigh": 0.0,
-        "logged": 0.5
+        "logged": 0.0
       },
       "deadline": "2027-02-26",
       "doing": "Preparing the project plan and estimate",

@@ -1,18 +1,14 @@
 {
   "account": "Regional Events",
   "client": "Booking.com",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "budget": {
-    "used": 5720,
+    "used": 0,
     "inProgress": 0,
-    "available": 8741,
-    "remaining": 8741,
-    "total": 14461,
-    "currency": "$",
-    "expires": {
-      "date": "2026-12-31",
-      "amount": 2741
-    }
+    "available": 0,
+    "remaining": 0,
+    "total": 0,
+    "currency": "$"
   },
   "counts": {
     "inProgress": 0,

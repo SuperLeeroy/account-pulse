@@ -3,11 +3,11 @@
   "client": "Booking.com",
   "asOf": "2027-01-01",
   "budget": {
-    "used": 4741,
-    "inProgress": 138,
-    "available": 11543,
-    "remaining": 11681,
-    "total": 16422,
+    "used": 0,
+    "inProgress": 2022,
+    "available": -2022,
+    "remaining": 0,
+    "total": 0,
     "currency": "$"
   },
   "counts": {
@@ -58,7 +58,7 @@
       "pct": 81.7,
       "hours": {
         "estimateHigh": 19.5,
-        "logged": 18.25
+        "logged": 10.5
       },
       "deadline": "2026-12-11",
       "doing": "Exports shared on 22 Dec and approved by your team on 23 Dec. The project is now closed",
@@ -88,7 +88,7 @@
       "action": null,
       "next": {
         "asset": "First draft",
-        "date": "2027-01-08"
+        "date": null
       },
       "latest": "Project plan shared and project started on 31 Dec. Final delivery is planned for 22 Jan",
       "assets": "Community logo or mark and an email header, with up to 3 creative routes to compare"
